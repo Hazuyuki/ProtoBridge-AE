@@ -1,0 +1,24 @@
+{
+  "total_points": 444,
+  "epsilon_latency": 0.1,
+  "epsilon_cost": 0.1,
+  "pareto_count": 28,
+  "dominated_count": 416,
+  "pareto_by_family": {
+    "fullmesh": 3,
+    "hypercube": 4,
+    "mesh2d": 6,
+    "2dfullmesh": 6,
+    "ring": 9
+  },
+  "pareto_by_algo": {
+    "tree": 23,
+    "fullmesh": 1,
+    "ring": 4
+  },
+  "pareto_by_size": {
+    "4KB": 22,
+    "1MB": 3,
+    "256MB": 3
+  }
+}

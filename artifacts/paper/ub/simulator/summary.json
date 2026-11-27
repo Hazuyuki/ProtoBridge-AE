@@ -1,0 +1,22 @@
+{
+  "allreduce": {
+    "total": 17,
+    "complete": 17,
+    "mape_pct": 0.6508003000543647
+  },
+  "allgather": {
+    "total": 17,
+    "complete": 17,
+    "mape_pct": 0.8903098798701886
+  },
+  "reducescatter": {
+    "total": 17,
+    "complete": 17,
+    "mape_pct": 0.8903098798701886
+  },
+  "alltoall": {
+    "total": 16,
+    "complete": 16,
+    "mape_pct": 8.649482093280358
+  }
+}

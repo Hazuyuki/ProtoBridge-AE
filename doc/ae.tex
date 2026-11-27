@@ -1,0 +1,269 @@
+% LaTeX template for Artifact Evaluation V20240722
+%
+% Prepared by Grigori Fursin with contributions from Bruce Childers,
+%   Michael Heroux, Michela Taufer and other colleagues.
+%
+% See examples of this Artifact Appendix in
+%  * ASPLOS'24 "PyTorch 2: Faster Machine Learning Through Dynamic Python Bytecode Transformation and Graph Compilation":
+%      https://dl.acm.org/doi/10.1145/3620665.3640366
+%  * SC'17 paper: https://dl.acm.org/citation.cfm?id=3126948
+%  * CGO'17 paper: https://www.cl.cam.ac.uk/~sa614/papers/Software-Prefetching-CGO2017.pdf
+%  * ACM ReQuEST-ASPLOS'18 paper: https://dl.acm.org/citation.cfm?doid=3229762.3229763
+%
+% (C)opyright 2014-2024 cTuning.org
+%
+% CC BY 4.0 license
+%
+% Source: https://github.com/ctuning/artifact-evaluation/blob/master/docs/template/ae.tex
+% Template license: https://creativecommons.org/licenses/by/4.0/
+% Adapted for the ProtoBridge HPCA artifact and the IEEEtran single-appendix heading.
+% Insert after the references with \clearpage\input{ae}; load hyperref and listings.
+
+\providecommand*{\ProtoBridgeArtifactDOI}{}
+\begingroup
+\edef\pbdoi{\ProtoBridgeArtifactDOI}
+\lstset{language=bash,basicstyle=\ttfamily\footnotesize,columns=fullflexible,
+  keepspaces=true,showstringspaces=false,breaklines=true,numbers=none,
+  frame=lines,aboveskip=3pt,belowskip=3pt}
+\appendix[Artifact Appendix]
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Abstract}
+
+ProtoBridge is an ns-3-based LLM-to-packet simulator for superpod
+interconnect exploration. It models how scale-up protocols affect
+collective latency and LLM serving performance. Its operation-to-packet
+(OTP) layer defines how an operation is split into packets, which
+transfers depend on one another, and what event completes each
+transfer. Its packet-execution (PEX) layer applies flow control,
+switch forwarding and error recovery to those packets in ns-3.
+The evaluation runs the ProtoBridge packet simulator, analytical
+surrogate and serving model alongside external baselines.
+Reviewers can inspect the
+individual simulator commands, per-seed latencies, prediction errors
+and serving metrics behind the paper's figures.
+
+\subsection{Artifact check-list (meta-information)}
+
+{\small
+\begin{itemize}
+  \setlength{\itemsep}{0pt}
+  \item {\bf Algorithm: }OTP graph execution (Algorithm~1).
+  \item {\bf Program: }The artifact includes fabric microbenchmarks, collective benchmarks (AllReduce, AllGather, ReduceScatter and AllToAll), and LLM prefill and decode workloads.
+  \item {\bf Compilation: }We used GCC 11.4 and CMake 3.22.1 to build ProtoBridge in C++23 mode.
+  \item {\bf Binary: }No prebuilt simulator binaries. Build the simulators from source.
+  \item {\bf Model: }The artifact includes configurations for DeepSeek-V3, GLM-5.2 and Qwen3-235B.
+  \item {\bf Data set: }The archive includes H200, C500 and NVL72 hardware measurements and ns-3-UB reference results.
+  \item {\bf Run-time environment: }Ubuntu 22.04, Python 3.11, Bash, Git and Git LFS.
+  \item {\bf Hardware: }Multicore x86-64 CPU.
+  \item {\bf Run-time state: }CPU load affects wall-clock timings and can cause packet simulations to time out.
+  \item {\bf Execution: }Allow 4--5 hours to run the full suite with the default 16 CPU workers.
+  \item {\bf Metrics: }Collective latency, mean absolute percentage error (MAPE), ranking accuracy, time to first token, time per output token, throughput and interactivity.
+  \item {\bf Output: }Per-run logs, CSV measurements and JSON summaries. The full suite compares measurements with the paper in \path{results.csv}.
+  \item {\bf Experiments: }Run \path{scripts/ae/run_full.sh} for the full suite or use the per-figure commands below.
+  \item {\bf How much disk space required (approximately)?: }About 0.4\,GB to download and 1.2\,GB unpacked. Allow about 30\,GB total for dependencies, builds and logs.
+  \item {\bf How much time is needed to prepare workflow (approximately)?: }Allow about one hour for downloads, installation and builds, depending on network and CPU speed.
+  \item {\bf How much time is needed to complete experiments (approximately)?: }4--5 hours after setup.
+  \item {\bf Publicly available?: }\ifx\pbdoi\empty Public release on Zenodo is planned.\else See the access status in the Zenodo record.\fi
+  \item {\bf Code licenses (if publicly available)?: }Most code is GPL-2.0-only. See \path{LICENSE} and \path{LICENSES/} for component licenses.
+  \item {\bf Data licenses (if publicly available)?: }No separate data license is specified.
+  \item {\bf Archived (provide DOI)?: }\ifx\pbdoi\empty Zenodo version DOI pending.\else\href{https://doi.org/\pbdoi}{\texttt{\pbdoi}}.\fi
+\end{itemize}
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Description}
+
+\subsubsection{How to access}
+The review submission includes \path{protobridge-ae.tar.gz} and
+\path{SHA256SUMS}. The archive contains the evaluated Git revision
+and its Git LFS objects. We request the IEEE Open Research Objects
+(ORO) badge.
+
+\subsubsection{Hardware dependencies}
+The reference host had two Xeon Platinum 8358 processors and
+2\,TiB of RAM. Accelerator measurements are supplied as inputs.
+
+\subsubsection{Software dependencies}
+Fig.~9 runs the analytical, ns-3 and HTSim backends of
+\href{https://github.com/astra-sim/astra-sim/tree/518bd513ae110428cd62eb60efc0f3993fd53c70}{ASTRA-sim}
+and uses \href{https://gitcode.com/open-usim/ns-3-ub/commit/7faa8f2fa91edc26661b5e10df87c7ade05d5929}{ns-3-UB}
+for the independent UB reference. Fig.~13 runs the
+\href{https://github.com/aliyun/SimAI/tree/f5efb5a93ea9be7db25a8843f9f7ff54044f6062}{SimAI}
+analytical CLI. Before running the full suite, follow the external
+checkout and build commands in \path{doc/AE_REPRODUCE.md}. The ASTRA-sim
+build uses Boost, protobuf 3.21.12 and MPI. The guide
+also gives the CoreWeave revision used to verify the measurements.
+Install the pinned Python packages from \path{scripts/ae/requirements.txt}.
+
+\subsubsection{Data sets}
+The archive includes collective and serving workloads, simulator
+references and hardware scans. Fig.~9 uses out-of-place AllReduce
+latencies from \href{https://github.com/coreweave/nccl-tests/blob/5df7d3a3b35458c4663fb457edd79ab5c3962644/README.md#single-rack}{CoreWeave's single-rack GB200 NVL72 measurements}.
+
+\subsubsection{Models}
+ProtoBridge uses its packet simulator to measure communication
+latency. The analytical surrogate predicts latency for candidate
+designs, and the serving model uses communication costs to estimate
+throughput and interactivity.
+
+\subsection{Installation}
+In the directory containing the two downloaded files, run
+\begin{lstlisting}
+sha256sum -c SHA256SUMS
+tar -xzf protobridge-ae.tar.gz
+cd protobridge-ae
+git lfs fsck --objects HEAD
+python3.11 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r scripts/ae/requirements.txt
+\end{lstlisting}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Experiment workflow}
+Run the full suite from the repository root.
+\begin{lstlisting}
+scripts/ae/run_full.sh
+\end{lstlisting}
+For an individual figure, switch to the scripts directory.
+\begin{lstlisting}
+cd scripts/ae/figures
+\end{lstlisting}
+The output paths below are relative to \path{runs/paper/} in the repository
+root. An empty output directory starts a fresh experiment.
+
+\subsubsection{Fabric mechanisms (Fig.~6)}
+Run the single-mechanism packet benchmarks, operation sweep and
+joint credit/contention and credit/retry benchmarks.
+\begin{lstlisting}
+python fig06.py
+\end{lstlisting}
+Compare measured and predicted values in
+\path{mechanisms/formula-validation.csv} and
+\path{mechanisms/joint_validation.csv}.
+
+\subsubsection{AllReduce latency prediction error (Fig.~7)}
+First, build ProtoBridge and measure AllReduce and AllToAll latency with
+the following command.
+\begin{lstlisting}
+python surrogate_packets.py --workers 24
+\end{lstlisting}
+For each configuration, the script saves the mean latency of the
+completed runs. Figs.~7, 11 and~12 all use these measurements, so
+run this step once. If you set \texttt{--output DIR}, pass the same
+directory to this command and to the scripts for Figs.~7, 11 and~12.
+
+For Fig.~7, compare the AllReduce latency predicted by each model
+(the ProtoBridge surrogate and the latency-bandwidth model) with
+the mean latency from the ProtoBridge packet simulation.
+\begin{lstlisting}
+python fig07.py
+\end{lstlisting}
+Inspect \path{surrogate-figures/packets/runs.csv} for individual
+run statuses. \path{fig07/algo.csv} and \path{fig07/data_size.csv}
+give sample counts and mean absolute percentage error (MAPE) by
+algorithm and payload size, respectively.
+
+\subsubsection{Platform fidelity (Fig.~9)}
+Run H200, C500, NVL72 and UB simulations, the independent UB
+reference and the ASTRA-sim backends.
+\begin{lstlisting}
+python fig09.py
+\end{lstlisting}
+Use \path{ub/paired-latencies.csv} to compare ProtoBridge with ns-3-UB
+and \path{figures/fidelity-summary.json} to compare ProtoBridge and
+the ASTRA-sim backends on each platform.
+
+\subsubsection{H200 curves and PEX ablation (Fig.~10)}
+Run the H200 payload-size sweep and compare the 4\,MiB tree
+AllReduce controls.
+\begin{lstlisting}
+python fig10.py
+\end{lstlisting}
+\path{fig10/h200-curves.csv} gives latency by payload size.
+Compare the controls in \path{fig10/ablation-medians.csv} and
+inspect individual seeds in \path{fig10/ablation-seeds.csv}.
+
+\subsubsection{Surrogate predictions and ranking (Fig.~11)}
+Use the ProtoBridge packet measurements from the first step of Fig.~7 to evaluate
+the surrogate's latency predictions for FEC-enabled configurations
+and rank the designs.
+\begin{lstlisting}
+python fig11.py
+\end{lstlisting}
+\path{fig11/predictions.csv} pairs predictions with seed means.
+\path{fig11/summary.json} records the configuration count, MAPE,
+95th-percentile error and correctly ordered pairs. The ranking
+calculation excludes pairs tied in either measured or predicted latency.
+
+\subsubsection{Model baselines and simulation budget (Fig.~12)}
+Use the ProtoBridge packet measurements from the first step of Fig.~7.
+Run the original grouped holdout for panel~(a), refit after excluding
+each workload group in turn for panel~(b), and measure the
+candidate budgets in panel~(c).
+\begin{lstlisting}
+python fig12.py
+\end{lstlisting}
+The script shuffles configuration families with a fixed seed and keeps
+credit variants together. \path{fig12/split.csv} lists the training
+and test assignments. Use \path{fig12/accuracy.csv} for panel~(a),
+\path{fig12/holdouts.csv} for panel~(b) and
+\path{fig12/budget-summary.csv} for panel~(c).
+
+\subsubsection{End-to-end serving (Fig.~13)}
+Run SimAI and the surrogate with the same tensor-parallelism and
+batch-size settings.
+\begin{lstlisting}
+python fig13.py
+\end{lstlisting}
+Use \path{simai/e2e.csv} to compare time to first token, time per
+output token and throughput for each configuration.
+
+\subsubsection{Memory-pool gain (Fig.~14)}
+For each model, search the original pool candidate table and optimize
+parallelism. Then select the G1 endpoints from the measured results.
+\begin{lstlisting}
+python fig14.py
+\end{lstlisting}
+To compute the G1 throughput gain, divide the pool throughput by the
+no-pool throughput in \path{fig14/g1-selected.csv}.
+\path{fig14/designs.csv} lists the optimized designs and
+\path{fig14/frontier.csv} lists the frontier points.
+\path{fig14/search/} contains raw per-partition results.
+
+\subsubsection{HBF sensitivity (Fig.~16)}
+Vary read bandwidth and access latency separately in the HBF
+serving configuration.
+\begin{lstlisting}
+python fig16.py
+\end{lstlisting}
+\path{fig16/sensitivity.csv} contains absolute metrics and values
+normalized to the reference setting of 3,200\,GB/s per node and
+20\,$\mu$s access latency.
+
+\subsubsection{Optical-link operations (Fig.~17)}
+Run the serving operations under each optical-link profile.
+\begin{lstlisting}
+python fig17.py
+\end{lstlisting}
+Inspect individual measurements in \path{cpo/paper-operations/runs.csv}.
+\path{cpo/operations/summary.json} compares latencies and
+retransmission counts with the operator records.
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\subsection{Evaluation and expected results}
+To evaluate overall surrogate accuracy and pairwise ranking, run
+the following command from \path{scripts/ae/figures/}.
+\begin{lstlisting}
+python ../reproduce.py paper-claims --workers 32
+\end{lstlisting}
+For MAPE, the estimator averages successful seeds within each
+configuration and weights configurations equally. See
+\path{headlines/analysis/surrogate-summary.json}. For ranking, it
+compares designs with the same GPU count and message size, using only
+configurations with a complete set of runs. See
+\path{headlines/analysis/ranking-by-workload.csv}. In \path{results.csv},
+\texttt{matches\_printed\_precision} compares each listed measurement
+at the paper's printed precision. See \path{doc/AE_REPRODUCE.md} for
+known differences by figure.
+\endgroup

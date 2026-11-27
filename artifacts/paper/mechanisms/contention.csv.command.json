@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/native-final/build/scratch/ns3.47-contention-surrogate-validation"
+  ],
+  "cwd": "/share_data/zhuyu/ns-3.47",
+  "timeout_s": 300.0,
+  "started_utc": "2026-11-17T07:11:42.887941+00:00",
+  "exit_code": 0,
+  "finished_utc": "2026-11-17T07:12:14.266897+00:00",
+  "elapsed_s": 31.378975063562393
+}

@@ -1,0 +1,23 @@
+# ProtoBridge
+
+ProtoBridge is an ns-3-based simulator for studying how scale-up protocols affect collective latency and LLM serving performance. This artifact accompanies *Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration*. The simulations run on CPUs. The archive includes the hardware measurements used for comparison.
+
+## Run the experiments
+
+1. Follow the [installation guide](doc/AE_REPRODUCE.md#environment) to unpack the review archive or initialize a Git checkout and install the Python packages. For the full suite, also build the [external baselines](doc/AE_REPRODUCE.md#external-baselines).
+2. To run one experiment, choose a command from the [figure index](doc/AE_REPRODUCE.md#run-an-individual-experiment). For example, from the repository root, run the Figure 16 memory-pool sensitivity experiment:
+
+   ```bash
+   python scripts/ae/figures/fig16.py
+   ```
+
+   Read the bandwidth and latency measurements in `runs/paper/fig16/sensitivity.csv`. Figures 7, 11 and 12 share the packet runs produced by `surrogate_packets.py`.
+3. To run the full suite from the repository root:
+
+   ```bash
+   scripts/ae/run_full.sh
+   ```
+
+   Allow roughly 4–5 hours after setup with the default 16 CPU workers. The driver writes `runs/paper/REPORT.md`, `runs/paper/results.csv` and per-experiment logs. The archived reference measurements are in [Paper results](artifacts/paper/REPORT.md).
+
+[Artifact appendix](doc/ae.tex) · [中文指南](AE.md) · [Source licenses](LICENSE)

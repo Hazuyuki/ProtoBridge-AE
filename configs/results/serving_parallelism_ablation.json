@@ -1,0 +1,565 @@
+{
+  "dcp_rescued_designs": {
+    "pool": 192185,
+    "scale": 175878
+  },
+  "groups": {
+    "pool/DCP/deepseek-v3/128k": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 102914,
+      "median_speedup": 54.252752343286375,
+      "p95_speedup": 3337.033994184507,
+      "max_speedup": 96050.39489157643,
+      "selected_size_counts": {
+        "8": 38489,
+        "16": 28718,
+        "1": 21635,
+        "4": 11586,
+        "2": 2486
+      }
+    },
+    "pool/DCP/deepseek-v3/1m": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 56024,
+      "median_speedup": 70.46083978179927,
+      "p95_speedup": 2119.4851841663717,
+      "max_speedup": 114796.31909054505,
+      "selected_size_counts": {
+        "8": 26494,
+        "16": 17915,
+        "4": 8887,
+        "2": 1412,
+        "1": 1316
+      }
+    },
+    "pool/DCP/glm-5.2/128k": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 99424,
+      "median_speedup": 4.82361027138242,
+      "p95_speedup": 29.323300919191723,
+      "max_speedup": 2500.5414744088093,
+      "selected_size_counts": {
+        "1": 39299,
+        "8": 25247,
+        "4": 17641,
+        "16": 13534,
+        "2": 3703
+      }
+    },
+    "pool/DCP/glm-5.2/1m": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 52933,
+      "median_speedup": 4.527978297592631,
+      "p95_speedup": 38.33698779063067,
+      "max_speedup": 836.3238798423698,
+      "selected_size_counts": {
+        "1": 19937,
+        "8": 18378,
+        "16": 7947,
+        "4": 5682,
+        "2": 989
+      }
+    },
+    "pool/DCP/qwen3-235b/128k": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 110735,
+      "median_speedup": 2.798570153343011,
+      "p95_speedup": 307.66285856914857,
+      "max_speedup": 44713.09522069837,
+      "selected_size_counts": {
+        "1": 35061,
+        "2": 33568,
+        "4": 24123,
+        "8": 13897,
+        "16": 4086
+      }
+    },
+    "pool/DCP/qwen3-235b/1m": {
+      "study": "pool",
+      "optimization": "DCP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 67217,
+      "median_speedup": 2.8079406491637657,
+      "p95_speedup": 294.09515732833546,
+      "max_speedup": 47821.24323854738,
+      "selected_size_counts": {
+        "2": 23735,
+        "4": 16899,
+        "1": 12545,
+        "8": 10846,
+        "16": 3192
+      }
+    },
+    "pool/DeepEP/deepseek-v3/128k": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 106233,
+      "median_speedup": 1.0000000337035486,
+      "p95_speedup": 1.0530475065169336,
+      "max_speedup": 1.3333148364700507,
+      "selected_size_counts": {
+        "2": 106233
+      }
+    },
+    "pool/DeepEP/deepseek-v3/1m": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 69466,
+      "median_speedup": 1.0000000009120644,
+      "p95_speedup": 1.000000513314336,
+      "max_speedup": 1.0595766344036939,
+      "selected_size_counts": {
+        "2": 69466
+      }
+    },
+    "pool/DeepEP/glm-5.2/128k": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 104885,
+      "median_speedup": 1.0000012688399924,
+      "p95_speedup": 1.0875330138415678,
+      "max_speedup": 1.33487446316972,
+      "selected_size_counts": {
+        "2": 104885
+      }
+    },
+    "pool/DeepEP/glm-5.2/1m": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 66910,
+      "median_speedup": 1.0000005729520138,
+      "p95_speedup": 1.0298953817555394,
+      "max_speedup": 1.2652726761679538,
+      "selected_size_counts": {
+        "2": 66910
+      }
+    },
+    "pool/DeepEP/qwen3-235b/128k": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 51711,
+      "median_speedup": 1.0000000043151236,
+      "p95_speedup": 1.0227732530922742,
+      "max_speedup": 1.2372967362445346,
+      "selected_size_counts": {
+        "2": 51711
+      }
+    },
+    "pool/DeepEP/qwen3-235b/1m": {
+      "study": "pool",
+      "optimization": "DeepEP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 34607,
+      "median_speedup": 1.0000000001693723,
+      "p95_speedup": 1.0000000330699366,
+      "max_speedup": 1.0357213212966425,
+      "selected_size_counts": {
+        "2": 34607
+      }
+    },
+    "pool/PCP/deepseek-v3/128k": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 108537,
+      "median_speedup": 2.0600771708778507,
+      "p95_speedup": 27.026163646286367,
+      "max_speedup": 187.3565747242637,
+      "selected_size_counts": {
+        "16": 56434,
+        "8": 50724,
+        "4": 1379
+      }
+    },
+    "pool/PCP/deepseek-v3/1m": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 78580,
+      "median_speedup": 1.1313071717035605,
+      "p95_speedup": 7.222648745232309,
+      "max_speedup": 43.19757292397232,
+      "selected_size_counts": {
+        "16": 43018,
+        "8": 33058,
+        "4": 1377,
+        "2": 612,
+        "1": 515
+      }
+    },
+    "pool/PCP/glm-5.2/128k": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 89857,
+      "median_speedup": 4.479200687623959,
+      "p95_speedup": 68.91740725959795,
+      "max_speedup": 198.64593728427187,
+      "selected_size_counts": {
+        "16": 46384,
+        "8": 43121,
+        "4": 352
+      }
+    },
+    "pool/PCP/glm-5.2/1m": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 63976,
+      "median_speedup": 2.151173654956696,
+      "p95_speedup": 48.00117678880612,
+      "max_speedup": 113.50384816723198,
+      "selected_size_counts": {
+        "16": 35025,
+        "8": 27767,
+        "4": 588,
+        "2": 408,
+        "1": 188
+      }
+    },
+    "pool/PCP/qwen3-235b/128k": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 53558,
+      "median_speedup": 2.7212972952401087,
+      "p95_speedup": 33.311260294493984,
+      "max_speedup": 78.4183375718512,
+      "selected_size_counts": {
+        "16": 31235,
+        "8": 22071,
+        "4": 252
+      }
+    },
+    "pool/PCP/qwen3-235b/1m": {
+      "study": "pool",
+      "optimization": "PCP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 40608,
+      "median_speedup": 1.1283587820737413,
+      "p95_speedup": 7.57879777807349,
+      "max_speedup": 17.061536975179845,
+      "selected_size_counts": {
+        "16": 24728,
+        "8": 14244,
+        "4": 1333,
+        "2": 303
+      }
+    },
+    "scale/DCP/deepseek-v3/128k": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 532546,
+      "median_speedup": 1.0,
+      "p95_speedup": 1456.713383865035,
+      "max_speedup": 4726.28500097258,
+      "selected_size_counts": {
+        "8": 138110,
+        "16": 130062,
+        "1": 114270,
+        "4": 76941,
+        "2": 73163
+      }
+    },
+    "scale/DCP/deepseek-v3/1m": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 472108,
+      "median_speedup": 2.1087882738120998,
+      "p95_speedup": 1799.5065491194803,
+      "max_speedup": 2391.991130162371,
+      "selected_size_counts": {
+        "8": 129786,
+        "1": 106786,
+        "16": 101370,
+        "4": 68793,
+        "2": 65373
+      }
+    },
+    "scale/DCP/glm-5.2/128k": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 516979,
+      "median_speedup": 1.0,
+      "p95_speedup": 7.251503628142522,
+      "max_speedup": 27.22596044630662,
+      "selected_size_counts": {
+        "1": 165395,
+        "8": 113130,
+        "4": 83227,
+        "16": 81640,
+        "2": 73587
+      }
+    },
+    "scale/DCP/glm-5.2/1m": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 466131,
+      "median_speedup": 1.0,
+      "p95_speedup": 13.646892123975123,
+      "max_speedup": 38.33703819901502,
+      "selected_size_counts": {
+        "1": 158839,
+        "8": 102085,
+        "4": 76176,
+        "2": 66957,
+        "16": 62074
+      }
+    },
+    "scale/DCP/qwen3-235b/128k": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 588912,
+      "median_speedup": 2.2659422619289007,
+      "p95_speedup": 417.80208462957785,
+      "max_speedup": 5068.753917510205,
+      "selected_size_counts": {
+        "1": 153234,
+        "8": 144253,
+        "2": 118409,
+        "4": 102760,
+        "16": 70256
+      }
+    },
+    "scale/DCP/qwen3-235b/1m": {
+      "study": "scale",
+      "optimization": "DCP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 396698,
+      "median_speedup": 1.1113466846947202,
+      "p95_speedup": 264.90172488572074,
+      "max_speedup": 5213.086759712088,
+      "selected_size_counts": {
+        "1": 120684,
+        "8": 97129,
+        "2": 79267,
+        "4": 70509,
+        "16": 29109
+      }
+    },
+    "scale/DeepEP/deepseek-v3/128k": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 518982,
+      "median_speedup": 1.0000000476116495,
+      "p95_speedup": 1.3114418532183107,
+      "max_speedup": 1.4211434896398727,
+      "selected_size_counts": {
+        "2": 518982
+      }
+    },
+    "scale/DeepEP/deepseek-v3/1m": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 380304,
+      "median_speedup": 1.0000000017955462,
+      "p95_speedup": 1.0040537638289841,
+      "max_speedup": 1.3876809347789762,
+      "selected_size_counts": {
+        "2": 380304
+      }
+    },
+    "scale/DeepEP/glm-5.2/128k": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 486900,
+      "median_speedup": 1.0000053040437944,
+      "p95_speedup": 1.3121449959463491,
+      "max_speedup": 1.3421568130977946,
+      "selected_size_counts": {
+        "2": 486900
+      }
+    },
+    "scale/DeepEP/glm-5.2/1m": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 363708,
+      "median_speedup": 1.0000020238068832,
+      "p95_speedup": 1.3153274021046122,
+      "max_speedup": 1.3592093315176086,
+      "selected_size_counts": {
+        "2": 363708
+      }
+    },
+    "scale/DeepEP/qwen3-235b/128k": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 384636,
+      "median_speedup": 1.000000014893884,
+      "p95_speedup": 1.3162145761682296,
+      "max_speedup": 1.425524614702778,
+      "selected_size_counts": {
+        "2": 384636
+      }
+    },
+    "scale/DeepEP/qwen3-235b/1m": {
+      "study": "scale",
+      "optimization": "DeepEP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 278379,
+      "median_speedup": 1.0000000008945364,
+      "p95_speedup": 1.004155939704739,
+      "max_speedup": 1.3766231714072865,
+      "selected_size_counts": {
+        "2": 278379
+      }
+    },
+    "scale/PCP/deepseek-v3/128k": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "deepseek-v3",
+      "context": "128k",
+      "matched_designs": 528342,
+      "median_speedup": 2.797793831034358,
+      "p95_speedup": 10.233458214401333,
+      "max_speedup": 38.633921351060465,
+      "selected_size_counts": {
+        "16": 170840,
+        "8": 136663,
+        "4": 75093,
+        "2": 73553,
+        "1": 72193
+      }
+    },
+    "scale/PCP/deepseek-v3/1m": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "deepseek-v3",
+      "context": "1m",
+      "matched_designs": 431674,
+      "median_speedup": 1.3087995291227068,
+      "p95_speedup": 3.2617737957243262,
+      "max_speedup": 19.946914390427736,
+      "selected_size_counts": {
+        "16": 148402,
+        "8": 110444,
+        "4": 58521,
+        "2": 57922,
+        "1": 56385
+      }
+    },
+    "scale/PCP/glm-5.2/128k": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "glm-5.2",
+      "context": "128k",
+      "matched_designs": 452997,
+      "median_speedup": 8.041174649200105,
+      "p95_speedup": 40.834239719880074,
+      "max_speedup": 162.4431919374052,
+      "selected_size_counts": {
+        "16": 143121,
+        "8": 117364,
+        "2": 65500,
+        "1": 64159,
+        "4": 62853
+      }
+    },
+    "scale/PCP/glm-5.2/1m": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "glm-5.2",
+      "context": "1m",
+      "matched_designs": 375786,
+      "median_speedup": 3.9466232748960564,
+      "p95_speedup": 18.3550856346989,
+      "max_speedup": 87.13239569362007,
+      "selected_size_counts": {
+        "16": 125972,
+        "8": 96277,
+        "2": 52393,
+        "1": 51194,
+        "4": 49950
+      }
+    },
+    "scale/PCP/qwen3-235b/128k": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "qwen3-235b",
+      "context": "128k",
+      "matched_designs": 344017,
+      "median_speedup": 2.6796370313078475,
+      "p95_speedup": 10.57783093106392,
+      "max_speedup": 51.00931893651077,
+      "selected_size_counts": {
+        "16": 114638,
+        "8": 80720,
+        "2": 49889,
+        "4": 49845,
+        "1": 48925
+      }
+    },
+    "scale/PCP/qwen3-235b/1m": {
+      "study": "scale",
+      "optimization": "PCP",
+      "model": "qwen3-235b",
+      "context": "1m",
+      "matched_designs": 275102,
+      "median_speedup": 1.435163868904584,
+      "p95_speedup": 3.0866696937459044,
+      "max_speedup": 13.351874208916678,
+      "selected_size_counts": {
+        "16": 98104,
+        "8": 63361,
+        "2": 38369,
+        "4": 37799,
+        "1": 37469
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "allgather-4gpu": {
+    "fit_mape_percent": 11.953651072481705,
+    "wire_efficiency": 0.828,
+    "startup_ns": 4131
+  },
+  "allreduce-4gpu": {
+    "fit_mape_percent": 11.461467908781604,
+    "wire_efficiency": 0.848,
+    "startup_ns": 0
+  },
+  "alltoall-4gpu": {
+    "fit_mape_percent": 8.920500484982943,
+    "wire_efficiency": 0.663,
+    "startup_ns": 6736
+  },
+  "reducescatter-4gpu": {
+    "fit_mape_percent": 11.088416023002297,
+    "wire_efficiency": 0.82,
+    "startup_ns": 5335
+  },
+  "allgather-8gpu": {
+    "fit_mape_percent": 18.72561026161367,
+    "wire_efficiency": 1.0,
+    "startup_ns": 7712
+  },
+  "allreduce-8gpu": {
+    "fit_mape_percent": 11.526053942425587,
+    "wire_efficiency": 0.502,
+    "startup_ns": 2538
+  },
+  "alltoall-8gpu": {
+    "fit_mape_percent": 4.088268181786787,
+    "wire_efficiency": 0.253,
+    "startup_ns": 12903
+  },
+  "reducescatter-8gpu": {
+    "fit_mape_percent": 5.185339245036982,
+    "wire_efficiency": 0.55,
+    "startup_ns": 10789
+  }
+}

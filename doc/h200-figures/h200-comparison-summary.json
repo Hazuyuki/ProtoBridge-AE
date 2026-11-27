@@ -1,0 +1,80 @@
+{
+  "ring-allreduce-simple": {
+    "bw_gbps": 2800,
+    "avg_err_analytical_pct": 13.1,
+    "avg_err_ns3_pct": 9.3,
+    "num_sizes": 18
+  },
+  "ring-allreduce-ll": {
+    "bw_gbps": 3000,
+    "avg_err_analytical_pct": 10.8,
+    "avg_err_ns3_pct": 17.9,
+    "num_sizes": 18
+  },
+  "ring-allreduce-ll128": {
+    "bw_gbps": 3000,
+    "avg_err_analytical_pct": 19.4,
+    "avg_err_ns3_pct": 10.6,
+    "num_sizes": 18
+  },
+  "ring-allgather-simple": {
+    "bw_gbps": 2800,
+    "avg_err_analytical_pct": 17.0,
+    "avg_err_ns3_pct": 12.3,
+    "num_sizes": 18
+  },
+  "ring-allgather-ll": {
+    "bw_gbps": 3000,
+    "avg_err_analytical_pct": 20.2,
+    "avg_err_ns3_pct": 29.0,
+    "num_sizes": 18
+  },
+  "ring-allgather-ll128": {
+    "bw_gbps": 3000,
+    "avg_err_analytical_pct": 22.6,
+    "avg_err_ns3_pct": 29.5,
+    "num_sizes": 18
+  },
+  "ring-alltoall-simple": {
+    "bw_gbps": 2400,
+    "avg_err_analytical_pct": 14.9,
+    "avg_err_ns3_pct": 14.9,
+    "num_sizes": 18
+  },
+  "collnetdirect-alltoall-simple": {
+    "bw_gbps": 2400,
+    "avg_err_analytical_pct": 16.7,
+    "avg_err_ns3_pct": 16.9,
+    "num_sizes": 18
+  },
+  "tree-allreduce-ll": {
+    "bw_gbps": 850,
+    "avg_err_analytical_pct": 18.7,
+    "avg_err_ns3_pct": 5.4,
+    "num_sizes": 18
+  },
+  "tree-allreduce-ll128": {
+    "bw_gbps": 900,
+    "avg_err_analytical_pct": 10.6,
+    "avg_err_ns3_pct": 7.9,
+    "num_sizes": 18
+  },
+  "tree-allreduce-simple": {
+    "bw_gbps": 900,
+    "avg_err_analytical_pct": 37.3,
+    "avg_err_ns3_pct": 32.0,
+    "num_sizes": 18
+  },
+  "nvls-allreduce-simple": {
+    "bw_gbps": 2400,
+    "avg_err_analytical_pct": 10.3,
+    "avg_err_ns3_pct": 8.6,
+    "num_sizes": 18
+  },
+  "nvls-allgather-simple": {
+    "bw_gbps": 3000,
+    "avg_err_analytical_pct": 13.6,
+    "avg_err_ns3_pct": 7.3,
+    "num_sizes": 18
+  }
+}

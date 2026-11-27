@@ -1,0 +1,5 @@
+{
+  "path": "configs/results/case1_frontier_ns3_validation/task_manifest.csv",
+  "sha256": "1a4b104f1a7eebe071cabbaf07e9f1a5d5febd4eff886a45f65cb22117f4a841",
+  "purpose": "command replay only; archived latency/status values are not imported"
+}

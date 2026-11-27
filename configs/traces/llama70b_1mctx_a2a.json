@@ -1,0 +1,18 @@
+{
+  "model": "llama-70b-1mctx-pdsplit-a2a",
+  "description": "70B LLM 1M context, PD-split EP serving. Pipeline: Step N AlltoAll overlaps with Step N+1 remote KV block migration. Each step: AlltoAll (256MB EP) + KV read (256MB remote block from memory node).",
+  "workload_phases": [
+    {
+      "is_compute": "false",
+      "is_memory": "false",
+      "collective": "alltoall",
+      "data_size": 268435456
+    },
+    {
+      "is_compute": "false",
+      "is_memory": "true",
+      "memoryType": "kv_read",
+      "data_size": 268435456
+    }
+  ]
+}

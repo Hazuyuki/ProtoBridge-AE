@@ -1,0 +1,13 @@
+model,media,metric,unit,paper
+deepseek-v3,oe,ttft,s,63.49
+deepseek-v3,cpo,ttft,s,63.22
+deepseek-v3,oe,tpot,ms,24.75
+deepseek-v3,cpo,tpot,ms,24.02
+glm-5.2,oe,ttft,s,3.834
+glm-5.2,cpo,ttft,s,3.543
+glm-5.2,oe,tpot,ms,9.252
+glm-5.2,cpo,tpot,ms,8.386
+qwen3-235b,oe,ttft,s,39.1
+qwen3-235b,cpo,ttft,s,38.85
+qwen3-235b,oe,tpot,ms,12.79
+qwen3-235b,cpo,tpot,ms,13.11

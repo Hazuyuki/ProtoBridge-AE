@@ -1,0 +1,8 @@
+mechanism,cases,metric,mean_error,max_error
+link,18,relative_error_pct,7.165801954596535e-12,3.1714717411662745e-11
+credit,23,relative_error_pct,2.1099122451348095e-12,1.0539110440531684e-11
+contention,10,relative_error_pct,1.5451344808070644e-14,4.6385048335650944e-14
+fec,6,absolute_probability,3.3567097238477953e-16,9.512196938324738e-16
+fec_wire,7,relative_error_pct,0.0,0.0
+retry,2,relative_error_pct,0.0,0.0
+retry_buffer,1,relative_error_pct,0.0,0.0

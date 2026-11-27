@@ -1,0 +1,6 @@
+# Preserve exact bytes of hashed AE results and inputs.
+artifacts/** -text
+configs/ae/** -text
+configs/results/** -text
+artifacts/paper/headlines/inputs/legacy-parent-source.tar.gz filter=lfs diff=lfs merge=lfs -text
+configs/results/pool_dse/pool_dse_candidates_full.csv filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,4 @@
+CONFIG: ber=1e-06 berTiers=[intraNodeE=0,intraRackE=0,interRackE=0,interRackO=0] plr=0 errMode=independent fec=0/0/0 llr=gobackn vcCredits=128 llrBuf=1000 memBW=0 contention=[0.7,0.2,0.1] slo=100ms
+NS_ASSERT failed, cond="m_nBytes.Get() >= item->GetSize()", +0.025547734s -1 file=/share_data/zhuyu/ns-3.47/artifacts/ae_two_claims_20261117/legacy-source/src/network/utils/queue.h, line=551
+NS_FATAL, terminating
+terminate called without an active exception

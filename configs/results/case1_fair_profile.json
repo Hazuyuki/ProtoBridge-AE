@@ -1,0 +1,2565 @@
+{
+  "model": "Case I fair 18-by-200-Gb/s bundle calibration",
+  "factor_applies_to": "variable_transfer",
+  "physical_links_per_gpu": 18,
+  "physical_link_rate_gbps": 200.0,
+  "endpoint_bandwidth_gbps": 3600.0,
+  "samples": 200,
+  "failed_runs": 0,
+  "families": {
+    "3levelhier": {
+      "samples": 20,
+      "median_factor": 19.75975497763038,
+      "by_participants": {
+        "4": 15.977947041392326,
+        "8": 26.16455892519075,
+        "16": 22.722035646438595,
+        "32": 24.154888665638904,
+        "64": 27.061104098685476
+      }
+    },
+    "dragonflyplus": {
+      "samples": 20,
+      "median_factor": 13.014636933803558,
+      "by_participants": {
+        "4": 13.014636933803558,
+        "8": 22.563549632928808,
+        "16": 22.217795252799984,
+        "32": 22.094377183765324,
+        "64": 22.193188029351962
+      }
+    },
+    "fattree": {
+      "samples": 20,
+      "median_factor": 1.6846166540315264,
+      "by_participants": {
+        "4": 0.926423817873001,
+        "8": 1.506963554693728,
+        "16": 2.254605293273926,
+        "32": 3.061248968344697,
+        "64": 4.01168521029068
+      }
+    },
+    "hypercube": {
+      "samples": 20,
+      "median_factor": 2.687796950340271,
+      "by_participants": {
+        "4": 2.5590509176254272,
+        "8": 3.6891390170369833,
+        "16": 4.6203285455703735,
+        "32": 5.551039211211666,
+        "64": 6.500908306666783
+      }
+    },
+    "leafspine": {
+      "samples": 20,
+      "median_factor": 14.59473744034767,
+      "by_participants": {
+        "4": 14.59473744034767,
+        "8": 24.62358194954541,
+        "16": 14.098733663558958,
+        "32": 13.652093607726876,
+        "64": 13.91010557442836
+      }
+    },
+    "mesh2d": {
+      "samples": 20,
+      "median_factor": 2.529853954911232,
+      "by_participants": {
+        "4": 2.529853954911232,
+        "8": 2.3660436272621155,
+        "16": 6.402254104614258,
+        "32": 7.265758129858201,
+        "64": 16.565918922424316
+      }
+    },
+    "multiplane": {
+      "samples": 20,
+      "median_factor": 5.953721702098846,
+      "by_participants": {
+        "4": 5.953721702098846,
+        "8": 5.7003168123109,
+        "16": 5.462408065795898,
+        "32": 5.378564519266928,
+        "64": 5.455868584769114
+      }
+    },
+    "nvl72": {
+      "samples": 20,
+      "median_factor": 3.576725721359253,
+      "by_participants": {
+        "4": 3.576725721359253,
+        "8": 3.4779150571141924,
+        "16": 3.409489989280701,
+        "32": 3.4332708004982235,
+        "64": 3.536045551300049
+      }
+    },
+    "railfattree": {
+      "samples": 20,
+      "median_factor": 5.267987365405094,
+      "by_participants": {
+        "4": 5.238354206085204,
+        "8": 4.522204399108886,
+        "16": 4.112598299980162,
+        "32": 4.971771657032724,
+        "64": 6.203173644958982
+      }
+    },
+    "ring": {
+      "samples": 20,
+      "median_factor": 2.9452890157699585,
+      "by_participants": {
+        "4": 2.9452890157699585,
+        "8": 2.6738271117210393,
+        "16": 2.4515390396118164,
+        "32": 2.324826294376004,
+        "64": 2.265870571136475
+      }
+    }
+  },
+  "fallback_factor": 4.847682252222178,
+  "collectives": {
+    "allreduce": {
+      "samples": 200,
+      "families": {
+        "3levelhier": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 438.8427734374941,
+            "direct_us": 39.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 8.924007415771483,
+            "direct_us": 140.7
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 7.35357403755188,
+            "direct_us": 1660.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 23.03188666701317,
+            "direct_us": 41233.1
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 641.0186144770411,
+            "direct_us": 56.7
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 8.223981273417571,
+            "direct_us": 150.0
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 5.938191803134218,
+            "direct_us": 1565.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 44.10513657696393,
+            "direct_us": 46057.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 1007.6171875000063,
+            "direct_us": 84.4
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 8.256149291992186,
+            "direct_us": 159.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 4.623007774353027,
+            "direct_us": 1308.3
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 37.187922000885,
+            "direct_us": 41609.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 1811.6352188475475,
+            "direct_us": 143.3
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 11.135661018998766,
+            "direct_us": 216.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 4.2112300348827665,
+            "direct_us": 1232.3
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 37.17411631227904,
+            "direct_us": 42980.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 3485.619508219924,
+            "direct_us": 265.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 16.487623288247594,
+            "direct_us": 318.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 4.375489120310396,
+            "direct_us": 1300.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 37.63458490912336,
+            "direct_us": 44213.7
+          }
+        ],
+        "dragonflyplus": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 268.5546874999964,
+            "direct_us": 30.6
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 6.012916564941406,
+            "direct_us": 100.0
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 5.063414573669433,
+            "direct_us": 1148.6
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 20.01635730266571,
+            "direct_us": 35836.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 388.333067602041,
+            "direct_us": 40.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.060507326709982,
+            "direct_us": 98.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 3.664444903938138,
+            "direct_us": 972.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 40.066591939147635,
+            "direct_us": 41842.0
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 510.8398437500031,
+            "direct_us": 50.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.30145263671875,
+            "direct_us": 91.0
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 2.4564504623413086,
+            "direct_us": 702.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 40.13413786888122,
+            "direct_us": 44905.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 582.4468733740871,
+            "direct_us": 56.9
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 3.9198098396039276,
+            "direct_us": 86.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.6054737456259194,
+            "direct_us": 479.7
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 40.26894452792672,
+            "direct_us": 46557.2
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 722.5676729024879,
+            "direct_us": 67.6
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 3.847048666471798,
+            "direct_us": 86.4
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.058897463913137,
+            "direct_us": 326.7
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 40.539327392232124,
+            "direct_us": 47625.4
+          }
+        ],
+        "fattree": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 48.82812499999933,
+            "direct_us": 18.2
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.7772445678710935,
+            "direct_us": 26.4
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.5953013896942139,
+            "direct_us": 148.7
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 1.0756030678749084,
+            "direct_us": 1940.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 77.57692920918369,
+            "direct_us": 20.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.7321883221061861,
+            "direct_us": 27.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.4477099496491102,
+            "direct_us": 132.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 2.2817387872812698,
+            "direct_us": 2397.4
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 154.88281250000094,
+            "direct_us": 26.0
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.1028289794921875,
+            "direct_us": 34.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.5377769470214844,
+            "direct_us": 165.8
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 3.406381607055664,
+            "direct_us": 3825.4
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 294.67595603537865,
+            "direct_us": 36.2
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.5276254898055408,
+            "direct_us": 43.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.4879443380016442,
+            "direct_us": 156.4
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.594872446883853,
+            "direct_us": 5326.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 407.2774943310622,
+            "direct_us": 44.6
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.8416078182575117,
+            "direct_us": 49.2
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.37157076016034674,
+            "direct_us": 124.5
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.1817626023238486,
+            "direct_us": 7275.3
+          }
+        ],
+        "hypercube": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 29.29687500000052,
+            "direct_us": 16.2
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.1157989501953123,
+            "direct_us": 23.2
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.0067224502563477,
+            "direct_us": 128.0
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.002302885055542,
+            "direct_us": 3596.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 60.6863839285709,
+            "direct_us": 18.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.3732910156250004,
+            "direct_us": 32.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.157181603567941,
+            "direct_us": 241.9
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.004987018448967,
+            "direct_us": 6284.1
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 77.63671875000045,
+            "direct_us": 20.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.2302398681640625,
+            "direct_us": 36.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.9520053863525392,
+            "direct_us": 281.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 8.010417222976685,
+            "direct_us": 8974.9
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 96.3961693548383,
+            "direct_us": 23.9
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.0809129284274193,
+            "direct_us": 39.8
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.7328833303143903,
+            "direct_us": 280.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 10.021165493995912,
+            "direct_us": 11597.5
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 116.25744047619135,
+            "direct_us": 27.9
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.9591238839285713,
+            "direct_us": 41.8
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.5510875156947544,
+            "direct_us": 258.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 12.042692729404996,
+            "direct_us": 14158.4
+          }
+        ],
+        "leafspine": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 365.60058593749505,
+            "direct_us": 35.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 8.165836334228516,
+            "direct_us": 130.1
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 6.837695837020874,
+            "direct_us": 1545.5
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 21.023638546466824,
+            "direct_us": 37639.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 548.4195631377553,
+            "direct_us": 50.8
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 7.15109766746054,
+            "direct_us": 132.5
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 5.168014643143634,
+            "direct_us": 1364.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 42.09606623163028,
+            "direct_us": 43960.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 615.0390625000036,
+            "direct_us": 57.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.109024047851562,
+            "direct_us": 104.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 2.89459228515625,
+            "direct_us": 825.0
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 23.088443279266354,
+            "direct_us": 25839.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 656.2987773152939,
+            "direct_us": 61.8
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.125231882784047,
+            "direct_us": 90.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.6774942673952098,
+            "direct_us": 500.2
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 23.178955332669705,
+            "direct_us": 26804.9
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 928.4208475056606,
+            "direct_us": 82.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.460427766484198,
+            "direct_us": 97.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.0962118637534768,
+            "direct_us": 337.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 23.359783382372523,
+            "direct_us": 27449.3
+          }
+        ],
+        "mesh2d": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 16.479492187499783,
+            "direct_us": 16.3
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.0585784912109373,
+            "direct_us": 30.2
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.0035932064056396,
+            "direct_us": 239.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.0011294186115265,
+            "direct_us": 7175.7
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 22.7573939732143,
+            "direct_us": 18.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.7295608520507814,
+            "direct_us": 39.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.6481366498129709,
+            "direct_us": 353.7
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.00252640247345,
+            "direct_us": 8372.0
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 44.67773437500027,
+            "direct_us": 21.5
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.7266998291015624,
+            "direct_us": 40.8
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.5766749382019043,
+            "direct_us": 337.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 12.077808380126953,
+            "direct_us": 13524.2
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 44.29971018145171,
+            "direct_us": 27.9
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.4346909061554939,
+            "direct_us": 46.8
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.2688265615893949,
+            "direct_us": 326.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 14.096825353560908,
+            "direct_us": 16308.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 65.91796874999982,
+            "direct_us": 34.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.4550388881138393,
+            "direct_us": 48.8
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.21772725241524835,
+            "direct_us": 271.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 32.67679895673479,
+            "direct_us": 38391.2
+          }
+        ],
+        "multiplane": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 270.9960937499876,
+            "direct_us": 19.1
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.149841308593751,
+            "direct_us": 33.4
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 4.189610481262206,
+            "direct_us": 249.7
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.757602095603943,
+            "direct_us": 6062.0
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 420.61941964286916,
+            "direct_us": 22.1
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.634857177734375,
+            "direct_us": 34.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 3.152745110648019,
+            "direct_us": 221.1
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.7657764468874255,
+            "direct_us": 7078.3
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 556.6406250000033,
+            "direct_us": 24.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.14276123046875,
+            "direct_us": 33.5
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 2.157211303710937,
+            "direct_us": 166.2
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.782054901123047,
+            "direct_us": 7601.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 697.4546370967713,
+            "direct_us": 27.7
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 3.9426742061491926,
+            "direct_us": 33.2
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.4563529722152215,
+            "direct_us": 120.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.814454832384663,
+            "direct_us": 7891.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 842.6339285714212,
+            "direct_us": 30.5
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 4.032679966517858,
+            "direct_us": 33.9
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.9904588971819196,
+            "direct_us": 88.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.879057203020369,
+            "direct_us": 8094.2
+          }
+        ],
+        "nvl72": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 205.07812499999048,
+            "direct_us": 18.2
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 3.1471252441406254,
+            "direct_us": 26.4
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 2.3835897445678706,
+            "direct_us": 148.7
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.006326198577881,
+            "direct_us": 3600.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 320.17299107143765,
+            "direct_us": 20.5
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 2.942766462053571,
+            "direct_us": 27.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.7917156219482424,
+            "direct_us": 132.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.0130636521748135,
+            "direct_us": 4204.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 427.7343750000025,
+            "direct_us": 22.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 2.7923583984375,
+            "direct_us": 27.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.2888908386230467,
+            "direct_us": 105.5
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.026621580123902,
+            "direct_us": 4519.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 544.3548387096752,
+            "direct_us": 25.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 2.813031596522176,
+            "direct_us": 28.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.8915316674017135,
+            "direct_us": 79.8
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.053510004474271,
+            "direct_us": 4700.3
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 652.90178571428,
+            "direct_us": 27.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 2.964564732142857,
+            "direct_us": 29.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.6212506975446429,
+            "direct_us": 61.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.107526370457241,
+            "direct_us": 4839.3
+          }
+        ],
+        "railfattree": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 446.7773437499793,
+            "direct_us": 21.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 6.036758422851561,
+            "direct_us": 36.9
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 4.439949989318848,
+            "direct_us": 264.1
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 2.4277344346046443,
+            "direct_us": 2188.1
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 690.569196428591,
+            "direct_us": 26.8
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.738394601004463,
+            "direct_us": 39.2
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 3.306014197213309,
+            "direct_us": 231.5
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 2.813541463443211,
+            "direct_us": 2952.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 879.6875000000055,
+            "direct_us": 30.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.107116699218747,
+            "direct_us": 37.9
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 2.0672798156738277,
+            "direct_us": 160.1
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 3.118079900741577,
+            "direct_us": 3503.1
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 1106.269510926114,
+            "direct_us": 35.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 5.428858031591442,
+            "direct_us": 40.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.4786367982036737,
+            "direct_us": 122.3
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.514685282474005,
+            "direct_us": 5233.4
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 1426.0912698412574,
+            "direct_us": 41.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 6.2246171254960325,
+            "direct_us": 44.0
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.117918226453993,
+            "direct_us": 97.5
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 6.18173016442193,
+            "direct_us": 7275.3
+          }
+        ],
+        "ring": [
+          {
+            "participants": 4,
+            "size_bytes": 4096,
+            "calibration_factor": 58.5937500000011,
+            "direct_us": 17.0
+          },
+          {
+            "participants": 4,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.8882751464843752,
+            "direct_us": 28.6
+          },
+          {
+            "participants": 4,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.6808509826660156,
+            "direct_us": 203.4
+          },
+          {
+            "participants": 4,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.002302885055542,
+            "direct_us": 3596.6
+          },
+          {
+            "participants": 8,
+            "size_bytes": 4096,
+            "calibration_factor": 76.90429687500004,
+            "direct_us": 20.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 1048576,
+            "calibration_factor": 1.3426371983119418,
+            "direct_us": 37.3
+          },
+          {
+            "participants": 8,
+            "size_bytes": 16777216,
+            "calibration_factor": 1.0882105146135603,
+            "direct_us": 299.4
+          },
+          {
+            "participants": 8,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.005017025130137,
+            "direct_us": 4196.3
+          },
+          {
+            "participants": 16,
+            "size_bytes": 4096,
+            "calibration_factor": 82.7636718750005,
+            "direct_us": 26.7
+          },
+          {
+            "participants": 16,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.89263916015625,
+            "direct_us": 46.6
+          },
+          {
+            "participants": 16,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.6026029586791992,
+            "direct_us": 352.4
+          },
+          {
+            "participants": 16,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.010438919067383,
+            "direct_us": 4501.0
+          },
+          {
+            "participants": 32,
+            "size_bytes": 4096,
+            "calibration_factor": 85.4098412298389,
+            "direct_us": 39.5
+          },
+          {
+            "participants": 32,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.6285021381993446,
+            "direct_us": 60.8
+          },
+          {
+            "participants": 32,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.3229033562444872,
+            "direct_us": 388.6
+          },
+          {
+            "participants": 32,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.021150450552663,
+            "direct_us": 4662.9
+          },
+          {
+            "participants": 64,
+            "size_bytes": 4096,
+            "calibration_factor": 86.66992187500003,
+            "direct_us": 65.1
+          },
+          {
+            "participants": 64,
+            "size_bytes": 1048576,
+            "calibration_factor": 0.48909868512834825,
+            "direct_us": 87.2
+          },
+          {
+            "participants": 64,
+            "size_bytes": 16777216,
+            "calibration_factor": 0.17472675868443083,
+            "direct_us": 425.8
+          },
+          {
+            "participants": 64,
+            "size_bytes": 268435456,
+            "calibration_factor": 4.042642457144602,
+            "direct_us": 4763.1
+          }
+        ]
+      },
+      "fallback_points": [
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 438.8427734374941,
+          "direct_us": 39.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 8.924007415771483,
+          "direct_us": 140.7
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 7.35357403755188,
+          "direct_us": 1660.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 23.03188666701317,
+          "direct_us": 41233.1
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 641.0186144770411,
+          "direct_us": 56.7
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 8.223981273417571,
+          "direct_us": 150.0
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 5.938191803134218,
+          "direct_us": 1565.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 44.10513657696393,
+          "direct_us": 46057.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 1007.6171875000063,
+          "direct_us": 84.4
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 8.256149291992186,
+          "direct_us": 159.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 4.623007774353027,
+          "direct_us": 1308.3
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 37.187922000885,
+          "direct_us": 41609.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 1811.6352188475475,
+          "direct_us": 143.3
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 11.135661018998766,
+          "direct_us": 216.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 4.2112300348827665,
+          "direct_us": 1232.3
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 37.17411631227904,
+          "direct_us": 42980.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 3485.619508219924,
+          "direct_us": 265.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 16.487623288247594,
+          "direct_us": 318.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 4.375489120310396,
+          "direct_us": 1300.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 37.63458490912336,
+          "direct_us": 44213.7
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 268.5546874999964,
+          "direct_us": 30.6
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 6.012916564941406,
+          "direct_us": 100.0
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 5.063414573669433,
+          "direct_us": 1148.6
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 20.01635730266571,
+          "direct_us": 35836.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 388.333067602041,
+          "direct_us": 40.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.060507326709982,
+          "direct_us": 98.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 3.664444903938138,
+          "direct_us": 972.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 40.066591939147635,
+          "direct_us": 41842.0
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 510.8398437500031,
+          "direct_us": 50.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.30145263671875,
+          "direct_us": 91.0
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 2.4564504623413086,
+          "direct_us": 702.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 40.13413786888122,
+          "direct_us": 44905.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 582.4468733740871,
+          "direct_us": 56.9
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 3.9198098396039276,
+          "direct_us": 86.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.6054737456259194,
+          "direct_us": 479.7
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 40.26894452792672,
+          "direct_us": 46557.2
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 722.5676729024879,
+          "direct_us": 67.6
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 3.847048666471798,
+          "direct_us": 86.4
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.058897463913137,
+          "direct_us": 326.7
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 40.539327392232124,
+          "direct_us": 47625.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 48.82812499999933,
+          "direct_us": 18.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.7772445678710935,
+          "direct_us": 26.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.5953013896942139,
+          "direct_us": 148.7
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 1.0756030678749084,
+          "direct_us": 1940.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 77.57692920918369,
+          "direct_us": 20.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.7321883221061861,
+          "direct_us": 27.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.4477099496491102,
+          "direct_us": 132.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 2.2817387872812698,
+          "direct_us": 2397.4
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 154.88281250000094,
+          "direct_us": 26.0
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.1028289794921875,
+          "direct_us": 34.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.5377769470214844,
+          "direct_us": 165.8
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 3.406381607055664,
+          "direct_us": 3825.4
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 294.67595603537865,
+          "direct_us": 36.2
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.5276254898055408,
+          "direct_us": 43.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.4879443380016442,
+          "direct_us": 156.4
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.594872446883853,
+          "direct_us": 5326.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 407.2774943310622,
+          "direct_us": 44.6
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.8416078182575117,
+          "direct_us": 49.2
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.37157076016034674,
+          "direct_us": 124.5
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.1817626023238486,
+          "direct_us": 7275.3
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 29.29687500000052,
+          "direct_us": 16.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.1157989501953123,
+          "direct_us": 23.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.0067224502563477,
+          "direct_us": 128.0
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.002302885055542,
+          "direct_us": 3596.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 60.6863839285709,
+          "direct_us": 18.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.3732910156250004,
+          "direct_us": 32.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.157181603567941,
+          "direct_us": 241.9
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.004987018448967,
+          "direct_us": 6284.1
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 77.63671875000045,
+          "direct_us": 20.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.2302398681640625,
+          "direct_us": 36.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.9520053863525392,
+          "direct_us": 281.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 8.010417222976685,
+          "direct_us": 8974.9
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 96.3961693548383,
+          "direct_us": 23.9
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.0809129284274193,
+          "direct_us": 39.8
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.7328833303143903,
+          "direct_us": 280.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 10.021165493995912,
+          "direct_us": 11597.5
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 116.25744047619135,
+          "direct_us": 27.9
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.9591238839285713,
+          "direct_us": 41.8
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.5510875156947544,
+          "direct_us": 258.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 12.042692729404996,
+          "direct_us": 14158.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 365.60058593749505,
+          "direct_us": 35.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 8.165836334228516,
+          "direct_us": 130.1
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 6.837695837020874,
+          "direct_us": 1545.5
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 21.023638546466824,
+          "direct_us": 37639.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 548.4195631377553,
+          "direct_us": 50.8
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 7.15109766746054,
+          "direct_us": 132.5
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 5.168014643143634,
+          "direct_us": 1364.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 42.09606623163028,
+          "direct_us": 43960.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 615.0390625000036,
+          "direct_us": 57.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.109024047851562,
+          "direct_us": 104.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 2.89459228515625,
+          "direct_us": 825.0
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 23.088443279266354,
+          "direct_us": 25839.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 656.2987773152939,
+          "direct_us": 61.8
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.125231882784047,
+          "direct_us": 90.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.6774942673952098,
+          "direct_us": 500.2
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 23.178955332669705,
+          "direct_us": 26804.9
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 928.4208475056606,
+          "direct_us": 82.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.460427766484198,
+          "direct_us": 97.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.0962118637534768,
+          "direct_us": 337.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 23.359783382372523,
+          "direct_us": 27449.3
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 16.479492187499783,
+          "direct_us": 16.3
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.0585784912109373,
+          "direct_us": 30.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.0035932064056396,
+          "direct_us": 239.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.0011294186115265,
+          "direct_us": 7175.7
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 22.7573939732143,
+          "direct_us": 18.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.7295608520507814,
+          "direct_us": 39.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.6481366498129709,
+          "direct_us": 353.7
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.00252640247345,
+          "direct_us": 8372.0
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 44.67773437500027,
+          "direct_us": 21.5
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.7266998291015624,
+          "direct_us": 40.8
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.5766749382019043,
+          "direct_us": 337.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 12.077808380126953,
+          "direct_us": 13524.2
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 44.29971018145171,
+          "direct_us": 27.9
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.4346909061554939,
+          "direct_us": 46.8
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.2688265615893949,
+          "direct_us": 326.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 14.096825353560908,
+          "direct_us": 16308.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 65.91796874999982,
+          "direct_us": 34.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.4550388881138393,
+          "direct_us": 48.8
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.21772725241524835,
+          "direct_us": 271.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 32.67679895673479,
+          "direct_us": 38391.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 270.9960937499876,
+          "direct_us": 19.1
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.149841308593751,
+          "direct_us": 33.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 4.189610481262206,
+          "direct_us": 249.7
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.757602095603943,
+          "direct_us": 6062.0
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 420.61941964286916,
+          "direct_us": 22.1
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.634857177734375,
+          "direct_us": 34.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 3.152745110648019,
+          "direct_us": 221.1
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.7657764468874255,
+          "direct_us": 7078.3
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 556.6406250000033,
+          "direct_us": 24.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.14276123046875,
+          "direct_us": 33.5
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 2.157211303710937,
+          "direct_us": 166.2
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.782054901123047,
+          "direct_us": 7601.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 697.4546370967713,
+          "direct_us": 27.7
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 3.9426742061491926,
+          "direct_us": 33.2
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.4563529722152215,
+          "direct_us": 120.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.814454832384663,
+          "direct_us": 7891.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 842.6339285714212,
+          "direct_us": 30.5
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 4.032679966517858,
+          "direct_us": 33.9
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.9904588971819196,
+          "direct_us": 88.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.879057203020369,
+          "direct_us": 8094.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 205.07812499999048,
+          "direct_us": 18.2
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 3.1471252441406254,
+          "direct_us": 26.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 2.3835897445678706,
+          "direct_us": 148.7
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.006326198577881,
+          "direct_us": 3600.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 320.17299107143765,
+          "direct_us": 20.5
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 2.942766462053571,
+          "direct_us": 27.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.7917156219482424,
+          "direct_us": 132.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.0130636521748135,
+          "direct_us": 4204.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 427.7343750000025,
+          "direct_us": 22.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 2.7923583984375,
+          "direct_us": 27.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.2888908386230467,
+          "direct_us": 105.5
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.026621580123902,
+          "direct_us": 4519.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 544.3548387096752,
+          "direct_us": 25.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 2.813031596522176,
+          "direct_us": 28.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.8915316674017135,
+          "direct_us": 79.8
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.053510004474271,
+          "direct_us": 4700.3
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 652.90178571428,
+          "direct_us": 27.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 2.964564732142857,
+          "direct_us": 29.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.6212506975446429,
+          "direct_us": 61.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.107526370457241,
+          "direct_us": 4839.3
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 446.7773437499793,
+          "direct_us": 21.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 6.036758422851561,
+          "direct_us": 36.9
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 4.439949989318848,
+          "direct_us": 264.1
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 2.4277344346046443,
+          "direct_us": 2188.1
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 690.569196428591,
+          "direct_us": 26.8
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.738394601004463,
+          "direct_us": 39.2
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 3.306014197213309,
+          "direct_us": 231.5
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 2.813541463443211,
+          "direct_us": 2952.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 879.6875000000055,
+          "direct_us": 30.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.107116699218747,
+          "direct_us": 37.9
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 2.0672798156738277,
+          "direct_us": 160.1
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 3.118079900741577,
+          "direct_us": 3503.1
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 1106.269510926114,
+          "direct_us": 35.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 5.428858031591442,
+          "direct_us": 40.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.4786367982036737,
+          "direct_us": 122.3
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.514685282474005,
+          "direct_us": 5233.4
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 1426.0912698412574,
+          "direct_us": 41.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 6.2246171254960325,
+          "direct_us": 44.0
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.117918226453993,
+          "direct_us": 97.5
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 6.18173016442193,
+          "direct_us": 7275.3
+        },
+        {
+          "participants": 4,
+          "size_bytes": 4096,
+          "calibration_factor": 58.5937500000011,
+          "direct_us": 17.0
+        },
+        {
+          "participants": 4,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.8882751464843752,
+          "direct_us": 28.6
+        },
+        {
+          "participants": 4,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.6808509826660156,
+          "direct_us": 203.4
+        },
+        {
+          "participants": 4,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.002302885055542,
+          "direct_us": 3596.6
+        },
+        {
+          "participants": 8,
+          "size_bytes": 4096,
+          "calibration_factor": 76.90429687500004,
+          "direct_us": 20.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 1048576,
+          "calibration_factor": 1.3426371983119418,
+          "direct_us": 37.3
+        },
+        {
+          "participants": 8,
+          "size_bytes": 16777216,
+          "calibration_factor": 1.0882105146135603,
+          "direct_us": 299.4
+        },
+        {
+          "participants": 8,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.005017025130137,
+          "direct_us": 4196.3
+        },
+        {
+          "participants": 16,
+          "size_bytes": 4096,
+          "calibration_factor": 82.7636718750005,
+          "direct_us": 26.7
+        },
+        {
+          "participants": 16,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.89263916015625,
+          "direct_us": 46.6
+        },
+        {
+          "participants": 16,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.6026029586791992,
+          "direct_us": 352.4
+        },
+        {
+          "participants": 16,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.010438919067383,
+          "direct_us": 4501.0
+        },
+        {
+          "participants": 32,
+          "size_bytes": 4096,
+          "calibration_factor": 85.4098412298389,
+          "direct_us": 39.5
+        },
+        {
+          "participants": 32,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.6285021381993446,
+          "direct_us": 60.8
+        },
+        {
+          "participants": 32,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.3229033562444872,
+          "direct_us": 388.6
+        },
+        {
+          "participants": 32,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.021150450552663,
+          "direct_us": 4662.9
+        },
+        {
+          "participants": 64,
+          "size_bytes": 4096,
+          "calibration_factor": 86.66992187500003,
+          "direct_us": 65.1
+        },
+        {
+          "participants": 64,
+          "size_bytes": 1048576,
+          "calibration_factor": 0.48909868512834825,
+          "direct_us": 87.2
+        },
+        {
+          "participants": 64,
+          "size_bytes": 16777216,
+          "calibration_factor": 0.17472675868443083,
+          "direct_us": 425.8
+        },
+        {
+          "participants": 64,
+          "size_bytes": 268435456,
+          "calibration_factor": 4.042642457144602,
+          "direct_us": 4763.1
+        }
+      ]
+    }
+  },
+  "source_csv": "configs/results/case1_fair_calibration.csv",
+  "participants": [
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "sizes_bytes": [
+    4096,
+    1048576,
+    16777216,
+    268435456
+  ]
+}

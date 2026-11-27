@@ -1,0 +1,13 @@
+variant,status,simTimeUs,reorderEvents,reorderMaxOccupancy,changed_knob,interpretation
+base,complete,1489.6,68004,0,none,Paper Exp1 configuration
+credits_1G,complete,1489.6,68004,0,vcCredits=1073741824,Credit depth does not explain the base gap
+credits_128,complete,2031.8,190764,0,vcCredits=128,Credit pressure matters only in a credit-limited sensitivity
+arb_1ns,complete,1489.6,68004,0,switchArbInterval=1,Switch arbitration period does not explain the base gap
+arb_1000ns,complete,1489.6,68004,0,switchArbInterval=1000,Switch arbitration period does not explain the base gap
+cutthrough_0,complete,1441.6,85812,0,switchCutThroughDelay=0,Switch pipeline delay contributes only a small part of the gap
+spray_1MB,complete,1788.0,4536,0,sprayChunkSize=1048576,Spray chunk size is a design sensitivity but not a clean cause
+spray_4MB,complete,1453.7,0,0,sprayChunkSize=4194304,Spray chunk size is a design sensitivity but not a clean cause
+linkrate_400Gbps,complete,1489.6,68004,0,linkDataRate=400,Base physical link serialization rate
+linkrate_800Gbps,complete,904.4,72048,0,linkDataRate=800,Higher link serialization rate nearly eliminates the baseline gap
+linkrate_1600Gbps,complete,611.4,7428,0,linkDataRate=1600,Packet-level serialization remains the dominant sensitivity
+linkrate_4000Gbps,complete,436.0,13644,0,linkDataRate=4000,Packet-level serialization remains the dominant sensitivity

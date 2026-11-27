@@ -1,0 +1,7 @@
+model,mape_pct,rank_global_pct,pairs_global,correct_global,rank_within_group_pct,pairs_within,correct_within,pred_ties
+Trivial (data size),n/a,95.21,11075,10545,n/a,0,0,111
+Surrogate,13.43,96.70,13680,13229,94.23,104,98,7
+Lat.-BW,60.59,92.61,12892,11939,n/a,0,0,111
+RF,30.73,91.17,13688,12479,80.18,111,89,0
+XGBoost,38.44,92.31,13688,12636,83.78,111,93,0
+MLP,18.29,93.28,13688,12768,78.38,111,87,0

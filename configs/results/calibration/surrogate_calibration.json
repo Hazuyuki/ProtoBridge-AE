@@ -1,0 +1,35 @@
+{
+  "calibrated": true,
+  "params": {
+    "ring_allreduce_4gpu": {
+      "alpha": 67.99991273600766,
+      "beta": 2.062438917703216,
+      "gamma": 2.284859093624113e-08,
+      "num_points": 12,
+      "bw_gbps": 1100.0,
+      "alpha_small": 68.24626865671645,
+      "beta_small": 2.048874714735474,
+      "small_threshold_bytes": 4194304
+    }
+  },
+  "tail_calibration": {
+    "calibrated": true,
+    "groups": {
+      "none_0": {
+        "alpha_p95": 1.0,
+        "alpha_p99": 1.0,
+        "n_points": 7
+      },
+      "fec_1e-09": {
+        "alpha_p95": 1.0,
+        "alpha_p99": 1.0,
+        "n_points": 2
+      },
+      "fec_1e-08": {
+        "alpha_p95": 1.0,
+        "alpha_p99": 1.0,
+        "n_points": 5
+      }
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "sha256": "b294023ea3c40851d9ccc76c6ebc17024e0356a03fa7680e3a3683bd4ce05eaf",
+  "scope": "Original frozen source fingerprint for the retained surrogate measurement records.",
+  "public_archive": {
+    "path": "artifacts/paper/headlines/inputs/legacy-parent-source.tar.gz",
+    "sha256": "0092d5bf68d04d742ea6de6ce311979a2c33b909649e8797da240ba2953e1d78",
+    "files": 4805,
+    "bytes": 94953532,
+    "scope": "Public historical source for the headline experiments. Native simulator sources, numerical models, and headline measurement inputs retain their original bytes.",
+    "documentation_only_predecessor_sha256": "e57065162ed604175bb863a3af5a8d5d710f5c9610373fc853e35ab6a184f86f"
+  },
+  "public_replay": {
+    "attempted": 2640,
+    "completed": 2462,
+    "successful_latencies_matching_original": 2462,
+    "statuses": {
+      "complete": 2462,
+      "timeout": 75,
+      "incomplete": 67,
+      "process_error": 36
+    },
+    "included_configurations": 828,
+    "candidate_configurations": 880,
+    "reproduced_mape_pct": 13.386712289786042,
+    "g1_gains": {
+      "interactivity_per_s": 1.3057396605932448,
+      "tgs_tok_s": 1.3057396605932448
+    },
+    "all_checks_pass": true,
+    "command_fixture_sha256": "8010fb52febebf65a17bd19d3c2df99ece0688d15e85cab01debbf19bb8073bb",
+    "source_archive_sha256": "11a5d9f454959237f7fb7201d74db2652030d5ba7ecd5ed166899631c6484cc2",
+    "driver_sha256": "a48b1b64cdb5576d26c2967a73b8b8b7eeb58aeedb081f4d19e39a80627afcbe",
+    "comparison": "analysis/archive-regression.json",
+    "scope": "Cold native rebuild and fresh execution of 2,640 original commands. Figure 14 endpoints were measured from the frozen serving model and checked against the stored frontier."
+  }
+}

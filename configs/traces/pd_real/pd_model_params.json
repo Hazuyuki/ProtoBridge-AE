@@ -1,0 +1,29 @@
+{
+  "model": "llama",
+  "model_name": "Llama-3.1-8B-Instruct",
+  "num_layers": 32,
+  "num_kv_heads": 8,
+  "head_dim": 128,
+  "tp_size": 4,
+  "bytes_per_token": 131072,
+  "bytes_per_token_per_gpu": 32768,
+  "source": "sglang_config_extracted",
+  "note": "KV transfer sizes derived from actual model config. Timing data requires running sglang PD disaggregation with --kv-events-config zmq endpoint.",
+  "context_configs": {
+    "4k": {
+      "tokens": 4096,
+      "kv_per_gpu_bytes": 134217728,
+      "kv_per_gpu_mb": 128.0
+    },
+    "32k": {
+      "tokens": 32768,
+      "kv_per_gpu_bytes": 1073741824,
+      "kv_per_gpu_mb": 1024.0
+    },
+    "128k": {
+      "tokens": 131072,
+      "kv_per_gpu_bytes": 4294967296,
+      "kv_per_gpu_mb": 4096.0
+    }
+  }
+}

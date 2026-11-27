@@ -1,0 +1,243 @@
+diff --git a/astra-sim/network_frontend/htsim/HTSimSession.cc b/astra-sim/network_frontend/htsim/HTSimSession.cc
+index fa90c62..5dd0998 100644
+--- a/astra-sim/network_frontend/htsim/HTSimSession.cc
++++ b/astra-sim/network_frontend/htsim/HTSimSession.cc
+@@ -128,7 +128,7 @@ void HTSimSession::notify_receiver_receive_data(int src_id,
+     }
+ }
+ 
+-void HTSimSession::notify_sender_sending_finished(int src_id,
++bool HTSimSession::notify_sender_sending_finished(int src_id,
+                                                   int dst_id,
+                                                   int message_size,
+                                                   int tag,
+@@ -137,10 +137,10 @@ void HTSimSession::notify_sender_sending_finished(int src_id,
+     std::pair<MsgEventKey, int> send_event_key =
+         make_pair(make_pair(tag, make_pair(src_id, dst_id)), flow_id);
+     if (HTSimSession::send_waiting.find(send_event_key) == HTSimSession::send_waiting.end()) {
+-        std::cerr << "Cannot find send_event in sent_hash. Something is wrong."
+-             << "src_id, dst_id: " << src_id << " " << dst_id << " : " << tag << " - " << flow_id
+-             << "\n";
+-        assert(0 && "notify_sender_sending_finished failed");
++        // TCP timeout recovery can report the same completed flow more than
++        // once.  The first report has already invoked the ASTRA callback, so
++        // subsequent reports must be ignored.
++        return false;
+     }
+ 
+     // Verify that the (HTSim identified) sent message size matches what was
+@@ -156,6 +156,7 @@ void HTSimSession::notify_sender_sending_finished(int src_id,
+         HTSimSession::node_bytes_sent[make_pair(src_id, Dir::Send)] += message_size;
+     }
+     send_event.callHandler();
++    return true;
+ }
+ 
+ // flow_finish is triggered by HTSim to indicate that a flow has finished.
+@@ -165,7 +166,9 @@ void HTSimSession::flow_finish_send(int src_id, int dst_id, int msg_size, int fl
+ 
+     int tag = flow_id_to_tag[flow_id];
+     // Let sender knows that the flow has finished.
+-    notify_sender_sending_finished(src_id, dst_id, msg_size, tag, flow_id);
++    if (!notify_sender_sending_finished(src_id, dst_id, msg_size, tag, flow_id)) {
++        return;
++    }
+ 
+     if (!conf.recv_flow_finish) {
+         // Let receiver knows that it has received packets.
+@@ -251,4 +254,4 @@ double HTSimSession::get_time_us() {
+ 
+ HTSimSession::~HTSimSession() {}
+ 
+-} // namespace HTSim
+\ No newline at end of file
++} // namespace HTSim
+diff --git a/astra-sim/network_frontend/htsim/HTSimSession.hh b/astra-sim/network_frontend/htsim/HTSimSession.hh
+index bdcf92d..d7f7ad3 100644
+--- a/astra-sim/network_frontend/htsim/HTSimSession.hh
++++ b/astra-sim/network_frontend/htsim/HTSimSession.hh
+@@ -154,7 +154,7 @@ class HTSimSession {
+                                                  int message_size,
+                                                  int tag,
+                                                  int flow_id);
+-        static void notify_sender_sending_finished(int src_id,
++        static bool notify_sender_sending_finished(int src_id,
+                                                    int dst_id,
+                                                    int message_size,
+                                                    int tag,
+@@ -174,4 +174,4 @@ class HTSimSession {
+         std::unique_ptr<HTSimSessionImpl> impl;
+     };
+ 
+-}  // namespace HTSim
+\ No newline at end of file
++}  // namespace HTSim
+diff --git a/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.cc b/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.cc
+index 2ef80ea..84150d1 100644
+--- a/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.cc
++++ b/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.cc
+@@ -32,10 +32,20 @@ static size_t subflow_count = 1;
+ namespace HTSim {
+ 
+ static void exit_error(char* progr) {
+-    std::cout << "Usage " << progr << " [UNCOUPLED(DEFAULT)|COUPLED_INC|FULLY_COUPLED|COUPLED_EPSILON] [epsilon][COUPLED_SCALABLE_TCP" << std::endl;
++    std::cout << "Usage " << progr
++              << " [-topo fat_tree_file | -graph-topo graph_file]"
++              << " [UNCOUPLED(DEFAULT)|COUPLED_INC|FULLY_COUPLED|"
++                 "COUPLED_EPSILON] [epsilon][COUPLED_SCALABLE_TCP"
++              << std::endl;
+     exit(1);
+ }
+ 
++static size_t graph_path_choice(uint32_t src,
++                                uint32_t dst,
++                                size_t path_count) {
++    return (static_cast<uint64_t>(src) + dst) % path_count;
++}
++
+ static void print_path(std::ofstream &paths,const Route* rt){
+     for (uint32_t i=1;i<rt->size()-1;i+=2){
+         RandomQueue* q = (RandomQueue*)rt->at(i);
+@@ -77,6 +87,10 @@ HTSimProtoTcp::HTSimProtoTcp(const HTSim::tm_info* const tm, int argc, char** ar
+             topo_file = argv[i + 1];
+             cout << "FatTree topology input file: " << topo_file << endl;
+             i++;
++        } else if (!strcmp(argv[i], "-graph-topo")) {
++            graph_topo_file = argv[i + 1];
++            cout << "Graph topology input file: " << graph_topo_file << endl;
++            i++;
+         } else if (!strcmp(argv[i], "UNCOUPLED"))
+             algo = UNCOUPLED;
+         else if (!strcmp(argv[i], "COUPLED_INC"))
+@@ -135,23 +149,45 @@ HTSimProtoTcp::HTSimProtoTcp(const HTSim::tm_info* const tm, int argc, char** ar
+     }
+ #endif
+ 
+-#ifdef FAT_TREE
+-
+-if (topo_file) {
+-
+-    FatTreeTopology* top_ = FatTreeTopology::load(topo_file, qlf.get(), eventlist, memFromPkt(8),
+-    RANDOM, FAIR_PRIO);
+-    top = std::unique_ptr<FatTreeTopology>(top_);
+-
+-    if (top->no_of_nodes() != no_of_nodes) {
+-        std::cerr << "Mismatch between connection matrix (" << no_of_nodes
+-        << " nodes) and topology (" << top->no_of_nodes() << " nodes)" << endl;
++    if (topo_file && graph_topo_file) {
++        std::cerr << "Specify either -topo or -graph-topo, not both" << endl;
+         exit(1);
+     }
+-} else {
+-        top = std::make_unique<FatTreeTopology>(no_of_nodes, linkspeed, memFromPkt(8), qlf.get(), &eventlist,ff,RANDOM,0);
+-    }
++
++    if (graph_topo_file) {
++        try {
++            graph_top =
++                GraphTopology::load(graph_topo_file, qlf.get(), eventlist);
++        } catch (const std::exception& error) {
++            std::cerr << error.what() << endl;
++            exit(1);
++        }
++        top = graph_top.get();
++    } else {
++#ifdef FAT_TREE
++        if (topo_file) {
++            FatTreeTopology* loaded = FatTreeTopology::load(
++                topo_file,
++                qlf.get(),
++                eventlist,
++                memFromPkt(8),
++                RANDOM,
++                FAIR_PRIO);
++            fat_tree_top = std::unique_ptr<FatTreeTopology>(loaded);
++        } else {
++            fat_tree_top = std::make_unique<FatTreeTopology>(
++                no_of_nodes,
++                linkspeed,
++                memFromPkt(8),
++                qlf.get(),
++                &eventlist,
++                ff,
++                RANDOM,
++                0);
++        }
++        top = fat_tree_top.get();
+ #endif
++    }
+ 
+ #ifdef OV_FAT_TREE
+     top = std::make_unique<OversubscribedFatTreeTopology>(logfile.get(), &eventlist,ff);
+@@ -173,6 +209,16 @@ if (topo_file) {
+ #ifdef VL2
+     top = std::make_unique<VL2Topology>(logfile.get(),&eventlist,ff);
+ #endif
++    if (!top) {
++        std::cerr << "No HTSim topology was constructed" << endl;
++        exit(1);
++    }
++    if (top->no_of_nodes() != no_of_nodes) {
++        std::cerr << "Mismatch between workload (" << no_of_nodes
++                  << " nodes) and topology (" << top->no_of_nodes()
++                  << " nodes)" << endl;
++        exit(1);
++    }
+     no_of_nodes = top->no_of_nodes();
+     std::cout << "actual nodes " << no_of_nodes << std::endl;
+ 
+@@ -202,6 +248,10 @@ void HTSimProtoTcp::schedule_htsim_event(FlowInfo flow, int flow_id) {
+     if (!net_paths[src][dst]) {
+         net_paths[src][dst] = top->get_paths(src,dst);
+     }
++    if (net_paths[src][dst]->empty()) {
++        std::cerr << "No HTSim path from " << src << " to " << dst << endl;
++        exit(1);
++    }
+ 
+ 
+     if (algo == COUPLED_EPSILON) {
+@@ -243,7 +293,10 @@ void HTSimProtoTcp::schedule_htsim_event(FlowInfo flow, int flow_id) {
+         size_t choice = 0;
+ 
+ #ifdef FAT_TREE
+-        choice = rand()%net_paths[src][dst]->size();
++        choice = graph_top
++                     ? graph_path_choice(
++                           src, dst, net_paths[src][dst]->size())
++                     : rand()%net_paths[src][dst]->size();
+ #endif
+ 
+ #ifdef OV_FAT_TREE
+diff --git a/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.hh b/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.hh
+index 10bba66..8c4776c 100644
+--- a/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.hh
++++ b/astra-sim/network_frontend/htsim/proto/HTSimProtoTcp.hh
+@@ -9,6 +9,7 @@
+ #include <fstream>
+ 
+ #include "HTSimSessionImpl.hh"
++#include "GraphTopology.hh"
+ 
+ #include "config.h"
+ #include "clock.h"
+@@ -59,9 +60,12 @@ class HTSimProtoTcp final : public HTSimSession::HTSimSessionImpl {
+         int* is_dest;
+ 
+         char* topo_file = NULL;
++        char* graph_topo_file = NULL;
++        Topology* top = nullptr;
++        std::unique_ptr<GraphTopology> graph_top;
+ 
+         #ifdef FAT_TREE
+-        std::unique_ptr<FatTreeTopology> top;
++        std::unique_ptr<FatTreeTopology> fat_tree_top;
+         #endif
+ 
+         #ifdef OV_FAT_TREE
+diff --git a/extern/network_backend/csg-htsim b/extern/network_backend/csg-htsim
+--- a/extern/network_backend/csg-htsim
++++ b/extern/network_backend/csg-htsim
+@@ -1 +1 @@
+-Subproject commit 67cbbbb1cccdbddc400803414127d044ecd55290
++Subproject commit 67cbbbb1cccdbddc400803414127d044ecd55290-dirty

@@ -1,0 +1,242 @@
+{
+  "fit_ring": {
+    "direct": {
+      "sw_ring_us": 0.8309089589798307,
+      "n_points": 3
+    },
+    "switched": {
+      "sw_ring_us": 0.9154972635336819,
+      "n_points": 12
+    },
+    "fat_tree": {
+      "sw_ring_us": 0.9142349213264588,
+      "n_points": 3
+    }
+  },
+  "fit_flat": {
+    "direct": 0.181746031746,
+    "switched": 0.9240094988126873,
+    "fat_tree": 0.9349456317960565
+  },
+  "mape_ring_pct": 0.47,
+  "rows": [
+    {
+      "model": "deepseek-v3",
+      "topology": "dragonfly_plus",
+      "group": "switched",
+      "actual_us": 47405.3,
+      "phys_us": 47405.3,
+      "old_us": 47405.3,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "deepseek-v3",
+      "topology": "fat_tree_k8",
+      "group": "fat_tree",
+      "actual_us": 46659.3,
+      "phys_us": 46659.3,
+      "old_us": 46659.3,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "deepseek-v3",
+      "topology": "hier_2level",
+      "group": "switched",
+      "actual_us": 47405.3,
+      "phys_us": 47405.3,
+      "old_us": 47405.3,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "deepseek-v3",
+      "topology": "hier_3level",
+      "group": "switched",
+      "actual_us": 47405.3,
+      "phys_us": 47405.3,
+      "old_us": 47405.3,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "deepseek-v3",
+      "topology": "hypercube",
+      "group": "direct",
+      "actual_us": 43907.7,
+      "phys_us": 43907.7,
+      "old_us": 43907.7,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "deepseek-v3",
+      "topology": "leaf_spine",
+      "group": "switched",
+      "actual_us": 47405.3,
+      "phys_us": 47405.3,
+      "old_us": 47405.3,
+      "ape_pct": 0.0
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "dragonfly_plus",
+      "group": "switched",
+      "actual_us": 60262.6,
+      "phys_us": 60214.4,
+      "old_us": 60211.8,
+      "ape_pct": 0.08
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "fat_tree_k8",
+      "group": "fat_tree",
+      "actual_us": 59314.3,
+      "phys_us": 59267.1,
+      "old_us": 59264.5,
+      "ape_pct": 0.08
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "hier_2level",
+      "group": "switched",
+      "actual_us": 60262.6,
+      "phys_us": 60214.4,
+      "old_us": 60211.8,
+      "ape_pct": 0.08
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "hier_3level",
+      "group": "switched",
+      "actual_us": 60262.6,
+      "phys_us": 60214.4,
+      "old_us": 60211.8,
+      "ape_pct": 0.08
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "hypercube",
+      "group": "direct",
+      "actual_us": 55831.0,
+      "phys_us": 55767.7,
+      "old_us": 55753.3,
+      "ape_pct": 0.11
+    },
+    {
+      "model": "glm-5.2",
+      "topology": "leaf_spine",
+      "group": "switched",
+      "actual_us": 60262.6,
+      "phys_us": 60214.4,
+      "old_us": 60211.8,
+      "ape_pct": 0.08
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "dragonfly_plus",
+      "group": "switched",
+      "actual_us": 1373411.7,
+      "phys_us": 1377896.8,
+      "old_us": 1377699.6,
+      "ape_pct": 0.33
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "fat_tree_k8",
+      "group": "fat_tree",
+      "actual_us": 1349525.2,
+      "phys_us": 1355392.4,
+      "old_us": 1355195.3,
+      "ape_pct": 0.43
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "hier_2level",
+      "group": "switched",
+      "actual_us": 1373411.7,
+      "phys_us": 1377896.8,
+      "old_us": 1377699.6,
+      "ape_pct": 0.33
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "hier_3level",
+      "group": "switched",
+      "actual_us": 1373411.7,
+      "phys_us": 1377896.8,
+      "old_us": 1377699.6,
+      "ape_pct": 0.33
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "hypercube",
+      "group": "direct",
+      "actual_us": 1197324.5,
+      "phys_us": 1271970.4,
+      "old_us": 1270848.2,
+      "ape_pct": 6.23
+    },
+    {
+      "model": "qwen3-235b",
+      "topology": "leaf_spine",
+      "group": "switched",
+      "actual_us": 1373411.7,
+      "phys_us": 1377896.8,
+      "old_us": 1377699.6,
+      "ape_pct": 0.33
+    }
+  ],
+  "link_latency_ns": 400,
+  "force_proto": "LL128",
+  "auto_validation": {
+    "mape_pct": 0.17,
+    "rows": [
+      {
+        "topology": "hypercube",
+        "actual_auto_us": 4568.3,
+        "phys_auto_us": 4577.7,
+        "phys_ring_us": 43907.7,
+        "ape_pct": 0.21
+      },
+      {
+        "topology": "hier_2level",
+        "actual_auto_us": 4665.0,
+        "phys_auto_us": 4666.4,
+        "phys_ring_us": 47405.3,
+        "ape_pct": 0.03
+      },
+      {
+        "topology": "hier_3level",
+        "actual_auto_us": 4665.0,
+        "phys_auto_us": 4666.4,
+        "phys_ring_us": 47405.3,
+        "ape_pct": 0.03
+      },
+      {
+        "topology": "leaf_spine",
+        "actual_auto_us": 4665.0,
+        "phys_auto_us": 4666.4,
+        "phys_ring_us": 47405.3,
+        "ape_pct": 0.03
+      },
+      {
+        "topology": "dragonfly_plus",
+        "actual_auto_us": 4665.0,
+        "phys_auto_us": 4666.4,
+        "phys_ring_us": 47405.3,
+        "ape_pct": 0.03
+      },
+      {
+        "topology": "fat_tree_k8",
+        "actual_auto_us": 4663.6,
+        "phys_auto_us": 4665.0,
+        "phys_ring_us": 46659.3,
+        "ape_pct": 0.03
+      },
+      {
+        "topology": "multi_plane",
+        "actual_auto_us": 4704.2,
+        "phys_auto_us": 4663.2,
+        "phys_ring_us": 46598.9,
+        "ape_pct": 0.87
+      }
+    ]
+  }
+}

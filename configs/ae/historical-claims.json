@@ -1,0 +1,43 @@
+{
+  "source_archive_sha256": "0092d5bf68d04d742ea6de6ce311979a2c33b909649e8797da240ba2953e1d78",
+  "source_archive_default": "artifacts/paper/headlines/inputs/legacy-parent-source.tar.gz",
+  "native_build": "ns-3.47 parent source, Release, assertions enabled; original first-AE checkpoint",
+  "grid_timeout_s": 300,
+  "grid_workers": 32,
+  "surrogate_statistic": "Per-configuration mean over successful seeds only; every unsuccessful run retained and excluded explicitly",
+  "expected_surrogate_mape_rounded": 13.4,
+  "expected_g1_gain_rounded": 1.31,
+  "g1_recipes": [
+    {
+      "label": "historical-g1",
+      "spec_id": "topo027",
+      "strategy": "pddp_16_16_x4",
+      "prefill_batch": 1,
+      "decode_batch": 64,
+      "pcp": 16,
+      "dcp": 16,
+      "pool_tier": "lpddr5x",
+      "pool_nodes": 46,
+      "pool_content": "kv"
+    },
+    {
+      "label": "historical-no-pool-frontier",
+      "spec_id": "topo028",
+      "strategy": "pd_ind_tp32x2_tp16x4",
+      "prefill_batch": 1,
+      "decode_batch": 64,
+      "pcp": 16,
+      "dcp": 16,
+      "pool_tier": "none",
+      "pool_nodes": 0,
+      "pool_content": "none"
+    }
+  ],
+  "g1_recipe_origin": "Figure 14 frontier selection in artifacts/paper/fig14/g1-selected.csv",
+  "original_source_archive_sha256": "b294023ea3c40851d9ccc76c6ebc17024e0356a03fa7680e3a3683bd4ce05eaf",
+  "previous_public_source_sha256": [
+    "5c432192250331128e4695e105f13b09888f5fe9252f41cfd8514c6fa515ee35",
+    "11a5d9f454959237f7fb7201d74db2652030d5ba7ecd5ed166899631c6484cc2",
+    "e57065162ed604175bb863a3af5a8d5d710f5c9610373fc853e35ab6a184f86f"
+  ]
+}

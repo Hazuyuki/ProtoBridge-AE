@@ -1,0 +1,25 @@
+{
+  "profile": "sglang-h200",
+  "sglang_revision": "216b750c8f5b80c3875b27b198b39a09bae871a0",
+  "prefill_context_parallel": {
+    "strategy": "zigzag",
+    "candidate_sizes": [1, 2, 4, 8, 16],
+    "output_collective": "allgather",
+    "kv_collective": "allgather"
+  },
+  "decode_context_parallel": {
+    "candidate_sizes": [1, 2, 4, 8, 16],
+    "kv_layout": "position-sharded",
+    "query_collective": "allgather",
+    "lse_collective": "allgather",
+    "mla_output_collective": "reducescatter",
+    "mha_output_collective": "allreduce"
+  },
+  "deepep": {
+    "prefill_mode": "normal",
+    "decode_mode": "low_latency",
+    "prefill_chunk_tokens": 4096,
+    "prefill_max_chunks": 32,
+    "decode_microbatches": 2
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "epsilon_goodput": 177.6809,
+  "epsilon_cost": 0.1,
+  "n_configs_with_actual": 343,
+  "n_actual_pareto": 342,
+  "n_mispruned": 77,
+  "n_misretained": 0,
+  "mispruning_rate": 0.22514619883040934,
+  "topology_breakdown_actual_pareto": {
+    "hier_3level": 70,
+    "leaf_spine": 63,
+    "dragonfly_plus": 24,
+    "hier_2level": 76,
+    "multi_plane": 25,
+    "fat_tree_k8": 33,
+    "hypercube": 51
+  },
+  "topology_breakdown_mispruned": {
+    "dragonfly_plus": 8,
+    "hier_2level": 12,
+    "hier_3level": 13,
+    "fat_tree_k8": 17,
+    "leaf_spine": 7,
+    "multi_plane": 12,
+    "hypercube": 8
+  },
+  "note": "Mispruned = pruned in Stage 1 but on actual Pareto. Misretained = retained in Stage 1 but not on actual Pareto."
+}

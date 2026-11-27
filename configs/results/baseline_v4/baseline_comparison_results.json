@@ -1,0 +1,632 @@
+[
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": null
+  },
+  {
+    "config": "no-FEC",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": null
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 205.7
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 189.9
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 23610.6
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 58882.1
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 39286.2
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 66717.6
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": null
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": null
+  },
+  {
+    "config": "retry-only",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": null
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+GBN",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 1048576,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 195.4
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 0,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-09,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 1,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 2,
+    "simTimeUs": 24982.9
+  },
+  {
+    "config": "FEC+SACK",
+    "dataSize": 268435456,
+    "ber": 1e-08,
+    "seed": 3,
+    "simTimeUs": 24982.9
+  }
+]

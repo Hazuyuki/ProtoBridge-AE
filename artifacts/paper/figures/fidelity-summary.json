@@ -1,0 +1,287 @@
+{
+  "referencePoints": 478,
+  "configurations": 34,
+  "unsupportedTopologies": {},
+  "models": {
+    "protobridge": {
+      "configurations": 34,
+      "unsupportedConfigurations": 0,
+      "timedOutConfigurations": 0,
+      "medianConfigurationMapePercent": 11.814630061610483,
+      "meanConfigurationMapePercent": 13.77606083483407,
+      "maxConfigurationMapePercent": 30.895944206477292,
+      "byPlatform": {
+        "h200": {
+          "configurations": 21,
+          "meanMapePercent": 17.75711174497354
+        },
+        "c500": {
+          "configurations": 8,
+          "meanMapePercent": 10.330718685439948
+        },
+        "nvl72": {
+          "configurations": 1,
+          "meanMapePercent": 1.760070103319411
+        },
+        "ub": {
+          "configurations": 4,
+          "meanMapePercent": 2.7702255382687753
+        }
+      },
+      "configurationMapePercent": {
+        "h200": {
+          "ring-allreduce-ll": 20.455613688684302,
+          "ring-allreduce-ll128": 9.35573728613381,
+          "ring-allreduce-simple": 6.537142396651324,
+          "tree-allreduce-ll": 7.11537859629564,
+          "tree-allreduce-ll128": 16.694920118425173,
+          "tree-allreduce-simple": 27.56402454704144,
+          "ring-allgather-ll": 25.03227046169576,
+          "ring-allgather-ll128": 11.179203174315843,
+          "ring-allgather-simple": 13.17868660134524,
+          "ring-alltoall-ll": 13.012869477602313,
+          "ring-alltoall-ll128": 28.73921016303932,
+          "ring-alltoall-simple": 11.67575597412449,
+          "tree-alltoall-ll": 13.256084718961059,
+          "tree-alltoall-ll128": 19.889174457479616,
+          "tree-alltoall-simple": 28.788187624239903,
+          "collnetdirect-alltoall-ll": 25.128559642823166,
+          "collnetdirect-alltoall-ll128": 30.895944206477292,
+          "collnetdirect-alltoall-simple": 11.389394848160483,
+          "collnetchain-alltoall-ll": 24.342910794789006,
+          "collnetchain-alltoall-ll128": 15.85218895502377,
+          "collnetchain-alltoall-simple": 12.816088911135365
+        },
+        "c500": {
+          "allreduce-4gpu": 11.460383954994153,
+          "allreduce-8gpu": 11.522611172168283,
+          "allgather-4gpu": 11.953504149096478,
+          "allgather-8gpu": 18.72561026161367,
+          "reducescatter-4gpu": 11.088097734659009,
+          "reducescatter-8gpu": 5.11883371565249,
+          "alltoall-4gpu": 8.920436327627888,
+          "alltoall-8gpu": 3.85627216770761
+        },
+        "nvl72": {
+          "coreweave-allreduce": 1.760070103319411
+        },
+        "ub": {
+          "allreduce": 0.6508003000543647,
+          "allgather": 0.8903098798701886,
+          "reducescatter": 0.8903098798701886,
+          "alltoall": 8.649482093280358
+        }
+      }
+    },
+    "analytical": {
+      "configurations": 34,
+      "unsupportedConfigurations": 0,
+      "timedOutConfigurations": 0,
+      "medianConfigurationMapePercent": 40.619354750811596,
+      "meanConfigurationMapePercent": 49.53371879052508,
+      "maxConfigurationMapePercent": 189.24123390718543,
+      "byPlatform": {
+        "h200": {
+          "configurations": 21,
+          "meanMapePercent": 58.98267819682688
+        },
+        "c500": {
+          "configurations": 8,
+          "meanMapePercent": 43.33574037765433
+        },
+        "nvl72": {
+          "configurations": 1,
+          "meanMapePercent": 21.17461074026
+        },
+        "ub": {
+          "configurations": 4,
+          "meanMapePercent": 19.412415745748405
+        }
+      },
+      "configurationMapePercent": {
+        "h200": {
+          "ring-allreduce-ll": 117.01833775270273,
+          "ring-allreduce-ll128": 64.48411161739999,
+          "ring-allreduce-simple": 32.7780340578772,
+          "tree-allreduce-ll": 99.00157880374545,
+          "tree-allreduce-ll128": 189.24123390718543,
+          "tree-allreduce-simple": 152.72895656080365,
+          "ring-allgather-ll": 59.64828303292273,
+          "ring-allgather-ll128": 44.51856500962727,
+          "ring-allgather-simple": 29.504551373243636,
+          "ring-alltoall-ll": 38.318833196727276,
+          "ring-alltoall-ll128": 40.63770412649091,
+          "ring-alltoall-simple": 33.54130015468182,
+          "tree-alltoall-ll": 32.03172943596363,
+          "tree-alltoall-ll128": 33.17941129706363,
+          "tree-alltoall-simple": 44.33393408981818,
+          "collnetdirect-alltoall-ll": 42.44191780508182,
+          "collnetdirect-alltoall-ll128": 42.23391946169091,
+          "collnetdirect-alltoall-simple": 32.62875759175455,
+          "collnetchain-alltoall-ll": 43.47258215231819,
+          "collnetchain-alltoall-ll128": 31.081676525045452,
+          "collnetchain-alltoall-simple": 35.81082418121999
+        },
+        "c500": {
+          "allreduce-4gpu": 40.601005375132274,
+          "allreduce-8gpu": 65.88281995623,
+          "allgather-4gpu": 20.456906268838637,
+          "allgather-8gpu": 51.92682767563319,
+          "reducescatter-4gpu": 16.459109556708786,
+          "reducescatter-8gpu": 58.18653346546364,
+          "alltoall-4gpu": 27.21251190680182,
+          "alltoall-8gpu": 65.96020881642636
+        },
+        "nvl72": {
+          "coreweave-allreduce": 21.17461074026
+        },
+        "ub": {
+          "allreduce": 2.965559603135188,
+          "allgather": 4.088595329929341,
+          "reducescatter": 2.009171954879106,
+          "alltoall": 68.58633609504999
+        }
+      }
+    },
+    "ns3": {
+      "configurations": 34,
+      "unsupportedConfigurations": 0,
+      "timedOutConfigurations": 0,
+      "medianConfigurationMapePercent": 37.178045009697726,
+      "meanConfigurationMapePercent": 41.69914744631856,
+      "maxConfigurationMapePercent": 140.10759666089092,
+      "byPlatform": {
+        "h200": {
+          "configurations": 21,
+          "meanMapePercent": 52.005020755467825
+        },
+        "c500": {
+          "configurations": 8,
+          "meanMapePercent": 28.85193487933137
+        },
+        "nvl72": {
+          "configurations": 1,
+          "meanMapePercent": 16.523582316178
+        },
+        "ub": {
+          "configurations": 4,
+          "meanMapePercent": 19.58162898979439
+        }
+      },
+      "configurationMapePercent": {
+        "h200": {
+          "ring-allreduce-ll": 140.10759666089092,
+          "ring-allreduce-ll128": 46.732004884149276,
+          "ring-allreduce-simple": 8.870606524908181,
+          "tree-allreduce-ll": 61.80945961764546,
+          "tree-allreduce-ll128": 117.57554263677001,
+          "tree-allreduce-simple": 107.09755534128635,
+          "ring-allgather-ll": 77.30649203682728,
+          "ring-allgather-ll128": 36.371340871655455,
+          "ring-allgather-simple": 15.722281060051547,
+          "ring-alltoall-ll": 40.957959807390914,
+          "ring-alltoall-ll128": 43.23822648232727,
+          "ring-alltoall-simple": 36.14821973117272,
+          "tree-alltoall-ll": 34.66237521540909,
+          "tree-alltoall-ll128": 35.71254529602728,
+          "tree-alltoall-simple": 46.90947608228182,
+          "collnetdirect-alltoall-ll": 45.03553721214546,
+          "collnetdirect-alltoall-ll128": 44.84264159760909,
+          "collnetdirect-alltoall-simple": 35.27752913658182,
+          "collnetchain-alltoall-ll": 46.02452740135454,
+          "collnetchain-alltoall-ll128": 33.7187691206,
+          "collnetchain-alltoall-simple": 37.984749147740004
+        },
+        "c500": {
+          "allreduce-4gpu": 44.63953202931501,
+          "allreduce-8gpu": 49.643239583712734,
+          "allgather-4gpu": 15.561815043239545,
+          "allgather-8gpu": 20.489611189765046,
+          "reducescatter-4gpu": 13.843351250974543,
+          "reducescatter-8gpu": 10.927076910643635,
+          "alltoall-4gpu": 26.09288104294819,
+          "alltoall-8gpu": 49.61797198405227
+        },
+        "nvl72": {
+          "coreweave-allreduce": 16.523582316178
+        },
+        "ub": {
+          "allreduce": 0.6266160486850765,
+          "allgather": 0.5831958575378059,
+          "reducescatter": 1.7622699395171766,
+          "alltoall": 75.35443411343749
+        }
+      }
+    },
+    "htsim": {
+      "configurations": 34,
+      "unsupportedConfigurations": 0,
+      "timedOutConfigurations": 0,
+      "medianConfigurationMapePercent": 44.34330575512273,
+      "meanConfigurationMapePercent": 7012.3043501391485,
+      "maxConfigurationMapePercent": 117580.8091052556,
+      "byPlatform": {
+        "h200": {
+          "configurations": 21,
+          "meanMapePercent": 11336.248146392305
+        },
+        "c500": {
+          "configurations": 8,
+          "meanMapePercent": 33.446423257663504
+        },
+        "nvl72": {
+          "configurations": 1,
+          "meanMapePercent": 15.617778072633996
+        },
+        "ub": {
+          "configurations": 4,
+          "meanMapePercent": 18.48691658967247
+        }
+      },
+      "configurationMapePercent": {
+        "h200": {
+          "ring-allreduce-ll": 103.75004481071818,
+          "ring-allreduce-ll128": 56.099130404712724,
+          "ring-allreduce-simple": 36.45136657657809,
+          "tree-allreduce-ll": 117580.8091052556,
+          "tree-allreduce-ll128": 82546.89694261248,
+          "tree-allreduce-simple": 37033.82425062637,
+          "ring-allgather-ll": 62.839498927182724,
+          "ring-allgather-ll128": 35.92728596229319,
+          "ring-allgather-simple": 28.793613735433635,
+          "ring-alltoall-ll": 48.69561564418182,
+          "ring-alltoall-ll128": 51.01065722497274,
+          "ring-alltoall-simple": 44.49975189532727,
+          "tree-alltoall-ll": 43.239379679127275,
+          "tree-alltoall-ll128": 44.186859614918184,
+          "tree-alltoall-simple": 54.08031992540909,
+          "collnetdirect-alltoall-ll": 52.48023916532727,
+          "collnetdirect-alltoall-ll128": 52.34493669456364,
+          "collnetdirect-alltoall-simple": 43.75752247364546,
+          "collnetchain-alltoall-ll": 53.40875372803635,
+          "collnetchain-alltoall-ll128": 42.395263615218184,
+          "collnetchain-alltoall-simple": 45.720535666310006
+        },
+        "c500": {
+          "allreduce-4gpu": 68.5977636138641,
+          "allreduce-8gpu": 41.93736901106109,
+          "allgather-4gpu": 25.725532586027725,
+          "allgather-8gpu": 29.67002720101091,
+          "reducescatter-4gpu": 20.77310183112455,
+          "reducescatter-8gpu": 16.08434787053373,
+          "alltoall-4gpu": 18.955737700741366,
+          "alltoall-8gpu": 45.827506246944544
+        },
+        "nvl72": {
+          "coreweave-allreduce": 15.617778072633996
+        },
+        "ub": {
+          "allreduce": 6.724948993335959,
+          "allgather": 5.445067591209764,
+          "reducescatter": 4.822160277069177,
+          "alltoall": 56.95548949707499
+        }
+      }
+    }
+  }
+}

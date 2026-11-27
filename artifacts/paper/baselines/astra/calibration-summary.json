@@ -1,0 +1,93 @@
+{
+  "objective": "MAPE over all completed points using one endpoint delay per backend and platform",
+  "fitRangeNs": [
+    0,
+    10000
+  ],
+  "groups": {
+    "analytical:c500": {
+      "points": 176,
+      "configurations": 8,
+      "rawMapePercent": 53.24676223548999,
+      "endpointDelayNs": 2711,
+      "fittedMapePercent": 43.33574037765522
+    },
+    "analytical:h200": {
+      "points": 252,
+      "configurations": 23,
+      "rawMapePercent": 73.81014561041485,
+      "endpointDelayNs": 2685,
+      "fittedMapePercent": 58.15118155672708
+    },
+    "analytical:nvl72": {
+      "points": 5,
+      "configurations": 1,
+      "rawMapePercent": 21.89533816814,
+      "endpointDelayNs": 10000,
+      "fittedMapePercent": 21.174610740267735
+    },
+    "analytical:ub": {
+      "points": 67,
+      "configurations": 4,
+      "rawMapePercent": 45.699023794112385,
+      "endpointDelayNs": 143,
+      "fittedMapePercent": 18.678476636056207
+    },
+    "htsim:c500": {
+      "points": 176,
+      "configurations": 8,
+      "rawMapePercent": 33.50268010863602,
+      "endpointDelayNs": 0,
+      "fittedMapePercent": 33.446423257655255
+    },
+    "htsim:h200": {
+      "points": 252,
+      "configurations": 23,
+      "rawMapePercent": 21179.97698307852,
+      "endpointDelayNs": 1864,
+      "fittedMapePercent": 21171.44687692597
+    },
+    "htsim:nvl72": {
+      "points": 5,
+      "configurations": 1,
+      "rawMapePercent": 16.338505500533998,
+      "endpointDelayNs": 10000,
+      "fittedMapePercent": 15.617778072634906
+    },
+    "htsim:ub": {
+      "points": 67,
+      "configurations": 4,
+      "rawMapePercent": 31.01756662270849,
+      "endpointDelayNs": 241,
+      "fittedMapePercent": 17.91275878508119
+    },
+    "ns3:c500": {
+      "points": 176,
+      "configurations": 8,
+      "rawMapePercent": 28.87927982331001,
+      "endpointDelayNs": 0,
+      "fittedMapePercent": 28.851934879341265
+    },
+    "ns3:h200": {
+      "points": 252,
+      "configurations": 23,
+      "rawMapePercent": 61.489601372811855,
+      "endpointDelayNs": 2284,
+      "fittedMapePercent": 51.75271072362061
+    },
+    "ns3:nvl72": {
+      "points": 5,
+      "configurations": 1,
+      "rawMapePercent": 17.244309744059997,
+      "endpointDelayNs": 10000,
+      "fittedMapePercent": 16.523582316173716
+    },
+    "ns3:ub": {
+      "points": 67,
+      "configurations": 4,
+      "rawMapePercent": 24.428380790408816,
+      "endpointDelayNs": 41,
+      "fittedMapePercent": 18.749199062574245
+    }
+  }
+}

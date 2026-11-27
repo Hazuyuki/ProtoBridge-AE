@@ -1,0 +1,17 @@
+{
+  "n_configs_total": 343,
+  "n_configs_valid": 342,
+  "n_configs_timeout": 1,
+  "n_train": 273,
+  "n_held_out": 69,
+  "train_mape": 77.914,
+  "held_out_mape": 52.2564,
+  "weighted_held_out_mape": 52.2564,
+  "unweighted_p90": 147.7247,
+  "weighted_p90_epsilon": 177.6809,
+  "previous_epsilon_b4_8gpu": 0.321,
+  "seed": 42,
+  "train_frac": 0.8,
+  "percentile": 90,
+  "note": "New conformal epsilon at 128-GPU. Use this for final Pareto filtering."
+}

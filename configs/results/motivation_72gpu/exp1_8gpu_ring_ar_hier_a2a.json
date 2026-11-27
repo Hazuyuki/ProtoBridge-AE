@@ -1,0 +1,114 @@
+[
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "1KB",
+    "dataSizeBytes": 1024,
+    "simTimeUs": 73.5
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "64KB",
+    "dataSizeBytes": 65536,
+    "simTimeUs": 79.0
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "1MB",
+    "dataSizeBytes": 1048576,
+    "simTimeUs": 198.7
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "4MB",
+    "dataSizeBytes": 4194304,
+    "simTimeUs": 467.8
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "16MB",
+    "dataSizeBytes": 16777216,
+    "simTimeUs": 1026.8
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "64MB",
+    "dataSizeBytes": 67108864,
+    "simTimeUs": 3263.1
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "256MB",
+    "dataSizeBytes": 268435456,
+    "simTimeUs": 12208.1
+  },
+  {
+    "collective": "allreduce",
+    "algorithm": "ring",
+    "sizeLabel": "1GB",
+    "dataSizeBytes": 1073741824,
+    "simTimeUs": 48493.8
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "1KB",
+    "dataSizeBytes": 1024,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "64KB",
+    "dataSizeBytes": 65536,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "1MB",
+    "dataSizeBytes": 1048576,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "4MB",
+    "dataSizeBytes": 4194304,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "16MB",
+    "dataSizeBytes": 16777216,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "64MB",
+    "dataSizeBytes": 67108864,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "256MB",
+    "dataSizeBytes": 268435456,
+    "simTimeUs": null
+  },
+  {
+    "collective": "alltoall",
+    "algorithm": "hierarchical",
+    "sizeLabel": "1GB",
+    "dataSizeBytes": 1073741824,
+    "simTimeUs": null
+  }
+]

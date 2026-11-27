@@ -1,0 +1,95 @@
+# Build directories
+build/
+cmake-cache/
+.lock-waf_*
+.lock-ns3_*
+.waf*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.out
+*.app
+
+# Libraries
+*.a
+*.lib
+*.so
+*.dylib
+
+# Generated files
+*.pcap
+*.tr
+*.xml
+
+# Claude Code memory
+.claude/
+real-plan.md
+.humanize/
+
+# Conda environment
+.conda-env/
+debug-plan.md
+
+# LaTeX build artifacts
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+# Recorded stdout is part of the paper's reference measurements.
+!/artifacts/paper/**/*.log
+*.bbl
+*.blg
+expplan.md
+checkplan.md
+refineplan.md
+introdraft.md
+introplan.md
+
+# Phase F: raw tp=64 SGLang emulator traces are large (758MB) and regenerable
+# via the patched emulator (run_sglang_emulator_trace.sh). Only commit the
+# rescaled-to-128 + converted ns-3 configs.
+configs/traces/*_tp64_prefill_emulator_untimed.json
+
+# ProtoBridge open-source release repo (nested, separate history)
+protobridge/
+
+# Local AE builds, dependency checkouts and publication tools
+/artifacts/ae_publish_*/
+/artifacts/**/legacy-source/
+/artifacts/**/legacy-native/
+/artifacts/**/pycache/
+/artifacts/**/cache/
+/external/
+/runs/
+
+# Rebuilt on demand by the long-context and pool sweeps.
+/configs/ns3_configs/pdsplit_longctx/*.json
+/configs/ns3_configs/pool_dse/*.json
+!/configs/ns3_configs/pool_dse/glm-5.2_1m_b512_tp_full_decodefetch.json

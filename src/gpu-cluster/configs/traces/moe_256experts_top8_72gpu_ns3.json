@@ -1,0 +1,78 @@
+{
+  "trace_source": "moe_256experts_top8_72gpu",
+  "source": "synthetic",
+  "model_name": "MoE-EP256-Top8",
+  "phase": "decode",
+  "hardware": "generic",
+  "topology": "switched",
+  "num_gpus": 72,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "metadata": {
+    "num_experts": 256,
+    "experts_per_gpu": 3,
+    "top_k": 8,
+    "hidden_dim": 7168,
+    "num_moe_layers": 1,
+    "alltoall_dispatch_bytes": 6422528,
+    "alltoall_combine_bytes": 6422528,
+    "alltoall_dispatch_mb": 6.125,
+    "dtype": "bfloat16",
+    "generation_type": "synthetic_moe_trace"
+  },
+  "workload_phases": [
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 10,
+      "description": "compute_layers.0.attn"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "allreduce",
+      "data_size": 815559,
+      "algorithm": "ring",
+      "num_gpus": 72,
+      "description": "allreduce_layers.0.attn"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 2,
+      "description": "compute_layers.0.moe_router"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 6422528,
+      "algorithm": "ring",
+      "num_gpus": 72,
+      "description": "alltoall_dispatch_layers.0.moe"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 91.016,
+      "description": "compute_layers.0.moe_experts"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 6422528,
+      "algorithm": "ring",
+      "num_gpus": 72,
+      "description": "alltoall_combine_layers.0.moe"
+    },
+    {
+      "is_compute": false,
+      "is_memory": true,
+      "memory_type": "memory_write",
+      "data_size": 815559,
+      "layer_name": "layer_0",
+      "description": "memory_write_layer_0"
+    }
+  ]
+}

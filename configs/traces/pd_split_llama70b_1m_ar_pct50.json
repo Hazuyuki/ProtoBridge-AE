@@ -1,0 +1,145 @@
+{
+  "model": "Llama-3.1-70B",
+  "context_length": 1048576,
+  "context_name": "1m",
+  "tp_size": 8,
+  "bytes_per_token_per_gpu": 40960,
+  "kv_per_gpu_bytes": 42949672960,
+  "kv_per_gpu_mb": 40960.0,
+  "kv_remote_pct": 50,
+  "kv_transfer_bytes": 21474836480,
+  "num_decode_steps": 10,
+  "decode_step_interval_us": 50,
+  "allreduce_size_per_step_mb": 1,
+  "kv_update_per_step_kb": 40.0,
+  "request_arrival_interval_steps": 5,
+  "description": "PD-split decode serving: 1m context, AllReduce every 50\u00b5s, new request KV (40960 MB) every 5 steps",
+  "phases": [
+    {
+      "name": "decode_step_0_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 0
+    },
+    {
+      "name": "decode_step_0_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 0
+    },
+    {
+      "name": "decode_step_1_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 50
+    },
+    {
+      "name": "decode_step_1_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 50
+    },
+    {
+      "name": "decode_step_2_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 100
+    },
+    {
+      "name": "decode_step_2_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 100
+    },
+    {
+      "name": "decode_step_3_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 150
+    },
+    {
+      "name": "decode_step_3_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 150
+    },
+    {
+      "name": "decode_step_4_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 200
+    },
+    {
+      "name": "decode_step_4_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 200
+    },
+    {
+      "name": "decode_step_5_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 250
+    },
+    {
+      "name": "decode_step_5_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 250
+    },
+    {
+      "name": "new_request_kv_transfer_step_5",
+      "type": "memory_read",
+      "data_size": 21474836480,
+      "start_time_us": 250
+    },
+    {
+      "name": "decode_step_6_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 300
+    },
+    {
+      "name": "decode_step_6_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 300
+    },
+    {
+      "name": "decode_step_7_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 350
+    },
+    {
+      "name": "decode_step_7_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 350
+    },
+    {
+      "name": "decode_step_8_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 400
+    },
+    {
+      "name": "decode_step_8_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 400
+    },
+    {
+      "name": "decode_step_9_allreduce",
+      "type": "allreduce",
+      "data_size": 1048576,
+      "start_time_us": 450
+    },
+    {
+      "name": "decode_step_9_kv_update",
+      "type": "memory_read",
+      "data_size": 40960,
+      "start_time_us": 450
+    }
+  ]
+}

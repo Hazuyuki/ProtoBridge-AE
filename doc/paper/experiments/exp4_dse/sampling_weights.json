@@ -1,0 +1,16 @@
+{
+  "n_sampled": 500,
+  "n_boundary": 150,
+  "n_kmedoid": 200,
+  "n_random_dominated": 100,
+  "n_cost_stratified": 50,
+  "f_boundary": 0.015096618357487922,
+  "f_random_dominated": 0.0009054362391800369,
+  "f_cost_low": 0.0027445383686463937,
+  "f_cost_high": 0.0027436347673397716,
+  "n_clusters": 40,
+  "n_retained": 27316,
+  "n_pruned": 110444,
+  "seed": 42,
+  "note": "pi_i^Stage2 = 1 - prod(1 - f_s) over strata config belongs to. Every retained config has pi_i > 0 (positivity preserved)."
+}

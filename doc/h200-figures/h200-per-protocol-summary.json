@@ -1,0 +1,67 @@
+{
+  "ring-allreduce-ll": {
+    "best_bw_gbps": 3000,
+    "avg_error_pct": 39.7,
+    "num_sizes": 18
+  },
+  "ring-allreduce-ll128": {
+    "best_bw_gbps": 3000,
+    "avg_error_pct": 35.9,
+    "num_sizes": 18
+  },
+  "ring-allreduce-simple": {
+    "best_bw_gbps": 2800,
+    "avg_error_pct": 30.3,
+    "num_sizes": 18
+  },
+  "ring-allgather-ll": {
+    "best_bw_gbps": 3000,
+    "avg_error_pct": 51.3,
+    "num_sizes": 18
+  },
+  "ring-allgather-ll128": {
+    "best_bw_gbps": 3000,
+    "avg_error_pct": 43.3,
+    "num_sizes": 18
+  },
+  "ring-allgather-simple": {
+    "best_bw_gbps": 2800,
+    "avg_error_pct": 41.0,
+    "num_sizes": 18
+  },
+  "ring-alltoall-simple": {
+    "best_bw_gbps": 2400,
+    "avg_error_pct": 225.1,
+    "num_sizes": 18
+  },
+  "tree-allreduce-ll": {
+    "best_bw_gbps": 850,
+    "avg_error_pct": 7.1,
+    "num_sizes": 18
+  },
+  "tree-allreduce-ll128": {
+    "best_bw_gbps": 850,
+    "avg_error_pct": 14.3,
+    "num_sizes": 18
+  },
+  "tree-allreduce-simple": {
+    "best_bw_gbps": 850,
+    "avg_error_pct": 30.9,
+    "num_sizes": 18
+  },
+  "nvls-allreduce-simple": {
+    "best_bw_gbps": 2400,
+    "avg_error_pct": 34.1,
+    "num_sizes": 18
+  },
+  "nvls-allgather-simple": {
+    "best_bw_gbps": 3000,
+    "avg_error_pct": 35.4,
+    "num_sizes": 18
+  },
+  "collnetdirect-alltoall-simple": {
+    "best_bw_gbps": 2400,
+    "avg_error_pct": 216.9,
+    "num_sizes": 18
+  }
+}

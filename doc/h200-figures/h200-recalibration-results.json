@@ -1,0 +1,740 @@
+{
+  "ring-allreduce-ll": {
+    "algorithm": "ring",
+    "collective": "allreduce",
+    "protocol": "LL",
+    "topology": "ring",
+    "bandwidth_gbps": 850,
+    "startup_ns": 15000,
+    "numLanes": 3,
+    "linkDataRate": null,
+    "avgDeviationPercent": 19.03,
+    "maxDeviationPercent": 31.97,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 20.6,
+        "refTimeUs": 15.61,
+        "deviationPercent": 31.97
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 20.6,
+        "refTimeUs": 17.16,
+        "deviationPercent": 20.05
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 20.7,
+        "refTimeUs": 15.91,
+        "deviationPercent": 30.11
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 20.7,
+        "refTimeUs": 16.12,
+        "deviationPercent": 28.41
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 20.8,
+        "refTimeUs": 16.77,
+        "deviationPercent": 24.03
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 21.0,
+        "refTimeUs": 18.57,
+        "deviationPercent": 13.09
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 21.7,
+        "refTimeUs": 18.76,
+        "deviationPercent": 15.67
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 22.2,
+        "refTimeUs": 19.04,
+        "deviationPercent": 16.6
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 23.9,
+        "refTimeUs": 19.68,
+        "deviationPercent": 21.44
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 26.6,
+        "refTimeUs": 20.32,
+        "deviationPercent": 30.91
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 32.6,
+        "refTimeUs": 25.38,
+        "deviationPercent": 28.45
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 44.1,
+        "refTimeUs": 33.75,
+        "deviationPercent": 30.67
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 67.6,
+        "refTimeUs": 51.91,
+        "deviationPercent": 30.23
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 114.0,
+        "refTimeUs": 104.59,
+        "deviationPercent": 9.0
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 207.3,
+        "refTimeUs": 205.86,
+        "deviationPercent": 0.7
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 766.4,
+        "refTimeUs": 803.42,
+        "deviationPercent": -4.61
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 3002.9,
+        "refTimeUs": 3122.1,
+        "deviationPercent": -3.82
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 11948.5,
+        "refTimeUs": 12303.8,
+        "deviationPercent": -2.89
+      }
+    ]
+  },
+  "ring-allreduce-ll128": {
+    "algorithm": "ring",
+    "collective": "allreduce",
+    "protocol": "LL128",
+    "topology": "ring",
+    "bandwidth_gbps": 850,
+    "startup_ns": 25000,
+    "numLanes": 3,
+    "linkDataRate": null,
+    "avgDeviationPercent": 13.25,
+    "maxDeviationPercent": 30.9,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 30.6,
+        "refTimeUs": 39.81,
+        "deviationPercent": -23.13
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 30.6,
+        "refTimeUs": 27.21,
+        "deviationPercent": 12.46
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 30.6,
+        "refTimeUs": 27.0,
+        "deviationPercent": 13.33
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 30.7,
+        "refTimeUs": 35.93,
+        "deviationPercent": -14.56
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 30.7,
+        "refTimeUs": 34.13,
+        "deviationPercent": -10.05
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 30.8,
+        "refTimeUs": 44.57,
+        "deviationPercent": -30.9
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 31.0,
+        "refTimeUs": 33.57,
+        "deviationPercent": -7.66
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 31.5,
+        "refTimeUs": 34.42,
+        "deviationPercent": -8.48
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 32.2,
+        "refTimeUs": 34.95,
+        "deviationPercent": -7.87
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 33.7,
+        "refTimeUs": 47.4,
+        "deviationPercent": -28.9
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 37.0,
+        "refTimeUs": 37.24,
+        "deviationPercent": -0.64
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 43.2,
+        "refTimeUs": 40.64,
+        "deviationPercent": 6.3
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 55.7,
+        "refTimeUs": 46.87,
+        "deviationPercent": 18.84
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 80.8,
+        "refTimeUs": 72.97,
+        "deviationPercent": 10.73
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 130.5,
+        "refTimeUs": 116.91,
+        "deviationPercent": 11.62
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 428.4,
+        "refTimeUs": 395.91,
+        "deviationPercent": 8.21
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 1621.1,
+        "refTimeUs": 1461.35,
+        "deviationPercent": 10.93
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 6392.0,
+        "refTimeUs": 5609.72,
+        "deviationPercent": 13.95
+      }
+    ]
+  },
+  "ring-allgather-ll": {
+    "algorithm": "ring",
+    "collective": "allgather",
+    "protocol": "LL",
+    "topology": "ring",
+    "bandwidth_gbps": 850,
+    "startup_ns": 15000,
+    "numLanes": 3,
+    "linkDataRate": null,
+    "avgDeviationPercent": 29.61,
+    "maxDeviationPercent": 68.24,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 17.8,
+        "refTimeUs": 21.61,
+        "deviationPercent": -17.63
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 17.8,
+        "refTimeUs": 10.58,
+        "deviationPercent": 68.24
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 17.8,
+        "refTimeUs": 13.06,
+        "deviationPercent": 36.29
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 17.8,
+        "refTimeUs": 10.74,
+        "deviationPercent": 65.74
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 17.9,
+        "refTimeUs": 11.16,
+        "deviationPercent": 60.39
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 18.0,
+        "refTimeUs": 13.1,
+        "deviationPercent": 37.4
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 18.3,
+        "refTimeUs": 13.34,
+        "deviationPercent": 37.18
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 18.6,
+        "refTimeUs": 13.51,
+        "deviationPercent": 37.68
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 19.4,
+        "refTimeUs": 13.54,
+        "deviationPercent": 43.28
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 20.8,
+        "refTimeUs": 33.07,
+        "deviationPercent": -37.1
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 23.8,
+        "refTimeUs": 21.01,
+        "deviationPercent": 13.28
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 29.5,
+        "refTimeUs": 22.1,
+        "deviationPercent": 33.48
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 41.3,
+        "refTimeUs": 33.17,
+        "deviationPercent": 24.51
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 64.5,
+        "refTimeUs": 57.96,
+        "deviationPercent": 11.28
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 111.2,
+        "refTimeUs": 103.94,
+        "deviationPercent": 6.98
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 390.7,
+        "refTimeUs": 390.25,
+        "deviationPercent": 0.12
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 1508.9,
+        "refTimeUs": 1523.26,
+        "deviationPercent": -0.94
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 5981.8,
+        "refTimeUs": 6063.99,
+        "deviationPercent": -1.36
+      }
+    ]
+  },
+  "ring-allgather-ll128": {
+    "algorithm": "ring",
+    "collective": "allgather",
+    "protocol": "LL128",
+    "topology": "ring",
+    "bandwidth_gbps": 850,
+    "startup_ns": 25000,
+    "numLanes": 3,
+    "linkDataRate": null,
+    "avgDeviationPercent": 32.33,
+    "maxDeviationPercent": 68.28,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 27.8,
+        "refTimeUs": 16.52,
+        "deviationPercent": 68.28
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 27.8,
+        "refTimeUs": 16.75,
+        "deviationPercent": 65.97
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 27.8,
+        "refTimeUs": 16.67,
+        "deviationPercent": 66.77
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 27.8,
+        "refTimeUs": 24.14,
+        "deviationPercent": 15.16
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 27.9,
+        "refTimeUs": 20.56,
+        "deviationPercent": 35.7
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 27.9,
+        "refTimeUs": 22.27,
+        "deviationPercent": 25.28
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 28.0,
+        "refTimeUs": 21.15,
+        "deviationPercent": 32.39
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 28.3,
+        "refTimeUs": 21.53,
+        "deviationPercent": 31.44
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 28.6,
+        "refTimeUs": 21.77,
+        "deviationPercent": 31.37
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 29.4,
+        "refTimeUs": 22.02,
+        "deviationPercent": 33.51
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 31.0,
+        "refTimeUs": 23.49,
+        "deviationPercent": 31.97
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 34.1,
+        "refTimeUs": 24.92,
+        "deviationPercent": 36.84
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 40.4,
+        "refTimeUs": 29.08,
+        "deviationPercent": 38.93
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 52.9,
+        "refTimeUs": 42.91,
+        "deviationPercent": 23.28
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 77.7,
+        "refTimeUs": 65.32,
+        "deviationPercent": 18.95
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 226.7,
+        "refTimeUs": 212.58,
+        "deviationPercent": 6.64
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 823.0,
+        "refTimeUs": 762.66,
+        "deviationPercent": 7.91
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 3208.5,
+        "refTimeUs": 2878.08,
+        "deviationPercent": 11.48
+      }
+    ]
+  },
+  "tree-allreduce-ll": {
+    "algorithm": "tree",
+    "collective": "allreduce",
+    "protocol": "LL",
+    "topology": "switched",
+    "bandwidth_gbps": 850,
+    "startup_ns": 15000,
+    "numLanes": 18,
+    "linkDataRate": 80,
+    "avgDeviationPercent": 7.14,
+    "maxDeviationPercent": 16.21,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 20.5,
+        "refTimeUs": 19.9,
+        "deviationPercent": 3.02
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 20.7,
+        "refTimeUs": 18.88,
+        "deviationPercent": 9.64
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 20.7,
+        "refTimeUs": 19.47,
+        "deviationPercent": 6.32
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 20.8,
+        "refTimeUs": 20.36,
+        "deviationPercent": 2.16
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 20.9,
+        "refTimeUs": 20.12,
+        "deviationPercent": 3.88
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 21.2,
+        "refTimeUs": 21.37,
+        "deviationPercent": -0.8
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 21.7,
+        "refTimeUs": 21.49,
+        "deviationPercent": 0.98
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 22.7,
+        "refTimeUs": 24.97,
+        "deviationPercent": -9.09
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 24.8,
+        "refTimeUs": 25.57,
+        "deviationPercent": -3.01
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 29.2,
+        "refTimeUs": 29.75,
+        "deviationPercent": -1.85
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 37.9,
+        "refTimeUs": 37.02,
+        "deviationPercent": 2.38
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 57.5,
+        "refTimeUs": 51.57,
+        "deviationPercent": 11.5
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 95.4,
+        "refTimeUs": 84.41,
+        "deviationPercent": 13.02
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 171.1,
+        "refTimeUs": 148.52,
+        "deviationPercent": 15.2
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 282.8,
+        "refTimeUs": 282.29,
+        "deviationPercent": 0.18
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 866.5,
+        "refTimeUs": 1017.15,
+        "deviationPercent": -14.81
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 3094.4,
+        "refTimeUs": 3693.03,
+        "deviationPercent": -16.21
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 12170.9,
+        "refTimeUs": 14230.5,
+        "deviationPercent": -14.47
+      }
+    ]
+  },
+  "tree-allreduce-ll128": {
+    "algorithm": "tree",
+    "collective": "allreduce",
+    "protocol": "LL128",
+    "topology": "switched",
+    "bandwidth_gbps": 850,
+    "startup_ns": 25000,
+    "numLanes": 18,
+    "linkDataRate": 100,
+    "avgDeviationPercent": 13.7,
+    "maxDeviationPercent": 33.05,
+    "num_sizes": 18,
+    "points": [
+      {
+        "dataSizeBytes": 1024,
+        "simTimeUs": 30.5,
+        "refTimeUs": 25.64,
+        "deviationPercent": 18.95
+      },
+      {
+        "dataSizeBytes": 2048,
+        "simTimeUs": 30.7,
+        "refTimeUs": 25.99,
+        "deviationPercent": 18.12
+      },
+      {
+        "dataSizeBytes": 4096,
+        "simTimeUs": 30.7,
+        "refTimeUs": 25.73,
+        "deviationPercent": 19.32
+      },
+      {
+        "dataSizeBytes": 8192,
+        "simTimeUs": 30.7,
+        "refTimeUs": 26.37,
+        "deviationPercent": 16.42
+      },
+      {
+        "dataSizeBytes": 16384,
+        "simTimeUs": 30.8,
+        "refTimeUs": 28.69,
+        "deviationPercent": 7.35
+      },
+      {
+        "dataSizeBytes": 32768,
+        "simTimeUs": 30.9,
+        "refTimeUs": 28.88,
+        "deviationPercent": 6.99
+      },
+      {
+        "dataSizeBytes": 65536,
+        "simTimeUs": 31.1,
+        "refTimeUs": 28.48,
+        "deviationPercent": 9.2
+      },
+      {
+        "dataSizeBytes": 131072,
+        "simTimeUs": 31.5,
+        "refTimeUs": 28.36,
+        "deviationPercent": 11.07
+      },
+      {
+        "dataSizeBytes": 262144,
+        "simTimeUs": 32.4,
+        "refTimeUs": 29.32,
+        "deviationPercent": 10.5
+      },
+      {
+        "dataSizeBytes": 524288,
+        "simTimeUs": 34.2,
+        "refTimeUs": 32.8,
+        "deviationPercent": 4.27
+      },
+      {
+        "dataSizeBytes": 1048576,
+        "simTimeUs": 37.9,
+        "refTimeUs": 47.46,
+        "deviationPercent": -20.14
+      },
+      {
+        "dataSizeBytes": 2097152,
+        "simTimeUs": 45.4,
+        "refTimeUs": 46.61,
+        "deviationPercent": -2.6
+      },
+      {
+        "dataSizeBytes": 4194304,
+        "simTimeUs": 60.3,
+        "refTimeUs": 57.3,
+        "deviationPercent": 5.24
+      },
+      {
+        "dataSizeBytes": 8388608,
+        "simTimeUs": 90.1,
+        "refTimeUs": 87.14,
+        "deviationPercent": 3.4
+      },
+      {
+        "dataSizeBytes": 16777216,
+        "simTimeUs": 149.8,
+        "refTimeUs": 145.97,
+        "deviationPercent": 2.62
+      },
+      {
+        "dataSizeBytes": 67108864,
+        "simTimeUs": 406.6,
+        "refTimeUs": 543.81,
+        "deviationPercent": -25.23
+      },
+      {
+        "dataSizeBytes": 268435456,
+        "simTimeUs": 1385.0,
+        "refTimeUs": 2068.7,
+        "deviationPercent": -33.05
+      },
+      {
+        "dataSizeBytes": 1073741824,
+        "simTimeUs": 5262.2,
+        "refTimeUs": 7742.06,
+        "deviationPercent": -32.03
+      }
+    ]
+  }
+}

@@ -1,0 +1,645 @@
+{
+  "transformation": "Original repository absolute path replaced by isolated extracted root; equations and numeric constants unchanged",
+  "files": [
+    {
+      "path": "scripts/exp2_resweep_affected.py",
+      "original_sha256": "2cd0edc811e9092a202a682ddeb26d4d227d0d6fdd68c53d174bd8aac12d6d03",
+      "relocated_sha256": "fcfa196d42dbb5e9f718a70846b2369c0c791b3aa9628fac01827be50062344b"
+    },
+    {
+      "path": "scripts/dse_topo_search_enumerate.py",
+      "original_sha256": "18d208b63ec8f7db942ebe47784ab8634ae9812fa5c1b0626f1c2280acd687d7",
+      "relocated_sha256": "1ee5dd13bbbce6fd61416a9b9872104d1b62844862d8c97413139224e2a44cdc"
+    },
+    {
+      "path": "scripts/pdsplit_fig11_cost_curves.py",
+      "original_sha256": "224b33c8aad12afdebcf3126469d49061cd072e662397d92f9eed9beecefdd48",
+      "relocated_sha256": "5e4d445903730846f0f141891cfa6c31e66c572c573aa9aad294c3d5f826db91"
+    },
+    {
+      "path": "scripts/scale_oe_pareto_fig.py",
+      "original_sha256": "db4a4925344d8af23cb70669a1b3057210fc559ffc40a1953ece291ad5e4a827",
+      "relocated_sha256": "5d5c6558a444799fe5e2189e45b1ee7623f287dd665ca7f47162fc8b9bd44a9b"
+    },
+    {
+      "path": "scripts/dse_parallelism.py",
+      "original_sha256": "a33be3531c9e0b7c496cfa7c5c1e1ad676cbde5ab72feaeec7870504605cabbd",
+      "relocated_sha256": "d751f1039cec3ec89bd52f3e19f72b735f83e19d81f9ed7d9bed8f9ec3764193"
+    },
+    {
+      "path": "scripts/motivation_experiments_72gpu.py",
+      "original_sha256": "400cb5d348f6f987e8d9d9e9cdf3463250757860aa1a53fc94e34c3f336b14a1",
+      "relocated_sha256": "18922aed9ff76e591ebfd69558060872cec89a3d29e1cf40658a06cb9ce6e051"
+    },
+    {
+      "path": "scripts/compare_sim_vs_real.py",
+      "original_sha256": "cbf2ee963604f27c6dc37270a9725d3394267e571bea78a5d46e3c1af4422af4",
+      "relocated_sha256": "42fb7f03d17fdb0c21869109270731ef4b70278a46f42af8ec196a1e2c30ed38"
+    },
+    {
+      "path": "scripts/generate_decodefetch_traces.py",
+      "original_sha256": "2e849004dfea534866ff51a7a2ddecb0c1c274fe6f2c810dcf62a0bcf7c8cefd",
+      "relocated_sha256": "6a2ffc1611e98cc0fba0e3c9939974fd818be7e012e157823d8ea35e34dc487a"
+    },
+    {
+      "path": "scripts/validate_optical_surrogate.py",
+      "original_sha256": "eec18fe078461ab544abbf780a703e83169841224dbd5902bba1135d7ce73e48",
+      "relocated_sha256": "b14f5095bc941be5ec4a1a8828d2bf1d3726fef1701d872b559b18ae5b52174d"
+    },
+    {
+      "path": "scripts/pool_nodecount_saturation.py",
+      "original_sha256": "051c9e6bfa010b4aee05377683484f0ed1a97dbe9b0fbd1820e546666081e96d",
+      "relocated_sha256": "a67f39fba69ead9959aa4f66e3e7ff5e0053831bbd8dd7eaeec82daa6b4f2a4a"
+    },
+    {
+      "path": "scripts/rederive_g4_prefill.py",
+      "original_sha256": "1191ede01b0aa79d96b05de0d4d86452af74a05754b0a270b68eb873212861d4",
+      "relocated_sha256": "14236fa3e85353686450e59f876da76792ccd11ae06c817a0a80afe187060e16"
+    },
+    {
+      "path": "scripts/run_scale_oe_dse.py",
+      "original_sha256": "8ca23f445fa749522432daf133c380e1217c607ec7ae8188d719f153e98dbbbb",
+      "relocated_sha256": "2868ffd4e5c8aa572cd538afbaafbabcca33a9364bdc4f93088fb64dd1e3108f"
+    },
+    {
+      "path": "scripts/dse_conformal_epsilon.py",
+      "original_sha256": "1c66063e7eb5b15795a425622f88607dd705cc7288c65f639ad4d46b5d3a7872",
+      "relocated_sha256": "66eb8aecdee979a6aaf9ed56f61be05123429eb4cffd33b62ce85a7d8cd606f9"
+    },
+    {
+      "path": "scripts/recalibrate_h200.py",
+      "original_sha256": "01d52f6f2af1f91283681f772c1757467a17312e606127bbcd6b35d49e31d9f7",
+      "relocated_sha256": "09160fdd5bf04ff8f1443c6008a4225f2015710d2f52f2ba8fd770ec030c738b"
+    },
+    {
+      "path": "scripts/exp2_tail_latency_sweep.py",
+      "original_sha256": "2ec1001ccb3405b58199180fc1ee1cd226eb9e5ee5314ff583cfe41fdbdca335",
+      "relocated_sha256": "6020c14774cb5418e310fbea3a379d4dfe4e2791d3feab9ef0191e8832d6bdcd"
+    },
+    {
+      "path": "scripts/run_pool_dse.py",
+      "original_sha256": "d7d46ffd70a8d185b211649a05eb28e050c86db7d5538ecc447a7f9bcfb59fe4",
+      "relocated_sha256": "c6978f2dc7792cda49f078b03201576373cf7961285952988a2cb26701b5f09a"
+    },
+    {
+      "path": "scripts/run_decode_fetch_verify.py",
+      "original_sha256": "d50243f6a4cdc08bdfae863c5c7b17541f2d3ee7ccb38b707e88d2467e722cb0",
+      "relocated_sha256": "0d409774e89c3fd2a3b0570c8d17d656ac59c3124b41c1f9306e893c686a1256"
+    },
+    {
+      "path": "scripts/stall_mechanism_audit.py",
+      "original_sha256": "e561060c4ab7b595c73b785f769f7faeeb8441efe62d329f78c68127a4c2861a",
+      "relocated_sha256": "415f239193e380e09028169a05dd6a5f44c0a712d8192afc542158af04c2e24b"
+    },
+    {
+      "path": "scripts/run_dse_pipeline.py",
+      "original_sha256": "961e7eb483cefaa635c47214dc022d6616649e3411d9fe2ef155612e66ea29da",
+      "relocated_sha256": "9d45784f442f7fedee4cfb82211bb1ab7f0d9a1de234c2dced8238a2024d0be5"
+    },
+    {
+      "path": "scripts/run_scale_oe_pdsplit_dse.py",
+      "original_sha256": "3aff90c37d6f9a0f416359e657d1da95696e1556ec486a88990bd628a43c7672",
+      "relocated_sha256": "18fa7744296fb5bc88a833bcd86391af2bebdb33db9b846b8d56b8f3486e3ab0"
+    },
+    {
+      "path": "scripts/run_nvls_dse_sweep.py",
+      "original_sha256": "99d5e7c3917faeea98b84ca42ade435b76ded3438e3759d0a29580672aafd96a",
+      "relocated_sha256": "6872c9fa4bfaea90a993968c3ad5db7cddffe1c5c804d4c742cfcc878940ef5f"
+    },
+    {
+      "path": "scripts/validate_surrogate.py",
+      "original_sha256": "55d84445cffc9cb4100a6f622ffbb4262cf970a9d7b0a96644e2dc9323e67cc1",
+      "relocated_sha256": "8ef2020f73ddcf1aabd94d9e52e1a7f32ec3b3feb225270ce2539025e1c0f596"
+    },
+    {
+      "path": "scripts/nvl72_reference.py",
+      "original_sha256": "e226e1e5066823515fca704773165eabb223d07402a8002ff86bb7bc7619cb36",
+      "relocated_sha256": "aa470bc38972c59a342fe63ce7eaf3a87fc6cd49868401ee2737a1fb4a162491"
+    },
+    {
+      "path": "scripts/run_ep_e2e128.py",
+      "original_sha256": "a07e68201050e302f6566193819b6033fd62392c69452198231cc7571661164c",
+      "relocated_sha256": "bb613909c81c6492bd76a8580c2adc639603d2b5dc6f846837203a9846b4fe11"
+    },
+    {
+      "path": "scripts/calibrate_h200_ring4_surrogate.py",
+      "original_sha256": "7d1ccbafa5135adb396090f2ccb2b418b833acc77b9579ba3d26c138e36b9756",
+      "relocated_sha256": "7432991e3dddbffc335e57366b3abb45abc826ec81bdc5533d64c41f75b4cdf7"
+    },
+    {
+      "path": "scripts/gpu72_leafspine_experiments.py",
+      "original_sha256": "df3ff152abea448680920b7169d2d94fa59ef676cd31d074b77653e500d19bbd",
+      "relocated_sha256": "8dcf132e799ae51deacbe4e4180579f1a024c077a575c7a09394b8cea5c2ee25"
+    },
+    {
+      "path": "scripts/derive_cross_ctx.py",
+      "original_sha256": "719e939e10021e92a2389da59ee7ffc19623451cf7a7b3c4a35084798bced83d",
+      "relocated_sha256": "f05c43857f1b0168f047f2ae6be689cdeaa9c7ab93084a007d9e298cdd2e65fb"
+    },
+    {
+      "path": "scripts/d4_conformal_recalibration.py",
+      "original_sha256": "079706fd3636d53b28f34596be0d69df66b4d5ae3641838783433f112d7799bb",
+      "relocated_sha256": "89d34066bdc44ad3b1830ceb64d9f18615dc9a18c1097fdc16ab2d2e0e267e0a"
+    },
+    {
+      "path": "scripts/dse_pdsplit_pareto.py",
+      "original_sha256": "884fd896881adf80c3c28af7a7872f63e7a64655b56b010f2e86f3b406c2b3ad",
+      "relocated_sha256": "3702b1051be8e69023eb1fd6ee77866c22917ffa40712dc9bdbdaa61ed1c9459"
+    },
+    {
+      "path": "scripts/run_parallelism_e2e128.py",
+      "original_sha256": "bd4bd18dfcb1e19b3a840e6af1da07d16e56b1595b151ce1925fd7317bb4eeb1",
+      "relocated_sha256": "64211e328d25554eae7176ab4415776ab10bf2408bea79388727cc6cb6fee297"
+    },
+    {
+      "path": "scripts/generate_motivation_figures.py",
+      "original_sha256": "b1aea9b022553998b44b26b9e3ba4ab1a7647a640fac34eabec9a62d62f3b3f6",
+      "relocated_sha256": "4a2fac85b8e843424cf6ac0af13b45e39fa66db6b6705cf6b924fd070b0a8a00"
+    },
+    {
+      "path": "scripts/d5_mispruning_analysis.py",
+      "original_sha256": "e95e3d34903ca09363233f0905ae2e8d99983e880df419c467213f8509282580",
+      "relocated_sha256": "797663c5db8edfed3fc299a21a4d781409dafe858f7ce890292e7de9137444f6"
+    },
+    {
+      "path": "scripts/collect_optical_validation_data.py",
+      "original_sha256": "2c8476ba700e17c89608b4368ee0ef8131b3365a8064c75ec806c22dce76551a",
+      "relocated_sha256": "c4be0a1c87dbe10461db41d2e3221ef5f719c11b3d5c3654e25092714828cc6e"
+    },
+    {
+      "path": "scripts/generate_pool_traces.py",
+      "original_sha256": "b2d137d5f06a9b0b51efb61b8fa8155f48b8c63aebe45c35a07db9bacfb4c7ea",
+      "relocated_sha256": "fd798a362890d5fd9ff935bad2dd0c67c9f2572448aa76c774ec589d3f0b154d"
+    },
+    {
+      "path": "scripts/pdsplit_three_pareto.py",
+      "original_sha256": "5dfd70dc76828ff951673a973dc9c79209b7e53cc739097cb09ff7020465856f",
+      "relocated_sha256": "5a0347f80940b5fab169aadd3e27def9c9402bc02c85721adb3645aa90e1147c"
+    },
+    {
+      "path": "scripts/multi_path_experiments.py",
+      "original_sha256": "c2a020c262b7c9084a9740ae4e304c5733abaaaf1d37238fac123ae437674402",
+      "relocated_sha256": "1250f40aac9f95e8406e7c08c5645207f838b33a6b2e5835b9420bc7f5f5a1eb"
+    },
+    {
+      "path": "scripts/dse_run_stage3.py",
+      "original_sha256": "00a051a67cd5733c22b813286596077b464cabc4b24239b8356d6924edc421ac",
+      "relocated_sha256": "4f086094e933ff6aaf013da7590d73f09a2b2effeba7a14035f5b982120ec9b2"
+    },
+    {
+      "path": "scripts/dse_config_to_ns3.py",
+      "original_sha256": "5dc1ddd39a96d13f34fec7836c8db78509e8363e3c746fb7bd011d6320328bca",
+      "relocated_sha256": "61a58af963fb9b1db928da8bec5e7509dbce239e4d7c81eca7df91bc630ce45e"
+    },
+    {
+      "path": "scripts/scale_oe_pareto.py",
+      "original_sha256": "690d562945a9bfcf0943c062d0ff88ce158ea813b75bb520aadc41c6a8776b3d",
+      "relocated_sha256": "82b3b180a139bc25133088f91e78216310966c53ed322712cd6b3ace4f9537ed"
+    },
+    {
+      "path": "scripts/topo_three_pareto.py",
+      "original_sha256": "7ca595a1a784ffceb770397649f0b68a23c1b3b5d4276a1252536c337e4fdbb6",
+      "relocated_sha256": "a74c0d07219fc5c10096863a74b8062c211374b3bffddb5407f9f272ea2a3743"
+    },
+    {
+      "path": "scripts/run_topo_full_sweep.py",
+      "original_sha256": "24976e9ecb1e5767dbec0baf7d8cd62630c2bd566e07d763c9e321ef5de5b28c",
+      "relocated_sha256": "458446a974e033d0834316efb7ec9c853d9b4f38383864b65078808fdc1b34cf"
+    },
+    {
+      "path": "scripts/quick_exp2_switch_ber.py",
+      "original_sha256": "e62120c9d614f0fb7dbbccffce6c8bd00b7304f22954ffb20d9c2cc3e90e8573",
+      "relocated_sha256": "21d1c6569d5b4f42020d8ac6c68f38a1270fc067e194c2a58e51d2d952e3300c"
+    },
+    {
+      "path": "scripts/cross_validate_profiles.py",
+      "original_sha256": "608921ec0d6065fd3bd175e64ddb01078d669a911b935b54508ce403faeb9f37",
+      "relocated_sha256": "1dd82bfbc63f4caa25415268f807692a02814fee5887aa7bc5a6e266c38588a5"
+    },
+    {
+      "path": "scripts/dse_surrogate_enumerate.py",
+      "original_sha256": "ac7b5f56864752be53e5f15daf0beb31fe333453eb2c5d7f4da20a767fd320cf",
+      "relocated_sha256": "3fd372c4ae1fa2ec1e515d92587e419e77aa343bc294575a790fbc90196575fd"
+    },
+    {
+      "path": "scripts/collect_ablation_data.py",
+      "original_sha256": "f8a11a7d290899ff6a946f8906dfb22b7a572c3e0ef127c29b3d9ee33445452d",
+      "relocated_sha256": "9f73bbd3a512bf25d34d2140b1fa72b2b62b2a08930434b0c0bec374d3a64394"
+    },
+    {
+      "path": "scripts/reproduction_checker.py",
+      "original_sha256": "ed90d6fb6feb226fc05c01e3631f8833d94d9ea3ce17eb4247dbccbd228fd6b1",
+      "relocated_sha256": "b51050caead45dec206c5107696d1750a2c298a920dd93511a1b0d4d9e12102a"
+    },
+    {
+      "path": "scripts/dse_topo_validate_topk.py",
+      "original_sha256": "7499721a8ea3b45c6ec1b52c49f53c9a41a13a6e7e19c858c0717b79d7ff13d4",
+      "relocated_sha256": "878e7126603abe142bd054dea56411d9af90b649084a61e35e21f06f8c874db3"
+    },
+    {
+      "path": "scripts/exp1_8gpu_sweep.py",
+      "original_sha256": "62290f0b083616985832733024439905b2eaffadcd3b6dc0bdeddd1415dd2012",
+      "relocated_sha256": "dc2ac2e8c338516889b14e24d688b8b9ec6bd0ce1dc7cbc8ab7880ca545f0699"
+    },
+    {
+      "path": "scripts/run_kv_disagg_experiments.py",
+      "original_sha256": "457377d4f4906047dee8e528b55c79ebd652b4bc2add4115b00b0a07383e35c4",
+      "relocated_sha256": "e66c5b8d662bd26121f034de092edbe5aa8aaf196e49a9f3b3961061c99d8e1d"
+    },
+    {
+      "path": "scripts/generate_pdsplit_longctx_traces.py",
+      "original_sha256": "e60889ae425d9ccc9657ff0a64dbfb436b2df221577692c4b7e3492afd41b16f",
+      "relocated_sha256": "e0e4e0cdf9007d1a1bdeda1424ba288bd91608bfa7f1c5778343282e457561f1"
+    },
+    {
+      "path": "scripts/topology_search_space.py",
+      "original_sha256": "dc7b3777d98415b561ec3a1afb144c1bb974ede7eb6d52a3e34324dd9fb6f531",
+      "relocated_sha256": "c72d24b1ee9aceed2c004601bf6cbc4981e6e56c520bdd6619280fb744f710bb"
+    },
+    {
+      "path": "scripts/validate_fec_consistency.py",
+      "original_sha256": "be2183b350c92c5c8fc64490a095216d76698faf796794e318c2539bbcce1c12",
+      "relocated_sha256": "5da31716ffbc11539ca46fb41296518ff6044e382764aa4940a4fcbec8260f0a"
+    },
+    {
+      "path": "scripts/dse_pareto_figures.py",
+      "original_sha256": "75b0a216b1236976a6f30535572e25cf2f2a9fd81a634769f6e05a8f383def3b",
+      "relocated_sha256": "1d72f9b5050f923f3de206948f89ca6b30f034419e5ad83fa03b157fd1766c4d"
+    },
+    {
+      "path": "scripts/case2_screening_recall.py",
+      "original_sha256": "d7058eccdea2e97a9be6ec8efa9b85ca44805337b46d5f32df0f7f16068170c7",
+      "relocated_sha256": "f3e48cf997bd5a7a19735f4c63aaca3d8e153c1b5e2f5c7e08149ddc8572fa39"
+    },
+    {
+      "path": "scripts/run_pdsplit_e2e128.py",
+      "original_sha256": "30bf2c1f08db0604dadc66755d79961447e8515f7d340a3efe806296537ada2b",
+      "relocated_sha256": "af52a5ed9a1cd1cac84b8994449dae5c9ec5b30388b94a9f93a00df7e84ea366"
+    },
+    {
+      "path": "scripts/generate_72gpu_figures.py",
+      "original_sha256": "f34d50a8c689bce9be7733987799b58d54ff4d05b943a56e353f26999866f542",
+      "relocated_sha256": "7db489795d55c2dc6e1d551647806c6a6c85eab1ed58462f545e2afdce9162f0"
+    },
+    {
+      "path": "scripts/run_pdsplit_longctx_sweep.py",
+      "original_sha256": "44cf6a2605149224b489eea5db4fb591bd4ee43ab41670f9aa44f04e881c3b31",
+      "relocated_sha256": "5eb55111b3299eed509f1bba73d78d27090c10bc9e69ad683a28b6c73c650a42"
+    },
+    {
+      "path": "scripts/scale_oe_pdsplit_pareto.py",
+      "original_sha256": "ccdc09282491d21cfb55933a30171e75e96312a36c892bc68047372337a41b00",
+      "relocated_sha256": "5a212f701e6c80d6d5ed1a7fa026d011f49bc53ef86b66a5d1714fe5b4ac4be3"
+    },
+    {
+      "path": "scripts/collect_h200_ring4_baseline.py",
+      "original_sha256": "62ead1b02e345e508fcf5a800f97aa1536cf0f7aff4e3fd88b53e0044469e21f",
+      "relocated_sha256": "5cac63415509fd9afbfd03ecf1aa908b987a3bd19a87e3b8fa890d01866b0875"
+    },
+    {
+      "path": "scripts/b3_conformal_calibration_sweep.py",
+      "original_sha256": "5c8c3fb351125314babb3c17132308104be01642100d01cea6e8185b53a34c73",
+      "relocated_sha256": "50338db3c1302de25d3bc0647406a2c02f96cad89b65c5a64b844a293ad499f1"
+    },
+    {
+      "path": "scripts/dse_epsilon_pareto.py",
+      "original_sha256": "e0dfa272a977579cbf452a4ed449d1b1f77f0abf0651e76edaaab4c343f379f3",
+      "relocated_sha256": "dff84eb71a000e5df973d9e72def1055f447423c63efb556a1c4d3fb2d2e851a"
+    },
+    {
+      "path": "scripts/dse_e2e_pareto.py",
+      "original_sha256": "f184f41a31bcac6a9f6a234355a3fb993683876df678bc549a7e50cd87374841",
+      "relocated_sha256": "1f9671b51c515274156cd4fccb1df6e96e288783862ad7a228e46afd485b6ff4"
+    },
+    {
+      "path": "scripts/validate_hierarchical_evaluator.py",
+      "original_sha256": "9fbc6c9de99c6ed7b0ed511490538800de7a72f39d1335b8d61b65bd2f4bfcb5",
+      "relocated_sha256": "6967e71b4bf00d967e60d5c85c3273d81d4268daf0d06541a263ba241ae3a534"
+    },
+    {
+      "path": "scripts/dse_pd_split_overhead.py",
+      "original_sha256": "f158cf3714306ec9a766c7ed5d2b77585545fd05463c635f32db4b4171e6a717",
+      "relocated_sha256": "dba8d2178a182e7301200ebbc8570df3de59d8bcf24adb56dc840fdb3b62e987"
+    },
+    {
+      "path": "scripts/dse_topo_surrogate.py",
+      "original_sha256": "369754c9ea3102ff1138a64b3f3fdac0ecb6e777177d1ae2eb8cbde0ba3a5ee9",
+      "relocated_sha256": "42ec6f5e8fdf21fe7c18abdf0a7d9889ee1aafd8c3ccbdb26446a42d4c9330df"
+    },
+    {
+      "path": "scripts/apply_pool_overflow_tax.py",
+      "original_sha256": "67b70e30c83137807f4eff077f754589630e8c24f3ac06c8d871429ab6fc42b2",
+      "relocated_sha256": "1dd526286023e617f36dfb1f5abe26020e2a1dceb85dd4fe29f965bd9ddb7d1d"
+    },
+    {
+      "path": "scripts/merge_g4_pool.py",
+      "original_sha256": "49d7950cc61269b7e2f22c2f16c39b0bf137a51827e875d18a221d0d48e12b6d",
+      "relocated_sha256": "6471960135da1e6f59641b4425cec940137ac69dd1aa8a2b3332a202efa40e61"
+    },
+    {
+      "path": "scripts/topology_constraint_pareto.py",
+      "original_sha256": "e34a50ca2037d9bfe688e0c7b0c645fa464ac27a60c7d1fc9d59b48a8ed9955d",
+      "relocated_sha256": "aeea6430f9efef26e800f0cbdbc953fe0c296013427932c5ebacd42d19848e02"
+    },
+    {
+      "path": "scripts/generate_allreduce_only_traces.py",
+      "original_sha256": "36eaae1d375ec1d13ad4658c3395e9c78154d2bd9e9acdaa4b2061b6e5a6b243",
+      "relocated_sha256": "6a4eacb04148a7da0032f878453eab671bbca23700d8bba74f21ac17ee25af51"
+    },
+    {
+      "path": "scripts/dse_topo_pareto.py",
+      "original_sha256": "dbe03b11f8391e84921c4d6bc617aae803180866c6b85ab8372fbfe108d4361e",
+      "relocated_sha256": "d40fa34469599ed4fe7eb73c352903f50adfde8c9f9560ca35106664708fa8cb"
+    },
+    {
+      "path": "scripts/d4b_bias_correction.py",
+      "original_sha256": "1cad0a1956f68525a1bb7d10868b0c64ca39d243d3692a3e5f4e1da24ad42e1d",
+      "relocated_sha256": "aef27fc9bd9761cfcf0d62d584293d746132eb24cc36d2a0c11ed9bf0f338e3a"
+    },
+    {
+      "path": "scripts/replay_packet_runtime.py",
+      "original_sha256": "77cd6eb8e74167126baac9c7cf13270027bdfcf5f1131ffbc83ceead775bb293",
+      "relocated_sha256": "0f0b0fece7abc73843e53db7a3a4eec50424aed52b876aafd27ee10be2958e37"
+    },
+    {
+      "path": "scripts/dse_diversity_sample.py",
+      "original_sha256": "46b195d8177c1ff212726de3cc482936a730b7bead7ea50bf2fad25b86969c3f",
+      "relocated_sha256": "3cd512fec36d30781ba76056bb66b17b4c9d4a7a1c491476d6ea7537e44a20e0"
+    },
+    {
+      "path": "scripts/run_topology_normalization.py",
+      "original_sha256": "cb972b90abc094fadb4f7337dda8fc26a7b137984b59fe326ef64e1250f4374a",
+      "relocated_sha256": "436d8ca94fadad0fe2395cd262e2131c6db89c4dd110f08be98cc286b38c6331"
+    },
+    {
+      "path": "scripts/pool_pareto.py",
+      "original_sha256": "735c16ffdde3863ba84c816ebea688c360e17d711e61f9ece10fde838c4995ba",
+      "relocated_sha256": "b235d221015d02fa5284ff5c969d22b53400a3f016d3189c076d63a5aa674397"
+    },
+    {
+      "path": "scripts/motivation_72gpu_full.py",
+      "original_sha256": "a858f3ef5a3ae36eebb562388be435925b706919f291a77308eea9cd96ba68ab",
+      "relocated_sha256": "ed0240de4c114bf766517f02a68c97e047ae83a1f2ae43f77263356729e5e370"
+    },
+    {
+      "path": "scripts/redo_scale_oe_metrics.py",
+      "original_sha256": "ed2fb094e5f9f730083d8a78e955847729d7778acefb27abd1ca6796382d47d6",
+      "relocated_sha256": "da52e9f74afad70f1aa6fe50c857d52e571a01342ac3eb4671f7ee6783810024"
+    },
+    {
+      "path": "scripts/threshold_ablation.py",
+      "original_sha256": "5fec00c4d176d4848f7163dcbbdcc0f8f7216f698b043ae1b9b7bc26c507bda2",
+      "relocated_sha256": "0db952e7ec590c0bc081009d5570636a6bf1fc3f5c74c9e24d075f9031121e09"
+    },
+    {
+      "path": "scripts/validate_dse_256mb_quick.py",
+      "original_sha256": "6417a1e1209f6bf9aaec9c02dd95a7f49d5de45e8ea20a65fb3cd611f4e6467d",
+      "relocated_sha256": "b91ee3fb36d6584acf993742248919c1f0894c10d46ee7e43ea6042af2740ac0"
+    },
+    {
+      "path": "scripts/apply_scale_oe_mem_gate.py",
+      "original_sha256": "1aa186a65c3280d81116857e6b817d1a7220592d67ee87ae3daf74c4d262670c",
+      "relocated_sha256": "2877193bcf9c85814db5cb4c63103a57aa6d9d7e3c19ca85a3c4ff361d54ea1c"
+    },
+    {
+      "path": "scripts/exp1_8gpu_ring_ar_hier_a2a.py",
+      "original_sha256": "f934ff58c2719e2aeaa904f279c88a35c35dfce00846b338a6685e8b35136903",
+      "relocated_sha256": "fc5362ee781f2f0444b0afdcec87b4a3e4542b4e408616678a4a271bd0e1f490"
+    },
+    {
+      "path": "doc/paper/experiments/h200_ring_numlanes18_calib.py",
+      "original_sha256": "b5f7252f0c9a5d96e12541e2bfd246a87336e758e2cc185abb54fe308f257eaf",
+      "relocated_sha256": "907e4c7ef99a87d744b30ea0502b2296c6e25919093b674d76691302c87f1fef"
+    },
+    {
+      "path": "doc/paper/experiments/tail_latency_validation_v2.py",
+      "original_sha256": "3c20afc056edb3ede882ca3492ab41936374e410d3c1f969baf70cb52c24f856",
+      "relocated_sha256": "4f73803e6a4bb07f9bdb1e985faf2fc9ec66b7136f11192e6949776f21e20e6f"
+    },
+    {
+      "path": "doc/paper/experiments/tail_latency_validation.py",
+      "original_sha256": "1fb589582e23dc1bfbec9758dddb64d24b3863309fcac28b35af079a178d1dfd",
+      "relocated_sha256": "2300029bc924671501e6380cd29feac0ed8c19d3464f5badad7db8ab15b4fb0e"
+    },
+    {
+      "path": "doc/paper/experiments/fig_surrogate_var_step.py",
+      "original_sha256": "2d63034d294771ee86fc24560ac7b6c113af968e4c68ff6009c025cefd7631cb",
+      "relocated_sha256": "18fdd5fc3be9a3164be6640719d095c407521a600cc8585cc9d24a5f4f477a40"
+    },
+    {
+      "path": "doc/paper/experiments/common/config_schema.py",
+      "original_sha256": "757a24b11759b7e068668d1e2352edad9f48bb1343acfc666d9dd47ae5010ce5",
+      "relocated_sha256": "87dc27302dccb405d4ce7b607f30c43c6cc27a6d9d39395e3dfd457d83df57a3"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/export_fig6_ns3_vs_surrogate.py",
+      "original_sha256": "b1889f4af04915bd426c8adbc53da1abba7da77f07a037465cbb858e435eb003",
+      "relocated_sha256": "fd40db77bcc05020489bc5d10a81dc93e8353c0d49a5c58676195f73c874504b"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/analyze_exp3_1.py",
+      "original_sha256": "e3984ce310b89378e8ca5c6ebb14cc2975bcad7e5de012f20b0dde5c8818ddcc",
+      "relocated_sha256": "55b8076a40e301e36bab4bc1fe6eddbbc792fdb5d54169b86dea4c32e6cea833"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/eval_unified_v2_rerun.py",
+      "original_sha256": "c18f27372e16565c156f2908bda31841613bf59debac365a8819f4be3511402b",
+      "relocated_sha256": "872238459dd5b179eabde7ed9fe04aa79e061cc2b6dfea336f4704ebab507a31"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/fig11a_configsplit.py",
+      "original_sha256": "192abdcd99fada8a5585337cf57d53288650dbcb2d5ebfb014dad7cf88ce1de0",
+      "relocated_sha256": "9b9337bfc75bc293e769632ff118b7ae43c285374f3dadb72a556ddca8871ed6"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/surrogate_exp3_fixed.py",
+      "original_sha256": "20f614ffc66ca234e0a85956027f29dc5ad6ac12c70296e8ef2f2c3fd2604f66",
+      "relocated_sha256": "f5852c5c4fa2ca02ee082c01ea601dc0aa3cf8df1461a76f0a01e718533bb806"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/fig11_rerun_abc.py",
+      "original_sha256": "757cb6424e28be6559420f813c4d69ff6c62388a05eb75325f6ad005d39d77ce",
+      "relocated_sha256": "5e8a063b737bac1e9e7af8d139f135f17fd6b0ee9f0189bce6aa84de2e98f850"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/gen_mechanism_formula_commands.py",
+      "original_sha256": "d416f8f08039baf863d87cb69af50ce65a91a089e581220d78503f44ca3d94df",
+      "relocated_sha256": "d04e3ed8b391b11ffb808083314e558ec754613ef1553a995e06636bc4a1970a"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/a2a_v9_model.py",
+      "original_sha256": "4f98b83a5d21d38c7a5361164b986e5560e3aa87ed23303005224c3ecab941fd",
+      "relocated_sha256": "47ff0acecb47a4dfa1e6c6aaf60b53dcf12ad06af54983a6751aa1a68c01414d"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/gen_exp3_1_commands.py",
+      "original_sha256": "d89ba54787d1ffcf85a1a879847d54606d2f7861df90facc3c37e9fba782c5d4",
+      "relocated_sha256": "2dd380405413013d86a721e16055893642db30ff0ce643ca113946b2148f448c"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/aggregate_rerun.py",
+      "original_sha256": "150e3d08ce412839a6a7f2122031bdbf30426d5c8bf4edc77062edf7ff6fc57f",
+      "relocated_sha256": "603b6a4a19d6bae57ef50049fa0507805fe14174a8b3011ba1b651e93859c70b"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/export_plotdata_rerun.py",
+      "original_sha256": "deaa7e7a2b48f19481dd8154c83e22af88e0dba58a6f377d739fbd771139a5ac",
+      "relocated_sha256": "6a7c4f38fb64246bcc9f8e82b3eabec564b579fe8696802803392538f1906cda"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/fig10ab_rerun.py",
+      "original_sha256": "0d55f3e0abef0ae64fedcdb680735cf3f7c22198543d66b2a8359d79673e0999",
+      "relocated_sha256": "7d247d4f5906a3d47c66d366ae8b501340885f741afe9098de13cdc1f6524bd5"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/rerun_exp3_full.py",
+      "original_sha256": "56cec8125f4d0d34dc1b95e8cded1d04cf2f257121860fe2a7f64e966f412b8d",
+      "relocated_sha256": "0e466599a19903913e3686bd2fab94e612758c47c0781925934ddcdf0f25c98c"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/analyze_e3_ar_plus_a2a.py",
+      "original_sha256": "b2cf3f9899ae2f91954309b90353213a6a5751ea66ec1942c8b7957f2ac62097",
+      "relocated_sha256": "287375b4d733f7bb890878d8fac33f3b9b7539fc722eeaa769417ccaee2f202c"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/fig11_abc_current.py",
+      "original_sha256": "55815cd3817555351f34557dd4b03bb7099fecb290e0d30099149169baefb4fd",
+      "relocated_sha256": "30a01c14888cedd57a5edf8b5339736d01c1f9332cef8fe592082550d6452f01"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/export_fig6_raw.py",
+      "original_sha256": "0443c78a88da0e3aca38e1c12d09cf17e4fe0a8cb8f75743c93f5cd6cd52c3e9",
+      "relocated_sha256": "bd981e64b06ef42c01b382e9da696319cbe93ff1542bbf80bfbfd16780dcae2d"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/analyze_exp3_3.py",
+      "original_sha256": "cc162086d24ab6ea8f9050a839b437719acdaff8c9711461a9174bd513689bfb",
+      "relocated_sha256": "4859f3e1c9f8849f82f522e40593e12abd6f56af23f10dc95023e4cd920a74ae"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/run_e3_a2a_cnd.py",
+      "original_sha256": "31c5108ea0ccb0bdfa29594d7031d6c28b36e4c6b5d2216a2628e14814bc1eb4",
+      "relocated_sha256": "16bf74b8e036739c534b893e51c6c0883e5f75cfed8ce269081704de46cba722"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/analyze_exp3_2.py",
+      "original_sha256": "781185653df091f0f1c0a2a2610f8c84dea03f0429fece869e20a0301b3187a4",
+      "relocated_sha256": "c68b3aaa9d0d18a9f1ed46db858213e814d9ef4a01a55b7875edf17c08db680d"
+    },
+    {
+      "path": "doc/paper/experiments/exp3_surrogate/scripts/fig10_ab_rerun.py",
+      "original_sha256": "f366c175e1a719d7f36a12b957823de721bd0fca6a5d1e992196c124aa3b9e1f",
+      "relocated_sha256": "25db2871f2cde48952e49055c9101a437a2e5bf414e88e50e33c872b056a89aa"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/gen_exp1_3_figures.py",
+      "original_sha256": "0786d216c4cf374098abe905de8aba565ea41960ed87dcbaef13b51fa4dfe79a",
+      "relocated_sha256": "c38f55389b3e461ebb872f791b4c6ddb20e128b82bd555748266eecf9e0775eb"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/analyze_exp1_3_c550.py",
+      "original_sha256": "702e073c0a7c4edd15379adeb4d5a7fd62009363a1bfd03f043d2560611a915d",
+      "relocated_sha256": "34b3b578a10dd6f0f9e90c6c9b96a6fa3d37fcec4e5edefeba5bab6631e6ccc4"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/gen_exp1_1_commands.py",
+      "original_sha256": "c2a7eb489c26ff821a34908cd2bd66192d6e1bba946e6f3df0fefdf553880abd",
+      "relocated_sha256": "d0086352fd19454820cc8f10a165cf5c938005269eccd588a9e90bcba6be5b62"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/reproduce_cnd_a2a_simple_legacy.py",
+      "original_sha256": "793bdfb6ed5db278d8300c5effec409e6e73ad20a7cb003c813f5624d0f0fc8a",
+      "relocated_sha256": "cda74990ad97e8ae0b77e029111a6794dcd5b4c6923cca7e58201f5bebff7e59"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/analyze_exp1_2.py",
+      "original_sha256": "4e50b3456f6066d22f5fd5f2dda01893a5b8a3dd5bb06156d96ad4cbd0b2ca3e",
+      "relocated_sha256": "f799bd2a2a9acd9938e919e50c930bbf5572362fcec19249b7566a73faf985a5"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/analyze_exp1_1.py",
+      "original_sha256": "0df54ac6c44ce96288a6c75686ed9864401b107bf722b9735690de5c7395fd8c",
+      "relocated_sha256": "9bf985a8527d4d96bc541b22e8c3b895c0bb542a6cdd3e64f5f2989b9798d752"
+    },
+    {
+      "path": "doc/paper/experiments/exp1_protocolmodel/scripts/gen_exp1_2_commands.py",
+      "original_sha256": "09b08e73ddc520bc96baa6ab3f3fa99de1e8aad7cbca49d46e49cb6914e356ac",
+      "relocated_sha256": "d5028be9165c59c8edcaeed2f69ce1ba22c5e9524482a1821b63656b76707408"
+    },
+    {
+      "path": "doc/paper/experiments/exp4_dse/scripts/analyze_exp4.py",
+      "original_sha256": "c8e0046665f930c2babf6c68c9b1a52dcd97aedf60aca8e6eff3fd6e0be92055",
+      "relocated_sha256": "637ce14307d22c938cac64a9ccb46383ed6b540a13a98f77cb48968cf05be317"
+    },
+    {
+      "path": "doc/paper/experiments/exp4_dse/scripts/gen_exp4_commands.py",
+      "original_sha256": "a9b525b4548c3305ca60d363858e14668a330156806436f14e08103a2ba18910",
+      "relocated_sha256": "91e26838c6ee8044aa952812625de76471eda475190f7a2281b5d6df07fdb8ea"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_exp2_2.py",
+      "original_sha256": "61aa6f579d8922bd6f41feefad65d1d0e9f0ff3b71c2ef7edccb9e50ef398c5c",
+      "relocated_sha256": "59f8ef2645bbad775f211aa592640fd51f2c7c7240be35508597aabe5ec861a5"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_exp2_4.py",
+      "original_sha256": "186bc8edbf308ce7c0175162d6d969bb4fe2c30dcc5313c11c67bfb5687d05ba",
+      "relocated_sha256": "834fb905ed366a39f9122442165b4c25d2abb129f591f75111981dbb1c18b9e6"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/gen_exp2_3_commands.py",
+      "original_sha256": "740f01e8f942364831c39bb62745c1bd628297d5febf09a93ab74dc766ccfb3e",
+      "relocated_sha256": "e10d76d65f0aff651bd33f96ef2856290acf5d809e8b8e2bd80e8067c0ab9180"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_joint_final.py",
+      "original_sha256": "63a6fae6c10e934155b973ba1459e3cb4de876ed42a9101c84fa71ce796e85b1",
+      "relocated_sha256": "c95874b7644eb9787c712d8a6e98eacaea147175c328b92e138c2e013c4b7c5a"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/run_joint_mechanism.py",
+      "original_sha256": "12486132dadf6e124b3858d5fc75ca0cd99fa7604202255d205552765cb89ab1",
+      "relocated_sha256": "100e95d6e1e14e489b7581b520ada49a534370eaa516c52e87ff2368a2aee8e3"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/gen_exp2_1_commands.py",
+      "original_sha256": "75dd3fc31a25ef53df6d82dbf3bc35f8507493de6b725b0564c4886ac2976b37",
+      "relocated_sha256": "5d2a71e6605e6452d034900b3e289c4b258b6d650afd6271dc8faa5c7950efa0"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_exp2_3.py",
+      "original_sha256": "88f1200c48723dae93df5f0e09c416c74b5d1daef9442cd36e34f6f819a4a6b7",
+      "relocated_sha256": "012214e13c52c26501c686e13d3e7f02156fb9aa4d0012f77461523ad16d402c"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/gen_exp2_2_commands.py",
+      "original_sha256": "4a4a8593f0a25e6e78a9a5247b52e17319eac30ef52bb1515039dee450ec9a61",
+      "relocated_sha256": "4c9f8c1e6ba104847ce4cf399d9922799053c55bf041e627f039f9e27f458f4c"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/f2_analyze.py",
+      "original_sha256": "312a6d137682a60d098b85e90e8b0dbdd2234a5033be496da75bf1fcf8c9435e",
+      "relocated_sha256": "b3d8d3d507cac9e78c03f1d0b4c1bd68c324076989b82570f019e136985bdfcd"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_joint_mechanism.py",
+      "original_sha256": "466d70ce66ffc6c1a4ca987fcb30d39e1996b72202604da4cdfe96fe4debd935",
+      "relocated_sha256": "52ccf0bf42bec1f8bdaa34e7668608ce3d529f3ed7fe0bc95a4abf15260e7768"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_exp2_1.py",
+      "original_sha256": "d057b30fe28807fb1dd418c0cf66cd830d1e941fff1c12c035f6187eccd017a5",
+      "relocated_sha256": "ca39172a154e2cff58e29671b68c557f6c6270dc815c01db8150222bcdf02fb8"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/analyze_joint_cc.py",
+      "original_sha256": "62c8d0c404fd683134465436c483bb90fe55d5dfd10a58cc9bab3fe0fbc0f19f",
+      "relocated_sha256": "d7714144ac9ec4f3b3a988c324f77a7f9447aa1729b0857e09ab100f916a911f"
+    },
+    {
+      "path": "doc/paper/experiments/exp2_fabric_state/scripts/gen_joint_mechanism_commands.py",
+      "original_sha256": "23059e9ca0bca92c7e9dbdfa0cbad8b9845cb44bb3920aadb0b3c7eab6f3c4da",
+      "relocated_sha256": "60345d5dee7dddf92dcd1d91f75fa7cae879b4f3ef0c439d34c6d40ded78ba65"
+    }
+  ]
+}

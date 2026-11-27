@@ -1,0 +1,13 @@
+{
+  "hardwareProfile": "a800",
+  "topology": "switched",
+  "collective": "allreduce",
+  "numGpus": 8,
+  "linksPerGpu": 4,
+  "dataSizes": [
+    65536, 131072, 262144, 524288, 1048576,
+    4194304, 16777216, 67108864
+  ],
+  "referenceData": "a800-8gpu-allreduce",
+  "overrides": {}
+}

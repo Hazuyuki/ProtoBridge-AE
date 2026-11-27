@@ -1,0 +1,15 @@
+{
+  "timing_configurations": 12,
+  "repeats_for_latency": 3,
+  "repeats_for_timing": 10,
+  "timed_operations_per_model": 240,
+  "timing_scope": "SimAI public CLI wall time versus in-process surrogate; includes process startup and CSV output",
+  "surrogate_median_us": 82.5875,
+  "simai_median_ms": 3.5895785,
+  "paper_configurations": 9,
+  "paper_mape_pct": {
+    "ttft_s": 4.539719481290685,
+    "tpot_ms": 7.888896764666814,
+    "tgs": 6.84045485796246
+  }
+}

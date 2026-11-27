@@ -1,0 +1,98 @@
+[
+  {
+    "algorithm": "ring",
+    "sizeLabel": "1KB",
+    "dataSizeBytes": 1024,
+    "simTimeUs": 73.5
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "64KB",
+    "dataSizeBytes": 65536,
+    "simTimeUs": 79.0
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "1MB",
+    "dataSizeBytes": 1048576,
+    "simTimeUs": 198.69999999999996
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "4MB",
+    "dataSizeBytes": 4194304,
+    "simTimeUs": 467.8
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "16MB",
+    "dataSizeBytes": 16777216,
+    "simTimeUs": 1026.8
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "64MB",
+    "dataSizeBytes": 67108864,
+    "simTimeUs": 3263.1
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "256MB",
+    "dataSizeBytes": 268435456,
+    "simTimeUs": 12208.1
+  },
+  {
+    "algorithm": "ring",
+    "sizeLabel": "1GB",
+    "dataSizeBytes": 1073741824,
+    "simTimeUs": 48493.80000000001
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "1KB",
+    "dataSizeBytes": 1024,
+    "simTimeUs": 67.7
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "64KB",
+    "dataSizeBytes": 65536,
+    "simTimeUs": 72.1
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "1MB",
+    "dataSizeBytes": 1048576,
+    "simTimeUs": 139.4
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "4MB",
+    "dataSizeBytes": 4194304,
+    "simTimeUs": 254.69999999999996
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "16MB",
+    "dataSizeBytes": 16777216,
+    "simTimeUs": 572.6
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "64MB",
+    "dataSizeBytes": 67108864,
+    "simTimeUs": 1845.7
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "256MB",
+    "dataSizeBytes": 268435456,
+    "simTimeUs": 6937.899999999999
+  },
+  {
+    "algorithm": "tree",
+    "sizeLabel": "1GB",
+    "dataSizeBytes": 1073741824,
+    "simTimeUs": 27329.3
+  }
+]

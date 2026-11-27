@@ -1,0 +1,17 @@
+{
+  "finished_utc": "2026-11-17T11:41:24.350048+00:00",
+  "total": 2640,
+  "statuses": {
+    "complete": 2462,
+    "timeout": 75,
+    "incomplete": 67,
+    "process_error": 36
+  },
+  "workers": 32,
+  "default_timeout_s": 300.0,
+  "elapsed_s": 1368.970081,
+  "resumed_records": 2626,
+  "newly_executed": 14,
+  "archived_prior_stdout_attempts": 14,
+  "scope": "Wall span includes orchestration restarts. All completed and unsuccessful attempts remain explicit."
+}

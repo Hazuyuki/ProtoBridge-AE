@@ -1,0 +1,5 @@
+mechanism,full_mape_pct,without_term_mape_pct,points
+Credit pressure,0.6232522858496325,73.91458936692686,5
+FEC coding,0.0,5.529132801759806,5
+High-BER retry,5.22158242367036,8.469289585080329,5
+Output contention,1.0619360327436471,9.029124538185949,5

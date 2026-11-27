@@ -1,0 +1,97 @@
+{
+  "platform": "a800",
+  "collective": "allreduce",
+  "topology": "ring",
+  "numGpus": 4,
+  "ll128_threshold": 2097152,
+  "avgDeviationPercent": 5.1,
+  "maxDeviationPercent": 12.58,
+  "maxAllowedDeviationPercent": 15.0,
+  "ac52Result": "PASS",
+  "points": [
+    {
+      "dataSizeBytes": 65536,
+      "simTimeUs": 64.7,
+      "refTimeUs": 65.0,
+      "deviationPercent": 0.46,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 131072,
+      "simTimeUs": 65.9,
+      "refTimeUs": 70.0,
+      "deviationPercent": 5.86,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 262144,
+      "simTimeUs": 66.8,
+      "refTimeUs": 67.0,
+      "deviationPercent": 0.3,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 524288,
+      "simTimeUs": 69.8,
+      "refTimeUs": 62.0,
+      "deviationPercent": 12.58,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 1048576,
+      "simTimeUs": 75.8,
+      "refTimeUs": 69.0,
+      "deviationPercent": 9.86,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 2097152,
+      "simTimeUs": 131.8,
+      "refTimeUs": 131.0,
+      "deviationPercent": 0.61,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 4194304,
+      "simTimeUs": 154.5,
+      "refTimeUs": 143.0,
+      "deviationPercent": 8.04,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 8388608,
+      "simTimeUs": 194.1,
+      "refTimeUs": 186.0,
+      "deviationPercent": 4.35,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 16777216,
+      "simTimeUs": 278.3,
+      "refTimeUs": 289.0,
+      "deviationPercent": 3.7,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 33554432,
+      "simTimeUs": 447.6,
+      "refTimeUs": 453.0,
+      "deviationPercent": 1.19,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 67108864,
+      "simTimeUs": 785.2,
+      "refTimeUs": 832.0,
+      "deviationPercent": 5.62,
+      "status": "PASS"
+    },
+    {
+      "dataSizeBytes": 268435456,
+      "simTimeUs": 2812.7,
+      "refTimeUs": 3080.0,
+      "deviationPercent": 8.68,
+      "status": "PASS"
+    }
+  ]
+}

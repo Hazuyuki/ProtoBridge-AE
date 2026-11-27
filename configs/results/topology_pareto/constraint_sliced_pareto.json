@@ -1,0 +1,652 @@
+{
+  "description": "Constraint-sliced Pareto analysis for 72-GPU topology search",
+  "total_configs": 161,
+  "global_pareto_count": 10,
+  "link_count_pareto": {
+    "72": {
+      "count": 6,
+      "pareto_count": 1,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        5149.1,
+        10201.4
+      ],
+      "bisection_range": [
+        100.0,
+        3600.0
+      ]
+    },
+    "126": {
+      "count": 6,
+      "pareto_count": 2,
+      "topo_types": [
+        "mesh"
+      ],
+      "latency_range": [
+        60688.3,
+        121274.9
+      ],
+      "bisection_range": [
+        300.0,
+        600.0
+      ]
+    },
+    "127": {
+      "count": 6,
+      "pareto_count": 2,
+      "topo_types": [
+        "mesh"
+      ],
+      "latency_range": [
+        45541.5,
+        90981.5
+      ],
+      "bisection_range": [
+        400.0,
+        800.0
+      ]
+    },
+    "144": {
+      "count": 21,
+      "pareto_count": 1,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        2624.6,
+        10198.2
+      ],
+      "bisection_range": [
+        1800.0,
+        7200.0
+      ]
+    },
+    "152": {
+      "count": 3,
+      "pareto_count": 1,
+      "topo_types": [
+        "fattree"
+      ],
+      "latency_range": [
+        5149.3,
+        10198.2
+      ],
+      "bisection_range": [
+        1800.0,
+        3600.0
+      ]
+    },
+    "216": {
+      "count": 36,
+      "pareto_count": 9,
+      "topo_types": [
+        "torus"
+      ],
+      "latency_range": [
+        15247.3,
+        40491.7
+      ],
+      "bisection_range": [
+        900.0,
+        2400.0
+      ]
+    },
+    "288": {
+      "count": 3,
+      "pareto_count": 1,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        1362.4,
+        2624.6
+      ],
+      "bisection_range": [
+        7200.0,
+        14400.0
+      ]
+    },
+    "360": {
+      "count": 12,
+      "pareto_count": 12,
+      "topo_types": [
+        "ndfullmesh"
+      ],
+      "latency_range": [
+        1903.4,
+        2119.8
+      ],
+      "bisection_range": [
+        0,
+        0
+      ]
+    },
+    "396": {
+      "count": 12,
+      "pareto_count": 12,
+      "topo_types": [
+        "ndfullmesh"
+      ],
+      "latency_range": [
+        1739.4,
+        1936.2
+      ],
+      "bisection_range": [
+        0,
+        0
+      ]
+    },
+    "432": {
+      "count": 8,
+      "pareto_count": 2,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        941.7,
+        10201.4
+      ],
+      "bisection_range": [
+        600.0,
+        21600.0
+      ]
+    },
+    "450": {
+      "count": 3,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        941.9,
+        1783.4
+      ],
+      "bisection_range": [
+        10800.0,
+        21600.0
+      ]
+    },
+    "540": {
+      "count": 12,
+      "pareto_count": 12,
+      "topo_types": [
+        "2dfullmesh",
+        "2dfullmeshclos",
+        "ndfullmesh"
+      ],
+      "latency_range": [
+        1446.6,
+        12217.5
+      ],
+      "bisection_range": [
+        0,
+        3000.0
+      ]
+    },
+    "576": {
+      "count": 15,
+      "pareto_count": 1,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        731.3,
+        15246.9
+      ],
+      "bisection_range": [
+        0,
+        28800.0
+      ]
+    },
+    "584": {
+      "count": 3,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        731.5,
+        1362.6
+      ],
+      "bisection_range": [
+        14400.0,
+        28800.0
+      ]
+    },
+    "594": {
+      "count": 3,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        731.5,
+        1362.6
+      ],
+      "bisection_range": [
+        14400.0,
+        28800.0
+      ]
+    },
+    "864": {
+      "count": 2,
+      "pareto_count": 1,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        851.5,
+        941.7
+      ],
+      "bisection_range": [
+        3600.0,
+        4032.0
+      ]
+    },
+    "1296": {
+      "count": 2,
+      "pareto_count": 2,
+      "topo_types": [
+        "switched"
+      ],
+      "latency_range": [
+        661.2,
+        661.2
+      ],
+      "bisection_range": [
+        1800.0,
+        32400.0
+      ]
+    },
+    "1308": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1312": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1314": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1323": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1328": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1332": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1350": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    },
+    "1377": {
+      "count": 1,
+      "pareto_count": 1,
+      "topo_types": [
+        "leafspine"
+      ],
+      "latency_range": [
+        661.4,
+        661.4
+      ],
+      "bisection_range": [
+        32400.0,
+        32400.0
+      ]
+    }
+  },
+  "link_type_pareto": {
+    "ICI": {
+      "count": 33,
+      "pareto_count": 3,
+      "topo_types": [
+        "leafspine",
+        "switched"
+      ]
+    },
+    "NVLink5": {
+      "count": 81,
+      "pareto_count": 10,
+      "topo_types": [
+        "leafspine",
+        "switched"
+      ]
+    },
+    "UB": {
+      "count": 47,
+      "pareto_count": 4,
+      "topo_types": [
+        "leafspine",
+        "switched"
+      ]
+    }
+  },
+  "bisection_tier_pareto": {
+    "high (>10 TB/s)": {
+      "count": 25,
+      "pareto_count": 9,
+      "topo_types": [
+        "leafspine",
+        "switched"
+      ]
+    },
+    "low (<1 TB/s)": {
+      "count": 20,
+      "pareto_count": 5,
+      "topo_types": [
+        "ring",
+        "torus"
+      ]
+    },
+    "mid (1-10 TB/s)": {
+      "count": 88,
+      "pareto_count": 3,
+      "topo_types": [
+        "switched"
+      ]
+    },
+    "none": {
+      "count": 28,
+      "pareto_count": 28,
+      "topo_types": [
+        "ndfullmesh"
+      ]
+    }
+  },
+  "global_pareto": [
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 18
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 2,
+      "total_links": 1296,
+      "oversubscription_ratio": 18.0,
+      "estimated_latency_us": 661.2,
+      "estimated_latency_16mb_us": 135.3
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 18,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 2,
+      "total_links": 1296,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.2,
+      "estimated_latency_16mb_us": 135.3
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1314,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 6,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1332,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 7,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1308,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 4,
+        "linksPerGpu": 18
+      },
+      "switch_count": 8,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1312,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 9,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1323,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 9,
+        "numSpineSwitches": 9,
+        "linksPerGpu": 18
+      },
+      "switch_count": 18,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1377,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 18,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 21,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1350,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 8,
+        "numSpineSwitches": 4,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1328,
+      "oversubscription_ratio": 1.0,
+      "estimated_latency_us": 661.4,
+      "estimated_latency_16mb_us": 135.5
+    }
+  ]
+}

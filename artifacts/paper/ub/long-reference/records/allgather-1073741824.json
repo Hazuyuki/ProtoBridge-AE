@@ -1,0 +1,19 @@
+{
+  "config_id": "allgather-1073741824",
+  "started_utc": "2026-11-17T07:10:14.275772+00:00",
+  "command": [
+    "/share_data/zhuyu/ns-3.47/external/ns-3-ub-work/build/src/unified-bus/examples/ns3.44-ub-quick-example-default",
+    "--case-path=/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/ub/long-reference/cases/allgather",
+    "--stop-ms=1000",
+    "--rng-run=1"
+  ],
+  "command_sha256": "9f45b62095b3077356e1c6798c7b44f81870fb7424cf07ac1d4b8851aadc7574",
+  "timeout_s": 2400,
+  "exit_code": 0,
+  "status": "complete",
+  "latency_us": 19406.398639000003,
+  "completed_tasks": 4032,
+  "expected_tasks": 4032,
+  "elapsed_s": 1020.5342749524862,
+  "log": "ub/long-reference/raw/allgather-1073741824.log"
+}

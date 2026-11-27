@@ -1,0 +1,141 @@
+{
+  "trace_source": "moe_64experts_top4_8gpu_kvdisagg",
+  "source": "synthetic",
+  "model_name": "MoE-EP64-Top4",
+  "phase": "decode",
+  "hardware": "generic",
+  "topology": "switched",
+  "num_gpus": 8,
+  "batch_size": 1,
+  "seq_len": 4096,
+  "metadata": {
+    "num_experts": 64,
+    "experts_per_gpu": 8,
+    "top_k": 4,
+    "hidden_dim": 7168,
+    "num_moe_layers": 2,
+    "alltoall_dispatch_bytes": 29360128,
+    "alltoall_combine_bytes": 29360128,
+    "alltoall_dispatch_mb": 28.0,
+    "dtype": "bfloat16",
+    "generation_type": "synthetic_moe_trace",
+    "remote_fraction": 0.5
+  },
+  "workload_phases": [
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 10,
+      "description": "compute_layers.0.attn"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "allreduce",
+      "data_size": 7340032,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "allreduce_layers.0.attn"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 2,
+      "description": "compute_layers.0.moe_router"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 29360128,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "alltoall_dispatch_layers.0.moe"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 3675.016,
+      "description": "compute_layers.0.moe_experts"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 29360128,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "alltoall_combine_layers.0.moe"
+    },
+    {
+      "is_compute": false,
+      "is_memory": true,
+      "memory_type": "memory_write",
+      "data_size": 7340032,
+      "layer_name": "layer_0",
+      "description": "memory_write_layer_0"
+    },
+    {
+      "is_compute": false,
+      "is_memory": true,
+      "memory_type": "memory_read",
+      "data_size": 7340032,
+      "layer_name": "layer_0",
+      "remote_fraction": 0.5,
+      "description": "memory_read_remote_layer_0"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 10,
+      "description": "compute_layers.1.attn"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "allreduce",
+      "data_size": 7340032,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "allreduce_layers.1.attn"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 2,
+      "description": "compute_layers.1.moe_router"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 29360128,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "alltoall_dispatch_layers.1.moe"
+    },
+    {
+      "is_compute": true,
+      "is_memory": false,
+      "duration_us": 3675.016,
+      "description": "compute_layers.1.moe_experts"
+    },
+    {
+      "is_compute": false,
+      "is_memory": false,
+      "collective": "alltoall",
+      "data_size": 29360128,
+      "algorithm": "ring",
+      "num_gpus": 8,
+      "description": "alltoall_combine_layers.1.moe"
+    },
+    {
+      "is_compute": false,
+      "is_memory": true,
+      "memory_type": "memory_write",
+      "data_size": 7340032,
+      "layer_name": "layer_1",
+      "description": "memory_write_layer_1"
+    }
+  ]
+}

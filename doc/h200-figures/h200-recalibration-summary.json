@@ -1,0 +1,76 @@
+{
+  "platform": "h200",
+  "numGpus": 8,
+  "recalibrated": "2026-06-15",
+  "key_change": "Ring collectives use numLanes=3 instead of 18 to limit pipeline throughput",
+  "configs": {
+    "ring-allreduce-ll": {
+      "algorithm": "ring", "collective": "allreduce", "protocol": "LL",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 15000,
+      "numLanes": 3, "avgDeviationPercent": 19.0
+    },
+    "ring-allreduce-ll128": {
+      "algorithm": "ring", "collective": "allreduce", "protocol": "LL128",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 25000,
+      "numLanes": 3, "avgDeviationPercent": 13.3
+    },
+    "ring-allreduce-simple": {
+      "algorithm": "ring", "collective": "allreduce", "protocol": "Simple",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 46000,
+      "numLanes": 3, "avgDeviationPercent": 9.8
+    },
+    "ring-allgather-ll": {
+      "algorithm": "ring", "collective": "allgather", "protocol": "LL",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 15000,
+      "numLanes": 3, "avgDeviationPercent": 29.6
+    },
+    "ring-allgather-ll128": {
+      "algorithm": "ring", "collective": "allgather", "protocol": "LL128",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 25000,
+      "numLanes": 3, "avgDeviationPercent": 32.3
+    },
+    "ring-allgather-simple": {
+      "algorithm": "ring", "collective": "allgather", "protocol": "Simple",
+      "topology": "ring", "bandwidth_gbps": 850, "startup_ns": 46000,
+      "numLanes": 3, "avgDeviationPercent": 30.6
+    },
+    "tree-allreduce-ll": {
+      "algorithm": "tree", "collective": "allreduce", "protocol": "LL",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 15000,
+      "numLanes": 18, "linkDataRate": 80, "avgDeviationPercent": 7.1
+    },
+    "tree-allreduce-ll128": {
+      "algorithm": "tree", "collective": "allreduce", "protocol": "LL128",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 25000,
+      "numLanes": 18, "linkDataRate": 100, "avgDeviationPercent": 9.6
+    },
+    "tree-allreduce-simple": {
+      "algorithm": "tree", "collective": "allreduce", "protocol": "Simple",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 46000,
+      "numLanes": 18, "linkDataRate": 50, "avgDeviationPercent": 30.9
+    },
+    "nvls-allreduce-simple": {
+      "algorithm": "nvls", "collective": "allreduce", "protocol": "Simple",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 46000,
+      "numLanes": 18, "linkDataRate": 135, "avgDeviationPercent": 8.2,
+      "notes": "Fixed multicast seqnum bug (all packets had seqNum=0 causing duplicate drops), added linkDataRate=135 for NVSwitch egress throttling"
+    },
+    "nvls-allgather-simple": {
+      "algorithm": "nvls", "collective": "allgather", "protocol": "Simple",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 46000,
+      "numLanes": 18, "linkDataRate": 170, "avgDeviationPercent": 14.2,
+      "notes": "Fixed multicast seqnum bug, LDR=170 (higher than AR's 135 because AG concat+multicast has higher effective throughput). Small-size ~20% error from startup overhead mismatch."
+    },
+    "collnetdirect-alltoall-ll": {
+      "algorithm": "collnetdirect", "collective": "alltoall", "protocol": "LL",
+      "topology": "switched", "bandwidth_gbps": 850, "startup_ns": 15000,
+      "numLanes": 18, "linkDataRate": 500, "avgDeviationPercent": 33.4,
+      "notes": "Best achievable with AlltoAllInjector model. 4-64MB: 3.7-8.0% error. Small sizes (1KB-1MB): 19-94% error from NCCL protocol/chunk oscillation not modeled. Needs dedicated CollNet model for further improvement."
+    }
+  },
+  "known_issues": {
+    "ring-alltoall": "Fundamentally broken (246% avg error) - NVSwitch routes all GPU pairs simultaneously, ns-3 model doesn't capture this",
+    "ring-allgather-small-sizes": "30-68% error at small sizes due to startup/pipeline-fill overhead not fully modeled",
+    "collnetdirect-small-sizes": "19-94% error at 1KB-1MB due to NCCL protocol/chunk-size oscillation not modeled by AlltoAllInjector"
+  }
+}

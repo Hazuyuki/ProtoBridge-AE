@@ -1,0 +1,25 @@
+CONFIG: ber=0.0001 berTiers=[intraNodeE=0,intraRackE=0,interRackE=0,interRackO=0] plr=0 errMode=independent fec=544/514/15 llr=gobackn vcCredits=32 llrBuf=1000 memBW=0 contention=[0.7,0.2,0.1] slo=100ms
+RESULT_START
+status=complete
+topology=ring
+collective=allreduce
+algorithm=ring
+protocolModel=ns3::NcclProtocolModel
+fabricType=1
+deviceType=GPU
+numGpus=8
+dataSize=268435456
+bandwidthGbps=170
+latencyNs=400
+startupDelayNs=0
+startupLLNs=46000
+startupLL128Ns=46000
+startupSIMPLENs=46000
+startupNVLSNs=23000
+llThreshold=8192
+ll128Threshold=2097152
+simTimeNs=2656958
+simTimeUs=2657.0
+reorderEvents=16
+reorderMaxOccupancy=0
+RESULT_END

@@ -1,0 +1,17 @@
+{
+  "operations": 27,
+  "runs": 810,
+  "complete_runs": 810,
+  "profiles": 10,
+  "operation_profile_points": 270,
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "configuration_source": "configs/results/case2_cpo_operation_validation/raw_runs.csv",
+  "source_sha256": "afdb08180040f758d3c672334028fcbf711d472ee3149f930dc824bf86a419f6",
+  "selection": "Fixed Figure 17 operations, measured against the original per-run counters",
+  "matching_reference_latency_and_counters": 810,
+  "source_commit": "333fcc8fa1318e4ac2abda14691936ed3c791633"
+}

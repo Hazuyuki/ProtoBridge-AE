@@ -1,0 +1,13 @@
+{
+  "hardwareProfile": "a800",
+  "topology": "ring",
+  "collective": "allreduce",
+  "numGpus": 4,
+  "dataSizes": [
+    65536, 131072, 262144, 524288, 1048576,
+    2097152, 4194304, 8388608, 16777216,
+    33554432, 67108864, 268435456
+  ],
+  "referenceData": "a800-4gpu-allreduce",
+  "overrides": {}
+}

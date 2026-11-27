@@ -1,0 +1,15 @@
+{
+  "model": "Llama-3.3-70B",
+  "source": "sglang_config_extracted",
+  "tp_size": 8,
+  "page_size": 16,
+  "num_pages": 2048,
+  "bytes_per_page_per_gpu": 655360,
+  "size_per_token_per_gpu": 40960,
+  "kv_heads_per_gpu": 1,
+  "context_name": "32k",
+  "context_tokens": 32768,
+  "kv_per_gpu_bytes": 1342177280,
+  "kv_per_gpu_mb": 1280.0,
+  "description": "PD-split KV transfer: Llama-70B 32k ctx, TP=8, 1280 MB/GPU per request"
+}

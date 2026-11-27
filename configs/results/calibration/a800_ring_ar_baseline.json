@@ -1,0 +1,98 @@
+[
+  {
+    "dataSize": 65536,
+    "simTimeUs": 69.1,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 131072,
+    "simTimeUs": 70.1,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 262144,
+    "simTimeUs": 72.2,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 524288,
+    "simTimeUs": 76.4,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 1048576,
+    "simTimeUs": 83.7,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 2097152,
+    "simTimeUs": 99.5,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 4194304,
+    "simTimeUs": 130.9,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 8388608,
+    "simTimeUs": 193.8,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 16777216,
+    "simTimeUs": 319.7,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 33554432,
+    "simTimeUs": 571.3,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 67108864,
+    "simTimeUs": 1074.6,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  },
+  {
+    "dataSize": 268435456,
+    "simTimeUs": 4094.5,
+    "numGpus": 4,
+    "algorithm": "ring",
+    "config": "baseline",
+    "ber": 0
+  }
+]

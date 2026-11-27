@@ -1,0 +1,122 @@
+[
+  {
+    "name": "no-fec",
+    "ber": 0.0,
+    "status": "complete",
+    "simTimeUs": 253.9
+  },
+  {
+    "name": "fec-gbn-ber0",
+    "ber": 0.0,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-gbn-ber1e-9",
+    "ber": 1e-09,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-sack-ber1e-9",
+    "ber": 1e-09,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "retry-only-ber1e-9",
+    "ber": 1e-09,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-gbn-ber1e-8",
+    "ber": 1e-08,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-sack-ber1e-8",
+    "ber": 1e-08,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "retry-only-ber1e-8",
+    "ber": 1e-08,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-gbn-ber1e-7",
+    "ber": 1e-07,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-sack-ber1e-7",
+    "ber": 1e-07,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "retry-only-ber1e-7",
+    "ber": 1e-07,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-gbn-ber1e-6",
+    "ber": 1e-06,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-sack-ber1e-6",
+    "ber": 1e-06,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "retry-only-ber1e-6",
+    "ber": 1e-06,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-gbn-ber1e-4",
+    "ber": 0.0001,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "fec-sack-ber1e-4",
+    "ber": 0.0001,
+    "status": "complete",
+    "simTimeUs": 255.0
+  },
+  {
+    "name": "retry-only-ber1e-4",
+    "ber": 0.0001,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-gbn-ber2e-3",
+    "ber": 0.002,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "fec-sack-ber2e-3",
+    "ber": 0.002,
+    "status": "incomplete",
+    "simTimeUs": null
+  },
+  {
+    "name": "retry-only-ber2e-3",
+    "ber": 0.002,
+    "status": "incomplete",
+    "simTimeUs": null
+  }
+]

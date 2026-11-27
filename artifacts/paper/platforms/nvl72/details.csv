@@ -1,0 +1,6 @@
+data_size_bytes,reference_latency_us,algbw_gbps,busbw_gbps,placement,nccl_version,source_repository,source_commit,status,sim_time_us,error_pct
+536870912,1806.7,297.16,586.06,single-rack GB200 NVL72,2.26.2,https://github.com/coreweave/nccl-tests,5df7d3a3b35458c4663fb457edd79ab5c3962644,complete,1867.736,3.3783140532462452
+1073741824,3108.8,345.38,681.17,single-rack GB200 NVL72,2.26.2,https://github.com/coreweave/nccl-tests,5df7d3a3b35458c4663fb457edd79ab5c3962644,complete,3088.432,0.6551724137931147
+2147483648,5589.1,384.22,757.78,single-rack GB200 NVL72,2.26.2,https://github.com/coreweave/nccl-tests,5df7d3a3b35458c4663fb457edd79ab5c3962644,complete,5502.36,1.551949329945801
+4294967296,10094,425.49,839.16,single-rack GB200 NVL72,2.26.2,https://github.com/coreweave/nccl-tests,5df7d3a3b35458c4663fb457edd79ab5c3962644,complete,10277.196,1.8148999405587452
+8589934592,20299,423.16,834.57,single-rack GB200 NVL72,2.26.2,https://github.com/coreweave/nccl-tests,5df7d3a3b35458c4663fb457edd79ab5c3962644,complete,20014.811,1.4000147790531492

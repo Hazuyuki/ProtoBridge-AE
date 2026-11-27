@@ -1,0 +1,90 @@
+[
+  {
+    "numLanes": 1,
+    "dataSizeBytes": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 85937.1,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 1,
+    "dataSizeBytes": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 360.1,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 2,
+    "dataSizeBytes": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 24191.2,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 2,
+    "dataSizeBytes": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 129.4,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 4,
+    "dataSizeBytes": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 12107.8,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 4,
+    "dataSizeBytes": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 87.5,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 6,
+    "dataSizeBytes": 268435456,
+    "ber": 0,
+    "seed": 1,
+    "simTimeUs": 8143.0,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  },
+  {
+    "numLanes": 6,
+    "dataSizeBytes": 1048576,
+    "ber": 1e-09,
+    "seed": 1,
+    "simTimeUs": 73.5,
+    "reorderEvents": 0,
+    "reorderMaxOccupancy": 0,
+    "inOrderRatio": 1.0,
+    "status": "success"
+  }
+]

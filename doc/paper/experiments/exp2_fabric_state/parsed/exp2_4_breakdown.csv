@@ -1,0 +1,7 @@
+case,total_us,startup_us,transfer_us,credit_pressure_us,reliability_us,contention_us,coupling_amplification_us,additive_prediction_us
+BW-only accurate,95.4,15.0,80.4,0,0,0,0,95.4
+Credit pressure,229.6,15.0,80.4,134.2,0,0,0,363.79999999999995
+Reliability,95.5,15.0,80.4,0,0.09999999999999432,0,0,95.6
+Contention,96.1,15.0,80.4,0,0,0.6999999999999886,0,96.79999999999998
+Credit+Contention,488.6,15.0,80.4,134.2,0,0.6999999999999886,0,623.5
+All combined,537.9,15.0,80.4,134.2,0.09999999999999432,0.6999999999999886,0,672.8999999999999

@@ -1,0 +1,283 @@
+{
+  "perConfig": [
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 1.0,
+      "ratio": 0.5,
+      "region": "startup",
+      "avgLatencyUs": 251.69999999999996,
+      "defaultLatencyUs": 251.69999999999996,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 2.0,
+      "ratio": 1.0,
+      "region": "bw",
+      "avgLatencyUs": 465.3999999999999,
+      "defaultLatencyUs": 435.3999999999999,
+      "diffFromDefaultPct": 6.8902158934313285
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 4.0,
+      "ratio": 2.0,
+      "region": "bw",
+      "avgLatencyUs": 832.7999999999998,
+      "defaultLatencyUs": 832.7999999999998,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 8.0,
+      "ratio": 4.0,
+      "region": "bw",
+      "avgLatencyUs": 832.7999999999998,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": -46.87420260270477
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 16.0,
+      "ratio": 8.0,
+      "region": "bw",
+      "avgLatencyUs": 1567.5999999999997,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 64.0,
+      "ratio": 32.0,
+      "region": "bw",
+      "avgLatencyUs": 5976.2,
+      "defaultLatencyUs": 5976.2,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 2.0,
+      "dataSizeMB": 256.0,
+      "ratio": 128.0,
+      "region": "bw",
+      "avgLatencyUs": 23610.599999999995,
+      "defaultLatencyUs": 23610.599999999995,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 1.0,
+      "ratio": 0.25,
+      "region": "startup",
+      "avgLatencyUs": 251.69999999999996,
+      "defaultLatencyUs": 251.69999999999996,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 2.0,
+      "ratio": 0.5,
+      "region": "startup",
+      "avgLatencyUs": 435.3999999999999,
+      "defaultLatencyUs": 435.3999999999999,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 4.0,
+      "ratio": 1.0,
+      "region": "bw",
+      "avgLatencyUs": 832.7999999999998,
+      "defaultLatencyUs": 832.7999999999998,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 8.0,
+      "ratio": 2.0,
+      "region": "bw",
+      "avgLatencyUs": 1567.5999999999997,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 16.0,
+      "ratio": 4.0,
+      "region": "bw",
+      "avgLatencyUs": 1567.5999999999997,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 64.0,
+      "ratio": 16.0,
+      "region": "bw",
+      "avgLatencyUs": 5976.2,
+      "defaultLatencyUs": 5976.2,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 4.0,
+      "dataSizeMB": 256.0,
+      "ratio": 64.0,
+      "region": "bw",
+      "avgLatencyUs": 23610.599999999995,
+      "defaultLatencyUs": 23610.599999999995,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 1.0,
+      "ratio": 0.125,
+      "region": "startup",
+      "avgLatencyUs": 251.69999999999996,
+      "defaultLatencyUs": 251.69999999999996,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 2.0,
+      "ratio": 0.25,
+      "region": "startup",
+      "avgLatencyUs": 435.3999999999999,
+      "defaultLatencyUs": 435.3999999999999,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 4.0,
+      "ratio": 0.5,
+      "region": "startup",
+      "avgLatencyUs": 802.7999999999998,
+      "defaultLatencyUs": 832.7999999999998,
+      "diffFromDefaultPct": -3.6023054755043233
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 8.0,
+      "ratio": 1.0,
+      "region": "bw",
+      "avgLatencyUs": 1567.5999999999997,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 16.0,
+      "ratio": 2.0,
+      "region": "bw",
+      "avgLatencyUs": 3037.1,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 93.74202602704776
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 64.0,
+      "ratio": 8.0,
+      "region": "bw",
+      "avgLatencyUs": 5976.2,
+      "defaultLatencyUs": 5976.2,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 8.0,
+      "dataSizeMB": 256.0,
+      "ratio": 32.0,
+      "region": "bw",
+      "avgLatencyUs": 23610.599999999995,
+      "defaultLatencyUs": 23610.599999999995,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 1.0,
+      "ratio": 0.0625,
+      "region": "startup",
+      "avgLatencyUs": 251.69999999999996,
+      "defaultLatencyUs": 251.69999999999996,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 2.0,
+      "ratio": 0.125,
+      "region": "startup",
+      "avgLatencyUs": 435.3999999999999,
+      "defaultLatencyUs": 435.3999999999999,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 4.0,
+      "ratio": 0.25,
+      "region": "startup",
+      "avgLatencyUs": 802.7999999999998,
+      "defaultLatencyUs": 832.7999999999998,
+      "diffFromDefaultPct": -3.6023054755043233
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 8.0,
+      "ratio": 0.5,
+      "region": "startup",
+      "avgLatencyUs": 1537.5999999999997,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": -1.9137535085480994
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 16.0,
+      "ratio": 1.0,
+      "region": "bw",
+      "avgLatencyUs": 3037.1,
+      "defaultLatencyUs": 1567.5999999999997,
+      "diffFromDefaultPct": 93.74202602704776
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 64.0,
+      "ratio": 4.0,
+      "region": "bw",
+      "avgLatencyUs": 5976.2,
+      "defaultLatencyUs": 5976.2,
+      "diffFromDefaultPct": 0.0
+    },
+    {
+      "llThresholdMB": 16.0,
+      "dataSizeMB": 256.0,
+      "ratio": 16.0,
+      "region": "bw",
+      "avgLatencyUs": 23610.599999999995,
+      "defaultLatencyUs": 23610.599999999995,
+      "diffFromDefaultPct": 0.0
+    }
+  ],
+  "defaultThresholdMB": 4.0,
+  "thresholdImpact": [
+    {
+      "llThresholdMB": 2.0,
+      "avgDiffFromDefaultPct": -5.7119981013247765,
+      "maxAbsDiffPct": 46.87420260270477,
+      "numDataSizes": 7
+    },
+    {
+      "llThresholdMB": 4.0,
+      "avgDiffFromDefaultPct": 0.0,
+      "maxAbsDiffPct": 0.0,
+      "numDataSizes": 7
+    },
+    {
+      "llThresholdMB": 8.0,
+      "avgDiffFromDefaultPct": 12.877102935934776,
+      "maxAbsDiffPct": 93.74202602704776,
+      "numDataSizes": 7
+    },
+    {
+      "llThresholdMB": 16.0,
+      "avgDiffFromDefaultPct": 12.603709577570763,
+      "maxAbsDiffPct": 93.74202602704776,
+      "numDataSizes": 7
+    }
+  ]
+}

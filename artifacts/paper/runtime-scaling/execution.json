@@ -1,0 +1,10 @@
+{
+  "finished_utc": "2026-11-17T10:27:02.619068+00:00",
+  "elapsed_s": 178.63366897776723,
+  "total": 15,
+  "statuses": {
+    "complete": 15
+  },
+  "workers": 1,
+  "default_timeout_s": 600.0
+}

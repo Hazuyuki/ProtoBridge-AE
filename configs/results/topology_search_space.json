@@ -1,0 +1,3155 @@
+{
+  "search_space_definition": {
+    "independent_variables": [
+      "topology_type",
+      "gpu_scale",
+      "links_per_gpu",
+      "switch_count",
+      "link_type"
+    ],
+    "feasibility_constraints": [
+      "feasible_N",
+      "interface_budget",
+      "switch_budget",
+      "leafspine_link_coverage",
+      "bisection_nonblocking",
+      "enumeration_size"
+    ],
+    "topology_types": [
+      "ring",
+      "fullmesh",
+      "switched",
+      "fattree",
+      "leafspine",
+      "torus",
+      "mesh",
+      "hypercube",
+      "2dfullmesh",
+      "ndfullmesh",
+      "2dfullmeshclos"
+    ],
+    "link_types": [
+      "NVLink",
+      "IB",
+      "ICI",
+      "HCCS",
+      "xGMI",
+      "RoCE",
+      "UB",
+      "NVLink4",
+      "NVLink5"
+    ]
+  },
+  "total_configurations": 161,
+  "configurations": [
+    {
+      "topology_type": "ring",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLanes": 1
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 100.0,
+      "max_hops": 36,
+      "total_links": 72,
+      "oversubscription_ratio": 36.0
+    },
+    {
+      "topology_type": "ring",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLanes": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 12,
+      "bisection_bw_GBps": 600.0,
+      "max_hops": 36,
+      "total_links": 432,
+      "oversubscription_ratio": 36.0
+    },
+    {
+      "topology_type": "ring",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLanes": 1
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 200.0,
+      "max_hops": 36,
+      "total_links": 72,
+      "oversubscription_ratio": 36.0
+    },
+    {
+      "topology_type": "ring",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLanes": 1
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 112.0,
+      "max_hops": 36,
+      "total_links": 72,
+      "oversubscription_ratio": 36.0
+    },
+    {
+      "topology_type": "ring",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLanes": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 12,
+      "bisection_bw_GBps": 672.0,
+      "max_hops": 36,
+      "total_links": 432,
+      "oversubscription_ratio": 36.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 2,
+      "total_links": 72,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 6
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 6.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 18
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 2,
+      "total_links": 1296,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 2,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 2,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 2,
+        "numLanes": 6
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 12,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 2,
+      "total_links": 864,
+      "oversubscription_ratio": 6.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 4,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 7200.0,
+      "max_hops": 2,
+      "total_links": 288,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 6,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 10800.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 8,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 14400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 18,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 2,
+      "total_links": 1296,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 2,
+      "total_links": 72,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 6
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 6.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 2,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 7200.0,
+      "max_hops": 2,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 4,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 14400.0,
+      "max_hops": 2,
+      "total_links": 288,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 6,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 21600.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 8,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 28800.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 2,
+      "total_links": 72,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 1,
+        "numLanes": 6
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 6.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 2,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 2,
+      "bisection_bw_GBps": 4032.0,
+      "max_hops": 2,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 2,
+        "numLanes": 6
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 12,
+      "bisection_bw_GBps": 4032.0,
+      "max_hops": 2,
+      "total_links": 864,
+      "oversubscription_ratio": 6.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 4,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 8064.0,
+      "max_hops": 2,
+      "total_links": 288,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 6,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 12096.0,
+      "max_hops": 2,
+      "total_links": 432,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "switched",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "linksPerGpu": 8,
+        "numLanes": 1
+      },
+      "switch_count": 1,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 16128.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 9
+      },
+      "switch_count": 17,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 12
+      },
+      "switch_count": 18,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 16
+      },
+      "switch_count": 21,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 152,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 18
+      },
+      "switch_count": 22,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 24
+      },
+      "switch_count": 27,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 36
+      },
+      "switch_count": 38,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 72
+      },
+      "switch_count": 73,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 9
+      },
+      "switch_count": 17,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 12
+      },
+      "switch_count": 18,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 16
+      },
+      "switch_count": 21,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 152,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 18
+      },
+      "switch_count": 22,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 24
+      },
+      "switch_count": 27,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 36
+      },
+      "switch_count": 38,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 72
+      },
+      "switch_count": 73,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 3600.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 9
+      },
+      "switch_count": 17,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 12
+      },
+      "switch_count": 18,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 16
+      },
+      "switch_count": 21,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 152,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 18
+      },
+      "switch_count": 22,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 24
+      },
+      "switch_count": 27,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 36
+      },
+      "switch_count": 38,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "fattree",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "radix": 72
+      },
+      "switch_count": 73,
+      "per_gpu_interfaces": 1,
+      "bisection_bw_GBps": 2016.0,
+      "max_hops": 4,
+      "total_links": 144,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1314,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 6,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1332,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 7,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1308,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 4,
+        "linksPerGpu": 18
+      },
+      "switch_count": 8,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1312,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 9,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1323,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 9,
+        "numSpineSwitches": 9,
+        "linksPerGpu": 18
+      },
+      "switch_count": 18,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1377,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 18,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 18
+      },
+      "switch_count": 21,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1350,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 8
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 14400.0,
+      "max_hops": 4,
+      "total_links": 594,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 6
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 10800.0,
+      "max_hops": 4,
+      "total_links": 450,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 2,
+        "linksPerGpu": 8
+      },
+      "switch_count": 6,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 14400.0,
+      "max_hops": 4,
+      "total_links": 584,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 8,
+        "numSpineSwitches": 4,
+        "linksPerGpu": 18
+      },
+      "switch_count": 12,
+      "per_gpu_interfaces": 18,
+      "bisection_bw_GBps": 32400.0,
+      "max_hops": 4,
+      "total_links": 1328,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 8
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 28800.0,
+      "max_hops": 4,
+      "total_links": 594,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 6
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 21600.0,
+      "max_hops": 4,
+      "total_links": 450,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 2,
+        "linksPerGpu": 8
+      },
+      "switch_count": 6,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 28800.0,
+      "max_hops": 4,
+      "total_links": 584,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 8
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 16128.0,
+      "max_hops": 4,
+      "total_links": 594,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 6,
+        "numSpineSwitches": 3,
+        "linksPerGpu": 6
+      },
+      "switch_count": 9,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 12096.0,
+      "max_hops": 4,
+      "total_links": 450,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "leafspine",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "numLeafSwitches": 4,
+        "numSpineSwitches": 2,
+        "linksPerGpu": 8
+      },
+      "switch_count": 6,
+      "per_gpu_interfaces": 8,
+      "bisection_bw_GBps": 16128.0,
+      "max_hops": 4,
+      "total_links": 584,
+      "oversubscription_ratio": 1.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          2,
+          6,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          3,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 900.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          4,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          6,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          8,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 900.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          3,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          6,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          2,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          3,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          4,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          6,
+          2
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1200.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          3,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 900.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          2,
+          6,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          3,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          4,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          6,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          8,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          3,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          6,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          2,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          3,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          4,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          6,
+          2
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          3,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1800.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          2,
+          6,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          3,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1008.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          4,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          6,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          8,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1008.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          3,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          6,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          2,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          3,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          4,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          6,
+          2
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1344.0,
+      "max_hops": 7,
+      "total_links": 216,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "torus",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          3,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 6,
+      "bisection_bw_GBps": 1008.0,
+      "max_hops": 6,
+      "total_links": 216,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 6,
+        "cols": 12
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 300.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 8,
+        "cols": 9
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 400.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 9,
+        "cols": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 400.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 12,
+        "cols": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 300.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 6,
+        "cols": 12
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 600.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 8,
+        "cols": 9
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 800.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 9,
+        "cols": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 800.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "ICI",
+      "link_bw_GBps": 100.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 12,
+        "cols": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 600.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 6,
+        "cols": 12
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 336.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 8,
+        "cols": 9
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 448.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 9,
+        "cols": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 448.0,
+      "max_hops": 15,
+      "total_links": 127,
+      "oversubscription_ratio": 18.0
+    },
+    {
+      "topology_type": "mesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rows": 12,
+        "cols": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 4,
+      "bisection_bw_GBps": 336.0,
+      "max_hops": 16,
+      "total_links": 126,
+      "oversubscription_ratio": 24.0
+    },
+    {
+      "topology_type": "2dfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 6,
+        "rackCols": 12
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 8,
+        "rackCols": 9
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 9,
+        "rackCols": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 12,
+        "rackCols": 6
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          2,
+          6,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          3,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          4,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          6,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          8,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          3,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          6,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          2,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          3,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          4,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 18000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          6,
+          2
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          3,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 19800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          12
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 28800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          9
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 27000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          9,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 27000.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          12,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 28800.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          2,
+          6,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          3,
+          8
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          4,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          6,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          3,
+          8,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          3,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          4,
+          6,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          2,
+          6
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          3,
+          4
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          4,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 10,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 360,
+      "oversubscription_ratio": 20160.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          6,
+          6,
+          2
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "ndfullmesh",
+      "gpu_scale": 72,
+      "link_type": "UB",
+      "link_bw_GBps": 56.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "dims": [
+          8,
+          3,
+          3
+        ]
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 11,
+      "bisection_bw_GBps": 0,
+      "max_hops": 2,
+      "total_links": 396,
+      "oversubscription_ratio": 22176.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 6,
+        "rackCols": 12,
+        "numRacks": 1,
+        "numSpineSwitches": 0
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 6,
+        "rackCols": 12,
+        "numRacks": 1,
+        "numSpineSwitches": 2
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 6,
+        "rackCols": 12,
+        "numRacks": 1,
+        "numSpineSwitches": 4
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 6,
+        "rackCols": 12,
+        "numRacks": 1,
+        "numSpineSwitches": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 8,
+        "rackCols": 9,
+        "numRacks": 1,
+        "numSpineSwitches": 0
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 8,
+        "rackCols": 9,
+        "numRacks": 1,
+        "numSpineSwitches": 2
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 8,
+        "rackCols": 9,
+        "numRacks": 1,
+        "numSpineSwitches": 4
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 8,
+        "rackCols": 9,
+        "numRacks": 1,
+        "numSpineSwitches": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 9,
+        "rackCols": 8,
+        "numRacks": 1,
+        "numSpineSwitches": 0
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 9,
+        "rackCols": 8,
+        "numRacks": 1,
+        "numSpineSwitches": 2
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 9,
+        "rackCols": 8,
+        "numRacks": 1,
+        "numSpineSwitches": 4
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 9,
+        "rackCols": 8,
+        "numRacks": 1,
+        "numSpineSwitches": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 15,
+      "bisection_bw_GBps": 3000.0,
+      "max_hops": 2,
+      "total_links": 540,
+      "oversubscription_ratio": 9.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 12,
+        "rackCols": 6,
+        "numRacks": 1,
+        "numSpineSwitches": 0
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 12,
+        "rackCols": 6,
+        "numRacks": 1,
+        "numSpineSwitches": 2
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 12,
+        "rackCols": 6,
+        "numRacks": 1,
+        "numSpineSwitches": 4
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    },
+    {
+      "topology_type": "2dfullmeshclos",
+      "gpu_scale": 72,
+      "link_type": "NVLink5",
+      "link_bw_GBps": 50.0,
+      "link_latency_ns": 100,
+      "link_ber_char": "copper_low",
+      "topology_params": {
+        "rackRows": 12,
+        "rackCols": 6,
+        "numRacks": 1,
+        "numSpineSwitches": 8
+      },
+      "switch_count": 0,
+      "per_gpu_interfaces": 16,
+      "bisection_bw_GBps": 2400.0,
+      "max_hops": 2,
+      "total_links": 576,
+      "oversubscription_ratio": 12.0
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "hardware": "a800",
+  "gpuType": "A800-80GB",
+  "topology": "switched",
+  "collective": "allreduce",
+  "numGpus": 8,
+  "bandwidthGbps": 200,
+  "results": [
+    {
+      "dataSize": 57344,
+      "dataSizeFormatted": "56KB",
+      "simTimeUs": 87.9
+    }
+  ]
+}

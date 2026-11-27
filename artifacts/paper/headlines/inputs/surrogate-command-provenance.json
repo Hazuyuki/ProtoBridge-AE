@@ -1,0 +1,11 @@
+{
+  "original_command_manifest_sha256": "9d07ff82a65aa74534c00362b9a1a0caea3a06fcc9ac2353767c429e5e9db5db",
+  "captured_commands": "artifacts/paper/headlines/surrogate/commands.json",
+  "captured_commands_sha256": "8d6c3ade092825e63554d7380177a60a5b4b43be64d4c02fe430fbbd383ee612",
+  "portable_arguments": "configs/ae/historical-surrogate-commands.json",
+  "portable_arguments_sha256": "8010fb52febebf65a17bd19d3c2df99ece0688d15e85cab01debbf19bb8073bb",
+  "workers": 32,
+  "timeout_s": 300,
+  "job_count": 2640,
+  "transformation": "The native executable is selected at run time. All 2,640 argument vectors agree with the recorded commands."
+}

@@ -1,0 +1,66 @@
+{
+  "hardware": "c550",
+  "gpuType": "C550",
+  "topology": "fullmesh+rdma",
+  "collective": "alltoall",
+  "numGpus": 16,
+  "numNodes": 2,
+  "gpusPerNode": 8,
+  "results": [
+    {
+      "dataSize": 1024,
+      "dataSizeFormatted": "1KB",
+      "realTimeUs": 86.06
+    },
+    {
+      "dataSize": 4096,
+      "dataSizeFormatted": "4KB",
+      "realTimeUs": 85.87
+    },
+    {
+      "dataSize": 16384,
+      "dataSizeFormatted": "16KB",
+      "realTimeUs": 87.69
+    },
+    {
+      "dataSize": 65536,
+      "dataSizeFormatted": "64KB",
+      "realTimeUs": 96.32
+    },
+    {
+      "dataSize": 262144,
+      "dataSizeFormatted": "256KB",
+      "realTimeUs": 136.75
+    },
+    {
+      "dataSize": 1048576,
+      "dataSizeFormatted": "1MB",
+      "realTimeUs": 165.8
+    },
+    {
+      "dataSize": 4194304,
+      "dataSizeFormatted": "4MB",
+      "realTimeUs": 459.06
+    },
+    {
+      "dataSize": 16777216,
+      "dataSizeFormatted": "16MB",
+      "realTimeUs": 1658.775
+    },
+    {
+      "dataSize": 67108864,
+      "dataSizeFormatted": "64MB",
+      "realTimeUs": 5514.895
+    },
+    {
+      "dataSize": 268435456,
+      "dataSizeFormatted": "256MB",
+      "realTimeUs": 22044.29
+    },
+    {
+      "dataSize": 1073741824,
+      "dataSizeFormatted": "1GB",
+      "realTimeUs": 89452.955
+    }
+  ]
+}

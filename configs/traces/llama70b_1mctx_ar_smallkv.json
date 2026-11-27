@@ -1,0 +1,18 @@
+{
+  "model": "llama-70b-1mctx-pdsplit-smallkv",
+  "description": "70B LLM 1M context, PD-split decode serving with small KV update. Pipeline: AllReduce (256MB) + KV write (8MB per-step update to remote memory).",
+  "workload_phases": [
+    {
+      "is_compute": "false",
+      "is_memory": "false",
+      "collective": "allreduce",
+      "data_size": 268435456
+    },
+    {
+      "is_compute": "false",
+      "is_memory": "true",
+      "memoryType": "kv_write",
+      "data_size": 8388608
+    }
+  ]
+}

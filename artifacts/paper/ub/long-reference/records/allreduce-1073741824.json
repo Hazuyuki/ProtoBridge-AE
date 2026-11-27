@@ -1,0 +1,19 @@
+{
+  "config_id": "allreduce-1073741824",
+  "started_utc": "2026-11-17T07:10:14.275820+00:00",
+  "command": [
+    "/share_data/zhuyu/ns-3.47/external/ns-3-ub-work/build/src/unified-bus/examples/ns3.44-ub-quick-example-default",
+    "--case-path=/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/ub/long-reference/cases/allreduce",
+    "--stop-ms=1000",
+    "--rng-run=1"
+  ],
+  "command_sha256": "80cbc495ec9402e518e46113d9aeb288d47587bd98c1ba243c7c8c0a0c11d86a",
+  "timeout_s": 2400,
+  "exit_code": 0,
+  "status": "complete",
+  "latency_us": 38812.807278,
+  "completed_tasks": 8064,
+  "expected_tasks": 8064,
+  "elapsed_s": 1874.7441096156836,
+  "log": "ub/long-reference/raw/allreduce-1073741824.log"
+}

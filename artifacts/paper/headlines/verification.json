@@ -1,0 +1,22 @@
+{
+  "all_checks_pass": true,
+  "checks": {
+    "all_planned_ids_attempted": true,
+    "unique_ids": true,
+    "all_raw_logs_present": true,
+    "native_hashes": true,
+    "raw_table_hash": true,
+    "surrogate_model_hash": true,
+    "driver_hash": true,
+    "command_fixture_hash": true,
+    "g1_source_and_input_hashes": true,
+    "g1_points_match_figure14": true,
+    "g1_ratios_recompute": true,
+    "historical_surrogate_rounded_match": true,
+    "historical_g1_rounded_match": true,
+    "unsuccessful_attempts_explicitly_recorded": true
+  },
+  "scope": "Independent native replay with the distributed source. The comparison with the retained paper seed records is in analysis/archive-regression.json.",
+  "paper_configuration_count": 860,
+  "reproduced_configuration_count": 828
+}

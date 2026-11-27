@@ -1,0 +1,3 @@
+point,model,spec_id,family,strategy,prefill_batch,decode_batch,pool_tier,pool_nodes,interactivity_per_s,tgs_tok_s,g1_tgs_gain,g1_interactivity_gain
+G1,glm-5.2,topo027_h200_18x200,nvl72,pddp_16_16_x4,1,64,lpddr5x,46,45.48278648720319,819.4904404028633,0.30573966059324476,0.30573966059324476
+no-pool maximum,glm-5.2,topo028_h200_18x200,nvl72,pd_ind_tp32x2_tp16x4,1,64,none,0,34.83296698404544,627.6063024925958,0.30573966059324476,0.30573966059324476

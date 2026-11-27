@@ -1,0 +1,26 @@
+{
+  "validation_mode": "ns3_validation",
+  "mispruning_definition": "objective-based: pruned config's ns-3 latency within 15.0% of best retained ns-3 latency",
+  "total_configs": 480,
+  "retained": 344,
+  "pruned": 136,
+  "pruning_ratio_pct": 28.333333333333332,
+  "objective_mispruned_count": 0,
+  "surrogate_avg_error_pct": 5.227896900189825,
+  "surrogate_max_error_pct": 18.364664931024556,
+  "passed": true,
+  "per_size_results": {
+    "1048576": {
+      "best_retained_ns3_us": 70.2,
+      "mispruned_count": 0
+    },
+    "16777216": {
+      "best_retained_ns3_us": 261.0,
+      "mispruned_count": 0
+    },
+    "268435456": {
+      "best_retained_ns3_us": 3006.4,
+      "mispruned_count": 0
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "astraSimRepository": "https://github.com/astra-sim/astra-sim.git",
+  "astraSimCommit": "518bd513ae110428cd62eb60efc0f3993fd53c70",
+  "invocationBackends": [
+    "htsim"
+  ],
+  "invocationPlatforms": [
+    "nvl72"
+  ],
+  "rawEndpointDelayNs": {
+    "h200": 10,
+    "c500": 10,
+    "nvl72": 10,
+    "ub": 142
+  },
+  "matrixCoverage": {
+    "htsim": {
+      "nvl72": {
+        "complete": 1
+      }
+    }
+  },
+  "referencePoints": 1,
+  "ubAllToAllTopology": "ASTRA analytical and ns-3 use a 1D FullyConnected approximation; the external ns-3-UB reference uses an 8x8 row-column fabric.",
+  "htsimBackendTopology": {
+    "h200": "generated full-bisection FatTree",
+    "c500": "4-GPU direct full mesh or two domains with an aggregate Gen5 host path",
+    "ub": "8x8 row-column full mesh with shortest-path routing",
+    "nvl72": "72 GPUs across 18 independent NVSwitch planes"
+  },
+  "htsimLocalGuard": "HTSimSession ignores duplicate flow-completion callbacks after the first callback has retired the flow; reported completion time is unchanged.",
+  "resultCsv": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv"
+}

@@ -1,0 +1,11 @@
+{
+  "command": [
+    "/tmp/sus-paper-release.fb8KTC8i/paper/cpo/native/build/scratch/ns3.47-joint-mechanism-validation"
+  ],
+  "cwd": "/share/zhuyu-nfs/SUS-scale-up-network-simulator",
+  "timeout_s": 600,
+  "started_utc": "2026-11-25T04:21:37.312310+00:00",
+  "exit_code": 0,
+  "finished_utc": "2026-11-25T04:22:01.062373+00:00",
+  "elapsed_s": 23.750085335224867
+}

@@ -1,0 +1,18 @@
+{
+  "all_completed": {
+    "samples": 567,
+    "mape_pct": 0.029510592461258343,
+    "median_ape_pct": 0.0,
+    "p95_ape_pct": 0.0,
+    "max_ape_pct": 16.7325059255333
+  },
+  "held_out": {
+    "samples": 0,
+    "mape_pct": NaN,
+    "median_ape_pct": NaN,
+    "p95_ape_pct": NaN,
+    "max_ape_pct": NaN
+  },
+  "calibration_csv": "configs/results/prefill_bulk_calibration.csv",
+  "task_source": "configs/results/near_pareto_validation/phase_results.json"
+}

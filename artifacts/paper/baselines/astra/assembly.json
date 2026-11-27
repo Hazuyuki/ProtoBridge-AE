@@ -1,0 +1,19 @@
+{
+  "origins": [
+    {
+      "path": "artifacts/ae_20261117/baselines/astra/analytical-ns3/astra_sim_fidelity_matrix.csv",
+      "sha256": "8059d45e76ac9e19c64bbc52bbb8106ef5603fd91e5078362872464e168f7e5c"
+    },
+    {
+      "path": "artifacts/ae_20261117/baselines/astra/htsim/astra_sim_fidelity_matrix.csv",
+      "sha256": "b19f569482d8bb14a30b16af528b01be41f382bf81c7276d7bd580ec4b18fa0e"
+    },
+    {
+      "path": "artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv",
+      "sha256": "2f25e746835f4804296bd64cdcd02266557002f60ee8ec416634c59314eeb7a8"
+    }
+  ],
+  "total": 1500,
+  "complete": 1500,
+  "scope": "All runs executed freshly during this AE session; initial successful runs retained, final long point replaces its earlier timeout"
+}

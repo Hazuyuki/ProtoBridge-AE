@@ -1,0 +1,9 @@
+config,probes_complete,complete,expected
+allgather-4gpu,True,66,66
+allreduce-4gpu,True,66,66
+alltoall-4gpu,True,66,66
+reducescatter-4gpu,True,66,66
+allgather-8gpu,True,66,66
+allreduce-8gpu,True,66,66
+alltoall-8gpu,True,66,66
+reducescatter-8gpu,True,66,66

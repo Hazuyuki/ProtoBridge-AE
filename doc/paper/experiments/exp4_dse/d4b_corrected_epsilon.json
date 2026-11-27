@@ -1,0 +1,22 @@
+{
+  "n_configs": 343,
+  "n_train": 274,
+  "n_held_out": 69,
+  "topology_corrections": {
+    "dragonfly_plus": 0.03813455872656299,
+    "fat_tree_k8": 0.00611657310893309,
+    "hier_2level": 0.3399165849294168,
+    "hier_3level": 0.3680275237170644,
+    "hypercube": 0.011152837525060194,
+    "leaf_spine": 0.14520586926318313,
+    "multi_plane": 0.020941377305854908
+  },
+  "log2_median_abs_residual": 1.0201,
+  "log2_p90_abs_residual": 2.3694,
+  "log2_p90_factor": 5.17,
+  "relative_mape_held_out": 1.0964,
+  "previous_epsilon_b4_8gpu": 0.321,
+  "previous_log2_factor": 0.4016,
+  "seed": 42,
+  "note": "Per-topology median correction applied. Epsilon is 90th pct of |log2(corrected_pred / actual)| on held-out 20%. A log2 residual of 1.0 = 2x factor = 100% relative error."
+}

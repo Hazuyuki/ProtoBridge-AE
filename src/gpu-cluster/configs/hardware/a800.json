@@ -1,0 +1,43 @@
+{
+  "name": "a800",
+  "vendor": "NVIDIA",
+  "gpuType": "A800-80GB",
+  "maxGpusPerNode": 8,
+  "numLanes": 6,
+  "nvlink": {
+    "specBandwidthGBps": 300,
+    "aggregateBandwidthGBps": 200,
+    "perLinkEffectiveBandwidthGBps": 25,
+    "latencyNs": 500,
+    "lanesPerGpu": 6,
+    "bidirectional": true
+  },
+  "nvswitch": {
+    "present": true,
+    "voqDepth": 10000,
+    "arbitrationIntervalNs": 100
+  },
+  "protocolModel": "ns3::NcclProtocolModel",
+  "startupDelay": {
+    "llNs": 55000,
+    "ll128Ns": 55000,
+    "simpleNs": 100000,
+    "llThreshold": 8192,
+    "ll128Threshold": 2097152,
+    "perGpuNs": 1500
+  },
+  "perStepComputeDelayNs": 0,
+  "credits": {
+    "numVcs": 1,
+    "vcCreditsBytes": 104857600
+  },
+  "memorySemantic": {
+    "syncMemLatencyNs": 500,
+    "asyncMemLatencyNs": 1000
+  },
+  "sprayChunkSize": 4096,
+  "ethernet": {
+    "bandwidthGbps": 100,
+    "latencyUs": 10
+  }
+}
