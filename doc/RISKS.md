@@ -17,4 +17,4 @@ The July pool sweep models the fabric bandwidth available to the decode group as
 
 ## Calibration and AE results
 
-The UB reference uses the independently configured ns-3-UB simulator. The hardware comparisons use the measured H200, C500 and NVL72 reference datasets. Cross-platform coefficients and the choice of successful seeds affect reported error. The AE guides give the precise configurations and denominators. [Calibration](CALIBRATION.md) · [Paper results](../artifacts/paper/REPORT.md) · [Measurement definitions](AE_HISTORICAL_CLAIMS.md)
+The UB reference uses the independently configured ns-3-UB simulator. The hardware comparisons use the measured H200, C500 and NVL72 reference datasets. Cross-platform coefficients and the choice of successful seeds affect reported error. The AE guide gives the configurations and denominators. [Calibration](CALIBRATION.md) · [Paper results](../artifacts/paper/REPORT.md) · [Measurement definitions](AE_REPRODUCE.md#overall-surrogate-accuracy-and-figure-14-gain)
