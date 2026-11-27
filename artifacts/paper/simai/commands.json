@@ -1,9 +1,9 @@
 [
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -19,13 +19,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -41,13 +41,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -63,13 +63,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -85,13 +85,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -107,13 +107,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -129,13 +129,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -151,13 +151,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -173,13 +173,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -195,13 +195,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -217,13 +217,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -239,13 +239,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -261,13 +261,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -283,13 +283,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -305,13 +305,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -327,13 +327,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -349,13 +349,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -371,13 +371,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -393,13 +393,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -415,13 +415,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -437,13 +437,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -459,13 +459,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -481,13 +481,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -503,13 +503,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -525,13 +525,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -547,13 +547,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -569,13 +569,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -591,13 +591,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -613,13 +613,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -635,13 +635,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -657,13 +657,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -679,13 +679,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -701,13 +701,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -723,13 +723,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -745,13 +745,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -767,13 +767,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -789,13 +789,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -811,13 +811,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -833,13 +833,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -855,13 +855,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -877,13 +877,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -899,13 +899,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -921,13 +921,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -943,13 +943,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -965,13 +965,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -987,13 +987,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1009,13 +1009,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1031,13 +1031,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1053,13 +1053,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1075,13 +1075,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1097,13 +1097,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1119,13 +1119,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1141,13 +1141,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1163,13 +1163,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1185,13 +1185,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1207,13 +1207,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1229,13 +1229,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1251,13 +1251,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1273,13 +1273,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1295,13 +1295,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1317,13 +1317,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1339,13 +1339,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1361,13 +1361,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1383,13 +1383,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1405,13 +1405,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1427,13 +1427,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1449,13 +1449,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1471,13 +1471,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1493,13 +1493,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1515,13 +1515,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1537,13 +1537,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1559,13 +1559,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1581,13 +1581,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1603,13 +1603,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1625,13 +1625,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1647,13 +1647,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1669,13 +1669,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1691,13 +1691,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1713,13 +1713,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1735,13 +1735,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1757,13 +1757,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1779,13 +1779,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1801,13 +1801,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1823,13 +1823,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1845,13 +1845,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1867,13 +1867,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1889,13 +1889,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1911,13 +1911,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1933,13 +1933,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1955,13 +1955,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1977,13 +1977,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -1999,13 +1999,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2021,13 +2021,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2043,13 +2043,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2065,13 +2065,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2087,13 +2087,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2109,13 +2109,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2131,13 +2131,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2153,13 +2153,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2175,13 +2175,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2197,13 +2197,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2219,13 +2219,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2241,13 +2241,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2263,13 +2263,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2285,13 +2285,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2307,13 +2307,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2329,13 +2329,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2351,13 +2351,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2373,13 +2373,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2395,13 +2395,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2417,13 +2417,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2439,13 +2439,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2461,13 +2461,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2483,13 +2483,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2505,13 +2505,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2527,13 +2527,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2549,13 +2549,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2571,13 +2571,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2593,13 +2593,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2615,13 +2615,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2637,13 +2637,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2659,13 +2659,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2681,13 +2681,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2703,13 +2703,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2725,13 +2725,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2747,13 +2747,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2769,13 +2769,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2791,13 +2791,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2813,13 +2813,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2835,13 +2835,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2857,13 +2857,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2879,13 +2879,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2901,13 +2901,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2923,13 +2923,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2945,13 +2945,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2967,13 +2967,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -2989,13 +2989,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3011,13 +3011,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3033,13 +3033,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3055,13 +3055,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3077,13 +3077,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3099,13 +3099,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3121,13 +3121,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3143,13 +3143,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3165,13 +3165,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3187,13 +3187,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3209,13 +3209,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3231,13 +3231,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3253,13 +3253,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3275,13 +3275,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3297,13 +3297,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3319,13 +3319,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3341,13 +3341,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3363,13 +3363,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3385,13 +3385,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3407,13 +3407,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3429,13 +3429,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3451,13 +3451,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3473,13 +3473,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3495,13 +3495,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3517,13 +3517,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3539,13 +3539,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3561,13 +3561,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3583,13 +3583,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3605,13 +3605,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3627,13 +3627,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3649,13 +3649,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3671,13 +3671,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3693,13 +3693,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3715,13 +3715,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3737,13 +3737,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3759,13 +3759,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3781,13 +3781,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3803,13 +3803,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3825,13 +3825,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3847,13 +3847,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3869,13 +3869,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3891,13 +3891,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3913,13 +3913,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3935,13 +3935,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3957,13 +3957,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -3979,13 +3979,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4001,13 +4001,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4023,13 +4023,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4045,13 +4045,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4067,13 +4067,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4089,13 +4089,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4111,13 +4111,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4133,13 +4133,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4155,13 +4155,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4177,13 +4177,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4199,13 +4199,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4221,13 +4221,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4243,13 +4243,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4265,13 +4265,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4287,13 +4287,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4309,13 +4309,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4331,13 +4331,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4353,13 +4353,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4375,13 +4375,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4397,13 +4397,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4419,13 +4419,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4441,13 +4441,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4463,13 +4463,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4485,13 +4485,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4507,13 +4507,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4529,13 +4529,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4551,13 +4551,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4573,13 +4573,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4595,13 +4595,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4617,13 +4617,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4639,13 +4639,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4661,13 +4661,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4683,13 +4683,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4705,13 +4705,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4727,13 +4727,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4749,13 +4749,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4771,13 +4771,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4793,13 +4793,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4815,13 +4815,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4837,13 +4837,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4859,13 +4859,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4881,13 +4881,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4903,13 +4903,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4925,13 +4925,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4947,13 +4947,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4969,13 +4969,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -4991,13 +4991,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5013,13 +5013,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5035,13 +5035,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5057,13 +5057,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5079,13 +5079,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5101,13 +5101,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5123,13 +5123,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5145,13 +5145,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5167,13 +5167,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5189,13 +5189,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5211,13 +5211,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5233,13 +5233,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5255,13 +5255,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5277,13 +5277,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5299,13 +5299,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5321,13 +5321,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5343,13 +5343,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5365,13 +5365,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5387,13 +5387,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5409,13 +5409,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5431,13 +5431,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5453,13 +5453,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5475,13 +5475,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5497,13 +5497,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5519,13 +5519,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5541,13 +5541,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5563,13 +5563,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5585,13 +5585,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5607,13 +5607,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5629,13 +5629,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5651,13 +5651,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5673,13 +5673,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5695,13 +5695,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5717,13 +5717,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5739,13 +5739,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5761,13 +5761,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5783,13 +5783,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5805,13 +5805,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5827,13 +5827,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5849,13 +5849,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5871,13 +5871,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5893,13 +5893,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5915,13 +5915,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5937,13 +5937,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5959,13 +5959,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -5981,13 +5981,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6003,13 +6003,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6025,13 +6025,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6047,13 +6047,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6069,13 +6069,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6091,13 +6091,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6113,13 +6113,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6135,13 +6135,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6157,13 +6157,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6179,13 +6179,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6201,13 +6201,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6223,13 +6223,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6245,13 +6245,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6267,13 +6267,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6289,13 +6289,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6311,13 +6311,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6333,13 +6333,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b1.txt",
+      "workloads/prefill-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6355,13 +6355,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b1.txt",
+      "workloads/decode-tp8-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6377,13 +6377,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b8.txt",
+      "workloads/prefill-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6399,13 +6399,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b8.txt",
+      "workloads/decode-tp8-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6421,13 +6421,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b32.txt",
+      "workloads/prefill-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6443,13 +6443,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b32.txt",
+      "workloads/decode-tp8-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6465,13 +6465,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp8-b64.txt",
+      "workloads/prefill-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6487,13 +6487,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp8-b64.txt",
+      "workloads/decode-tp8-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6509,13 +6509,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b1.txt",
+      "workloads/prefill-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6531,13 +6531,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b1.txt",
+      "workloads/decode-tp16-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6553,13 +6553,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b8.txt",
+      "workloads/prefill-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6575,13 +6575,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b8.txt",
+      "workloads/decode-tp16-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6597,13 +6597,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b32.txt",
+      "workloads/prefill-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6619,13 +6619,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b32.txt",
+      "workloads/decode-tp16-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6641,13 +6641,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp16-b64.txt",
+      "workloads/prefill-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6663,13 +6663,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp16-b64.txt",
+      "workloads/decode-tp16-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6685,13 +6685,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b1.txt",
+      "workloads/prefill-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6707,13 +6707,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b1.txt",
+      "workloads/decode-tp32-b1.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6729,13 +6729,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b8.txt",
+      "workloads/prefill-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6751,13 +6751,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b8.txt",
+      "workloads/decode-tp32-b8.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6773,13 +6773,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b32.txt",
+      "workloads/prefill-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6795,13 +6795,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b32.txt",
+      "workloads/decode-tp32-b32.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6817,13 +6817,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/prefill-tp32-b64.txt",
+      "workloads/prefill-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6839,13 +6839,13 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   },
   {
     "command": [
-      "/share_data/zhuyu/SimAI/bin/SimAI_analytical",
+      "../../../external/SimAI/bin/SimAI_analytical",
       "-w",
-      "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai/workloads/decode-tp32-b64.txt",
+      "workloads/decode-tp32-b64.txt",
       "-g",
       "128",
       "-g_p_s",
@@ -6861,6 +6861,6 @@
       "-g_type",
       "H100"
     ],
-    "cwd": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/simai"
+    "cwd": "runs/paper/simai"
   }
 ]

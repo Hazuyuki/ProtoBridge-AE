@@ -150,8 +150,8 @@ STORAGE_TIERS = {
 # The hardware/proxy references above describe the earlier exploratory profile;
 # the values below are attributed to Table IV, not asserted as vendor specs.
 _PAPER_MEMORY_SOURCE = {
-    "source": "HPCA_scaleup_revision (10).pdf, Table IV",
-    "path": "/share_data/zhuyu/HPCA_scaleup_revision (10).pdf",
+    "source": "Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration",
+    "table": "IV",
     "sha256": "899e9816854976a268caf8648f28bfeb6745625698240a26637d445ce68f1cb9",
     "confidence": "paper evaluation input",
 }

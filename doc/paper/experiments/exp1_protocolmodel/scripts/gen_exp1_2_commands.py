@@ -11,10 +11,12 @@ import json
 import os
 from pathlib import Path
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
-REF_DIR = "/share_data/zhuyu/nccl_scan_data/nccl_scan/summary"
-FIG_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp1_protocolmodel"
-OUT_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp1_protocolmodel/commands"
+NS3_BIN = "build/scratch/ns3.47-gpu-cluster-sim"
+REPO_ROOT = Path(__file__).resolve().parents[5]
+
+REF_DIR = str(Path(os.environ.get("NCCL_SCAN_DIR", REPO_ROOT / "external/nccl_scan/summary")))
+FIG_DIR = str(REPO_ROOT / 'doc/paper/experiments/exp1_protocolmodel')
+OUT_DIR = str(REPO_ROOT / 'doc/paper/experiments/exp1_protocolmodel/commands')
 
 SIZES = [1024, 4096, 16384, 65536, 262144, 1048576, 4194304, 16777216, 67108864, 268435456, 1073741824]
 SEEDS = [1, 2, 3]

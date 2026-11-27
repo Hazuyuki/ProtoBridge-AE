@@ -1,6 +1,6 @@
 # Reproducing the ProtoBridge experiments
 
-The target manuscript is *Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration*. The tracked reference tables and figures are in one directory. Each new run writes its own measurements under `runs/paper/`. [Paper results](../artifacts/paper/REPORT.md) · [Chinese instructions](../AE.md)
+The target manuscript is *Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration*. The reference measurements are in `artifacts/paper/`. Run the figure scripts below to generate measurements in `runs/paper/`. Each packet run records the local executable and its arguments in the output directory. Figures 7, 11 and 12 share a portable argument list. [Paper results](../artifacts/paper/REPORT.md) · [Packet arguments](../configs/ae/historical-surrogate-commands.json) · [Chinese instructions](../AE.md)
 
 ## Environment
 

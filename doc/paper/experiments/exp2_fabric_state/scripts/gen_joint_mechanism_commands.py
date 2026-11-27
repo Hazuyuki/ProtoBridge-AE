@@ -10,8 +10,8 @@ Plus matching joint-base and single-mechanism references for normalization.
 import csv
 from pathlib import Path
 
-REPO = Path("/share_data/zhuyu/ns-3.47")
-BINARY = REPO / "build/scratch/ns3.47-gpu-cluster-sim"
+REPO = Path(__file__).resolve().parents[5]
+BINARY = "build/scratch/ns3.47-gpu-cluster-sim"
 OUT = REPO / "doc/paper/experiments/exp2_fabric_state/commands/joint_mechanism_commands.csv"
 SIZES = [1 << 20, 2 << 20, 4 << 20, 16 << 20, 64 << 20, 256 << 20]
 SEEDS = range(1, 11)  # 10 seeds like exp2_3

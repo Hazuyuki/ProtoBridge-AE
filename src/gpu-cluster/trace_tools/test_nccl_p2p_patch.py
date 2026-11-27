@@ -13,6 +13,7 @@ Usage:
     python3 test_nccl_p2p_patch.py
 """
 
+from pathlib import Path
 import json
 import os
 import sys
@@ -98,7 +99,7 @@ def main():
     try:
         lib = ctypes.CDLL(os.environ.get(
             "SGLANG_NCCL_SO_PATH",
-            "/share_data/zhuyu/ns-3.47/src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so",
+            str(Path(__file__).resolve().parents[3] / 'src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so'),
         ))
         if hasattr(lib, "trace_flush"):
             lib.trace_flush()

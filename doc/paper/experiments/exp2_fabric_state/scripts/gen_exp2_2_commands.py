@@ -20,8 +20,8 @@ Config:
 import csv
 from pathlib import Path
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
-OUT_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp2_fabric_state/commands"
+NS3_BIN = "build/scratch/ns3.47-gpu-cluster-sim"
+OUT_DIR = str(Path(__file__).resolve().parents[5] / 'doc/paper/experiments/exp2_fabric_state/commands')
 
 SIZES = [4194304, 67108864, 268435456]  # 4MB, 64MB, 256MB
 MEM_BWS = [0, 5, 10, 25, 50, 100]  # GB/s per GPU

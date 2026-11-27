@@ -14,6 +14,7 @@ C. Optical degradation: remote KV with BER + FEC/retry
 D. Memory contention: reduced memBW + remote KV + optical
 """
 
+from pathlib import Path
 import subprocess
 import json
 import os
@@ -23,7 +24,7 @@ import time
 import math
 from collections import defaultdict
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[3])
 TRACE_FILE = "src/gpu-cluster/configs/traces/llama-3-8b_tp4_decode_a800_auto_sglang_ns3.json"
 
 EXPERIMENTS = [

@@ -10,7 +10,7 @@ import csv, math, sys
 from collections import defaultdict
 from pathlib import Path
 
-REPO = Path("/share_data/zhuyu/ns-3.47")
+REPO = Path(__file__).resolve().parents[5]
 EXP = REPO / "doc/paper/experiments/exp2_fabric_state"
 RESULTS = EXP / "parsed/joint_mechanism_results.csv"
 OUT_CSV = EXP / "parsed/exp2_joint_validation.csv"

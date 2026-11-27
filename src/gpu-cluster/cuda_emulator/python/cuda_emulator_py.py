@@ -6,12 +6,13 @@ LD_PRELOAD handles C-level CUDA/NCCL calls.
 This module patches the Python-level initialization and configuration.
 """
 
+from pathlib import Path
 import os
 import sys
 import types
 
 _EMU_SO = os.environ.get("CUDA_EMULATOR_SO",
-    "/share_data/zhuyu/ns-3.47/src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so")
+    str(Path(__file__).resolve().parents[4] / 'src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so'))
 _EMU_ENABLED = os.environ.get("CUDA_EMULATOR", "") == "1" or \
                os.environ.get("SGLANG_EMULATOR_GPU_TRACE", "") == "1"
 _TRACE_ENABLED = os.environ.get("SGLANG_EMULATOR_GPU_TRACE", "") == "1"

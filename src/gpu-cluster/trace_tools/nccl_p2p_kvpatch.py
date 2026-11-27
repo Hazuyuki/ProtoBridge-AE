@@ -18,6 +18,7 @@ N_P..N_P+N_D-1 (set via EMU_POOL_OFFSET). The mock's ncclSend/ncclRecv
 dereference the comm to read cudaDev/rank for the trace entry.
 """
 
+from pathlib import Path
 import ctypes
 import json
 import logging
@@ -33,7 +34,7 @@ NCCL_BFLOAT16 = 9
 # Load our mock .so (already LD_PRELOADed, but we need the symbol table)
 _EMU_SO_PATH = os.environ.get(
     "SGLANG_NCCL_SO_PATH",
-    "/share_data/zhuyu/ns-3.47/src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so",
+    str(Path(__file__).resolve().parents[3] / 'src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so'),
 )
 
 _lib = None

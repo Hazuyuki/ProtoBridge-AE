@@ -13,9 +13,10 @@ pool points are judged against the TRUE former frontier, not a reduced slice.
 Output: configs/results/pool_dse/pool_dse_sweep_full.csv
   = 40608 no-pool (full G4, TCO-recomputed) + 4752 pooled (pool sweep).
 """
+from pathlib import Path
 import csv, os, sys
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 sys.path.insert(0, f"{REPO}/scripts")
 from topo_grammar import enumerate_128gpu_specs
 import pool_params as PP

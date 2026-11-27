@@ -5,7 +5,7 @@
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-TRACE_DIR="/share_data/zhuyu/ns-3.47/src/gpu-cluster/configs/traces"
+TRACE_DIR="$SCRIPT_DIR/../configs/traces"
 
 MODEL="qwen3-0.6b"
 TP=1

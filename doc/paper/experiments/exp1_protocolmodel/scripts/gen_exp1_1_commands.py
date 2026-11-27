@@ -23,8 +23,8 @@ Common: topology=switched, collective=allreduce, algorithm=tree,
 import csv
 from pathlib import Path
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
-OUT_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp1_protocolmodel/commands"
+NS3_BIN = "build/scratch/ns3.47-gpu-cluster-sim"
+OUT_DIR = str(Path(__file__).resolve().parents[5] / 'doc/paper/experiments/exp1_protocolmodel/commands')
 
 SIZES = [1024, 4096, 16384, 65536, 262144, 1048576, 4194304, 16777216,
          67108864, 268435456, 1073741824]

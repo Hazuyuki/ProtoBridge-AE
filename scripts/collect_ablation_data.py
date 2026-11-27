@@ -16,12 +16,13 @@ Output: configs/results/calibration/fec_strength_ablation.json
         configs/results/calibration/llr_unprotected_stress_ablation.json
 """
 
+from pathlib import Path
 import subprocess
 import json
 import os
 import sys
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[1])
 
 # A800 ring parameters (matching collect_optical_validation_data.py)
 A800_ARGS = (

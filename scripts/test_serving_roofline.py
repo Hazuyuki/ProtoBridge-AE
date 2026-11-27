@@ -515,10 +515,11 @@ def test_case1_memory_profile_provenance() -> None:
         for field in ("capacity_gb", "read_bw_gbps", "read_latency_ns"):
             reference = tier["refs"][field]
             assert isinstance(reference, dict)
-            assert reference.get("source")
-            assert reference.get("url") or (
-                reference.get("path") and len(reference.get("sha256", "")) == 64
+            assert reference["source"] == (
+                "Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration"
             )
+            assert reference["table"] == "IV"
+            assert reference["sha256"] == "899e9816854976a268caf8648f28bfeb6745625698240a26637d445ce68f1cb9"
 
 
 def test_parallel_variants_and_deepep() -> None:

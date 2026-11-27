@@ -12,13 +12,14 @@ Runs 5 configurations under varying BER:
 Produces comparison report with per-configuration latency statistics.
 """
 
+from pathlib import Path
 import subprocess
 import json
 import os
 import sys
 import csv
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[3])
 SIM_CMD = f"{NS3_DIR}/ns3 run"
 
 # Default experiment parameters

@@ -29,5 +29,5 @@
     "nvl72": "72 GPUs across 18 independent NVSwitch planes"
   },
   "htsimLocalGuard": "HTSimSession ignores duplicate flow-completion callbacks after the first callback has retired the flow; reported completion time is unchanged.",
-  "resultCsv": "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv"
+  "resultCsv": "artifacts/paper/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv"
 }

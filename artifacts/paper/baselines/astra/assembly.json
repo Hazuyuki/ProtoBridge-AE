@@ -1,16 +1,19 @@
 {
   "origins": [
     {
-      "path": "artifacts/ae_20261117/baselines/astra/analytical-ns3/astra_sim_fidelity_matrix.csv",
-      "sha256": "8059d45e76ac9e19c64bbc52bbb8106ef5603fd91e5078362872464e168f7e5c"
+      "path": "artifacts/paper/baselines/astra/analytical-ns3/astra_sim_fidelity_matrix.csv",
+      "sha256": "472733ff4e4dfff7f7880118e5a6c8c317ca90df3b9cedd826994f9784d50a4d",
+      "original_sha256": "8059d45e76ac9e19c64bbc52bbb8106ef5603fd91e5078362872464e168f7e5c"
     },
     {
-      "path": "artifacts/ae_20261117/baselines/astra/htsim/astra_sim_fidelity_matrix.csv",
-      "sha256": "b19f569482d8bb14a30b16af528b01be41f382bf81c7276d7bd580ec4b18fa0e"
+      "path": "artifacts/paper/baselines/astra/htsim/astra_sim_fidelity_matrix.csv",
+      "sha256": "217b0934b860b9085ffa9e53572a6492a5271245dd520024808a0c4203d9726c",
+      "original_sha256": "b19f569482d8bb14a30b16af528b01be41f382bf81c7276d7bd580ec4b18fa0e"
     },
     {
-      "path": "artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv",
-      "sha256": "2f25e746835f4804296bd64cdcd02266557002f60ee8ec416634c59314eeb7a8"
+      "path": "artifacts/paper/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv",
+      "sha256": "9a21a7948b5b565b49f2b86a75f01974cab016f166925cfe0c028a2eaabd9aff",
+      "original_sha256": "2f25e746835f4804296bd64cdcd02266557002f60ee8ec416634c59314eeb7a8"
     }
   ],
   "total": 1500,

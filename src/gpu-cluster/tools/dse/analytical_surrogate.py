@@ -235,6 +235,8 @@ class QueuingTheoryEstimator:
         self._tail_calibrated = len(self._tail_calibration_data) > 0
 
 
+REPO_ROOT = Path(__file__).resolve().parents[4]
+
 class AnalyticalSurrogate:
     """Regression-calibrated piecewise latency model with FEC/retry/memory factors."""
 
@@ -335,7 +337,7 @@ class AnalyticalSurrogate:
         hw_profile = hw.get("profile", "a800")
         hw_path = Path(__file__).parent.parent / "configs" / "hardware" / f"{hw_profile}.json"
         if not hw_path.exists():
-            hw_path = Path("/share_data/zhuyu/ns-3.47/src/gpu-cluster/configs/hardware") / f"{hw_profile}.json"
+            hw_path = REPO_ROOT / 'src/gpu-cluster/configs/hardware' / f"{hw_profile}.json"
         if hw_path.exists():
             with open(hw_path) as f:
                 hw_data = json.load(f)
@@ -952,7 +954,7 @@ def main():
     surrogate = AnalyticalSurrogate()
 
     # Load baseline calibration data
-    cal_path = Path("/share_data/zhuyu/ns-3.47/configs/results/calibration/a800_ring_ar_baseline.json")
+    cal_path = REPO_ROOT / 'configs/results/calibration/a800_ring_ar_baseline.json'
     if cal_path.exists():
         with open(cal_path) as f:
             cal_data = json.load(f)
@@ -988,12 +990,12 @@ def main():
             print(f"{d['size']:>12} {d['ns3_us']:>10.1f} {d['pred_p50_us']:>10.1f} {d['error_pct']:>8.1f}")
 
         # Save calibration after tail calibration so JSON includes tail data
-        out_path = Path("/share_data/zhuyu/ns-3.47/configs/results/calibration/surrogate_calibration.json")
+        out_path = REPO_ROOT / 'configs/results/calibration/surrogate_calibration.json'
 
         # Calibrate P95/P99 tail scaling from e2e data
         # e2e data contains multi-phase iteration times (not single-collective),
         # so we use calibrate_tails() to fit P95/P99 scaling ratios, not validate()
-        e2e_cal_path = Path("/share_data/zhuyu/ns-3.47/configs/results/e2e_memory_optical/e2e_calibration_data.json")
+        e2e_cal_path = REPO_ROOT / 'configs/results/e2e_memory_optical/e2e_calibration_data.json'
         if e2e_cal_path.exists():
             with open(e2e_cal_path) as f:
                 e2e_data = json.load(f)

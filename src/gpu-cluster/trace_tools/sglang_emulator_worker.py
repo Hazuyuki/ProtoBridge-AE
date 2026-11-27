@@ -13,7 +13,7 @@ Supports:
 - TP parallelism (adds AllReduce ops between layers)
 
 Usage:
-  python sglang_emulator_worker.py --model-path /share_data/public_models/Qwen3-0.6B --tp 1
+  python sglang_emulator_worker.py --model-path /path/to/models/Qwen3-0.6B --tp 1
 
 Output: configs/traces/{model}_tp{tp}_bs1_decode_sglang_emulator_trace.json
 """

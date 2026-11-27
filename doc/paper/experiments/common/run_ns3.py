@@ -46,6 +46,7 @@ def run_one(config_id, command, timeout_sec, log_dir):
             proc = subprocess.run(
                 command,
                 shell=True,
+                cwd=Path(__file__).resolve().parents[4] if command.startswith("build/scratch/") else None,
                 stdout=logf,
                 stderr=subprocess.STDOUT,
                 timeout=timeout_sec,

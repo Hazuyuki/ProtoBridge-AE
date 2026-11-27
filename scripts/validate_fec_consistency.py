@@ -11,13 +11,14 @@ Exit 0: all checks pass within tolerance
 Exit 1: inconsistency detected
 """
 
+from pathlib import Path
 import subprocess
 import json
 import math
 import sys
 import os
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[1])
 
 
 def run_cpp_fec_output():

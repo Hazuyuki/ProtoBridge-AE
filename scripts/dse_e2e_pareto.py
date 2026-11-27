@@ -10,9 +10,10 @@ are directly comparable to the Phase D 128-GPU Pareto (d5_actual_pareto.csv).
 
 Emits configs/results/parallelism_e2e128/e2e_pareto.csv.
 """
+from pathlib import Path
 import csv, json, os, sys
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 sys.path.insert(0, f"{REPO}/scripts")
 from dse_cost_model import config_cost
 from dse_parallelism import load_trace_stats, TOPO_GROUP

@@ -2,7 +2,7 @@
  * Calibration Experiment: 4-GPU Simulation vs Real NCCL Measurements
  *
  * Real measurements from A800 NVLink 4-GPU server:
- * - AllReduce: /share_data/zhuyu/chiplet-network-sim/gpu_profiling/results/batch_4gpu_20260413_080447/
+ * - AllReduce: chiplet-network-sim/gpu_profiling/results/batch_4gpu_20260413_080447/
  * - AllGather: batch_4gpu_allgather.log
  * - AllToAll: batch_4gpu_alltoall.log
  */

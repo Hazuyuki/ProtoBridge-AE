@@ -32,6 +32,7 @@ Usage:
   python3 dse_topo_surrogate.py              # fit + MAPE + A/B vs old model
   python3 dse_topo_surrogate.py --validate   # also validate vs auto re-runs
 """
+from pathlib import Path
 import argparse, csv, json, os, sys
 from collections import defaultdict
 
@@ -46,7 +47,7 @@ _par = _ilu.module_from_spec(_spec); _spec.loader.exec_module(_par)
 from topo_grammar import enumerate_128gpu_specs, TopoSpec
 from algo_selector import step_count, select_algorithm
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 E2E_CSV = f"{REPO}/configs/results/parallelism_e2e128/e2e_summary.csv"
 OUT_JSON = f"{REPO}/configs/results/parallelism_e2e128/topo_surrogate_fit.json"
 

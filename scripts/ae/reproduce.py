@@ -143,7 +143,7 @@ def inventory(args):
         target = source / name
         if not target.exists():
             target.write_bytes(subprocess.check_output(argv, cwd=ROOT))
-    files = sorted(p for folder in ("src/gpu-cluster", "scratch", "scripts", "doc/paper/experiments", "experiments/simai_e2e_case1")
+    files = sorted(p for folder in ("src/gpu-cluster", "scratch", "scripts", "doc/paper/experiments")
                    for p in (ROOT / folder).rglob("*")
                    if p.is_file() and p.suffix in (".cc", ".h", ".py", ".sh") and "__pycache__" not in p.parts)
     info["source_files"] = {str(p.relative_to(ROOT)): sha(p) for p in files}
@@ -688,7 +688,6 @@ def simai(args):
             observed = {phase: next(r["surrogate_us"] for r in raw if r["tp"] == tp and r["batch"] == batch and r["phase"] == phase)
                         for phase in ("prefill", "decode")}
             actual = {phase: float(np.mean(latencies[tp, batch, phase][:3])) for phase in ("prefill", "decode")}
-            # Identical noncommunication evaluator from grid_compare_8k.py.
             non_pf = 2 * 8192 * batch * 671e9 / (16 * 989e12 * .25) * 1e6
             non_dc = (671e9 / 16 / 3350e9 * 1e6 * 1023) * batch / 8
             def serving(op):
@@ -783,7 +782,6 @@ def cpo_operations(args):
     task_frame.to_csv(dest / "tasks.csv",index=False)
     raw_frame.to_csv(dest / "raw_runs.csv",index=False)
     summary.to_csv(dest / "operation_summary.csv",index=False)
-    obj.write_report(summary,dest)
     save_json(dest / "summary.json",dict(operations=27,runs=len(raw),complete_runs=sum(r["status"]=="ok" for r in raw),
         profiles=10,operation_profile_points=len(summary),seeds=[1,2,3],configuration_source=str(source.relative_to(ROOT)),
         source_sha256=sha(source),selection="Fixed Figure 17 operations, measured against the original per-run counters",

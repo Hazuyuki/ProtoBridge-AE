@@ -31,6 +31,7 @@ Reliability policy mapping (DSE → ns-3 FEC/LLR/BER):
 VC buffer mapping: --vcBufferSizeBytes=<vc_buf_kb*1024>
 LLR buffer mapping: --llrBufferSizeBytes=<llr_buf_mb*1024*1024>
 """
+from pathlib import Path
 import csv, json, math, os, sys
 
 NUM_GPUS = 128
@@ -230,13 +231,15 @@ def config_to_cli(row, num_gpus=NUM_GPUS, data_size=256*1024*1024, rng_run=1, co
     return True, " ".join(args), base_key
 
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
 def main():
     in_csv = sys.argv[1] if len(sys.argv) > 1 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/sampled_500_configs.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/sampled_500_configs.csv')
     out_csv = sys.argv[2] if len(sys.argv) > 2 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/ns3_cli_args.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/ns3_cli_args.csv')
     out_base_csv = sys.argv[3] if len(sys.argv) > 3 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/ns3_base_runs.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/ns3_base_runs.csv')
 
     rows = list(csv.DictReader(open(in_csv)))
     print(f"Loaded {len(rows)} configs from {in_csv}")

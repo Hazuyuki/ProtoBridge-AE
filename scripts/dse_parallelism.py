@@ -22,10 +22,11 @@ Usage:
   python3 dse_parallelism.py            # calibrate + print table + MAPE
   python3 dse_parallelism.py --json     # also write configs/results/parallelism_e2e128/surrogate_fit.json
 """
+from pathlib import Path
 import argparse, csv, json, os, sys
 from collections import defaultdict
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 E2E_CSV = f"{REPO}/configs/results/parallelism_e2e128/e2e_summary.csv"
 CFG_DIR = f"{REPO}/configs/ns3_configs/parallelism_e2e128"
 OUT_JSON = f"{REPO}/configs/results/parallelism_e2e128/surrogate_fit.json"

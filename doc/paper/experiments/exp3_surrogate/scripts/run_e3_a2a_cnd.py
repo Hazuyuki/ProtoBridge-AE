@@ -8,13 +8,15 @@ Same configuration template as exp3_1 (Fig 11's dataset):
   - CND uses: switched topology, linksPerGpu=18, linkDataRate=500, bw=850, startup=15000
     (mirroring exp1's cnd-a2a template and exp3's tree/nvls switched settings)
 
-Output: /tmp/rev_experiments/e3_a2a_cnd_runs.csv  (raw per-seed rows)
+Output: runs/e3_a2a_cnd_runs.csv  (raw per-seed rows)
 """
 import subprocess, re, os, sys, time
 from pathlib import Path
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
-OUT = Path("/tmp/rev_experiments/e3_a2a_cnd_runs.csv")
+REPO_ROOT = Path(__file__).resolve().parents[5]
+
+NS3_BIN = str(REPO_ROOT / 'build/scratch/ns3.47-gpu-cluster-sim')
+OUT = REPO_ROOT / "runs/e3_a2a_cnd_runs.csv"
 OUT.parent.mkdir(parents=True, exist_ok=True)
 
 SCALES = [8, 16]
@@ -84,7 +86,7 @@ for cid, cmd in commands:
     n = row[1][1:]; sz = row[3][1:]; ber = row[4][3:]; fec = row[5][3:]; llr = row[6][3:]; cr = row[7][2:]; seed = row[8][1:]
     try:
         r = subprocess.run(cmd.split(), capture_output=True, text=True, timeout=180, env=env,
-                           cwd="/share_data/zhuyu/ns-3.47")
+                           cwd=str(REPO_ROOT))
         out = r.stdout + r.stderr
         m = re.search(r"simTimeUs=([\d.]+)", out)
         s = re.search(r"status=(\w+)", out)

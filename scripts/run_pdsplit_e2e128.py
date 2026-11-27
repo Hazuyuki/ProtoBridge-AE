@@ -24,10 +24,11 @@ requests, TOKENS decode tokens" workload unit (option C methodology, R-F6).
 Traces: SGLang under the LD_PRELOAD fake-driver emulator (config-only, no
 real weights). H200 hardware, NVLink fabric, bufferless scale-up (no LLR).
 """
+from pathlib import Path
 import argparse, csv, json, os, signal, subprocess, sys, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 sys.path.insert(0, f"{REPO}/scripts")
 from dse_config_to_ns3 import TOPO_MAP
 

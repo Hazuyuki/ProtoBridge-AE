@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
+from pathlib import Path
 import sys, json
-sys.path.insert(0, '/share_data/zhuyu/ns-3.47/src/gpu-cluster/tools/dse')
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
+sys.path.insert(0, str(REPO_ROOT / 'src/gpu-cluster/tools/dse'))
 from analytical_surrogate import AnalyticalSurrogate
 
 s = AnalyticalSurrogate()
 
 # Calibrate
-with open('/share_data/zhuyu/ns-3.47/configs/results/calibration/a800_ring_ar_baseline_v2.json') as f:
+with open(str(REPO_ROOT / 'configs/results/calibration/a800_ring_ar_baseline_v2.json')) as f:
     cal_data = json.load(f)
 for r in cal_data:
     r['ber'] = 0

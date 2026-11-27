@@ -10,8 +10,9 @@
     3
   ],
   "configuration_source": "configs/results/case2_cpo_operation_validation/raw_runs.csv",
-  "source_sha256": "afdb08180040f758d3c672334028fcbf711d472ee3149f930dc824bf86a419f6",
+  "source_sha256": "02d7c24c6680f70ad340fe1ca3c57e1aedf9900b59fc09af9167c1947cef1bf5",
   "selection": "Fixed Figure 17 operations, measured against the original per-run counters",
   "matching_reference_latency_and_counters": 810,
-  "source_commit": "333fcc8fa1318e4ac2abda14691936ed3c791633"
+  "source_commit": "333fcc8fa1318e4ac2abda14691936ed3c791633",
+  "original_source_sha256": "afdb08180040f758d3c672334028fcbf711d472ee3149f930dc824bf86a419f6"
 }

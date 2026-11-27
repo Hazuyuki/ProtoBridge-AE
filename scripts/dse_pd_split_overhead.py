@@ -22,6 +22,7 @@ Input:  ns3_base_results.csv (base_key, sim_time_us)
         ns3_cli_args.csv (config_id, base_key, pd_pct, ...)
 Output: ns3_config_latencies.csv (config_id, latency_us)
 """
+from pathlib import Path
 import csv, os, sys
 
 KV_SIZE_BYTES = 8 * 1024 * 1024 * 1024  # 8GB per GPU
@@ -45,13 +46,15 @@ def pd_split_overhead_us(pd_pct, link_tech):
     return kv_bytes / bw_bytes_per_us
 
 
+REPO_ROOT = Path(__file__).resolve().parents[1]
+
 def main():
     base_csv = sys.argv[1] if len(sys.argv) > 1 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/ns3_base_results.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/ns3_base_results.csv')
     cli_csv = sys.argv[2] if len(sys.argv) > 2 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/ns3_cli_args.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/ns3_cli_args.csv')
     out_csv = sys.argv[3] if len(sys.argv) > 3 else \
-        "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/ns3_config_latencies.csv"
+        str(REPO_ROOT / 'doc/paper/experiments/exp4_dse/ns3_config_latencies.csv')
 
     # Load base results
     base_times = {}

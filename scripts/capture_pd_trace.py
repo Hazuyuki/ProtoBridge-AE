@@ -18,6 +18,7 @@ The captured trace provides real timing data for:
   - Overlap between KV transfer and decode-phase AllReduce
 """
 
+from pathlib import Path
 import json
 import os
 import subprocess
@@ -29,7 +30,7 @@ import zmq
 # ============================================================
 # Configuration
 # ============================================================
-MODEL_PATH = "/share_data/public_models/Llama-3.1-8B-Instruct"
+MODEL_PATH = str(Path(os.environ.get("MODEL_PATH", Path(__file__).resolve().parents[1] / "models/Llama-3.1-8B-Instruct")))
 # Using 8B instead of 70B because 8 GPUs split 4+4 won't fit 70B
 # 8B model: 32 layers, 8 KV heads, 128 head_dim, fp16
 # bytes_per_token = 2 * 32 * 8 * 128 * 2 = 131072 (128 KB)

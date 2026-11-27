@@ -17,6 +17,7 @@ Goodput uses the SAME formula as dse_surrogate_enumerate.predict_config():
 
 Output: nvl72_reference.json with cost, latency, goodput.
 """
+from pathlib import Path
 import json, os, sys, statistics
 sys.path.insert(0, os.path.dirname(__file__))
 from dse_cost_model import SWITCH_COST, LINK_COST, VC_BUF_COST_PER_MB, LLR_BUF_COST_PER_MB
@@ -106,7 +107,7 @@ def main():
                  "formula as dse_surrogate_enumerate.predict_config()."),
     }
 
-    out_path = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/nvl72_reference.json"
+    out_path = str(Path(__file__).resolve().parents[1] / 'doc/paper/experiments/exp4_dse/nvl72_reference.json')
     json.dump(out, open(out_path, "w"), indent=2)
     print(f"NVL72 reference point:")
     print(f"  Cost:    ${cost['total']:,.0f}")

@@ -49,17 +49,6 @@ PROFILES = (
     ),
 )
 MODEL_LABELS = validation.MODEL_LABELS
-COMPONENT_LABELS = {
-    "prefill_bulk": ("Prefill", "AR"),
-    "prefill_pcp_output": ("Prefill PCP out", "AG"),
-    "prefill_pcp_kv": ("Prefill PCP KV", "AG"),
-    "decode_allreduce": ("Decode", "AR"),
-    "decode_dcp_query": ("Decode DCP query", "AG"),
-    "decode_dcp_lse": ("Decode DCP LSE", "AG"),
-    "decode_dcp_output": ("Decode DCP out", "collective"),
-    "decode_ep_dispatch": ("Decode EP", "A2A"),
-    "decode_ep_combine": ("Decode EP combine", "A2A"),
-}
 COMPONENT_SHORT = {
     "prefill_bulk": "P-AR",
     "prefill_pcp_output": "P-AGout",
@@ -71,17 +60,6 @@ COMPONENT_SHORT = {
     "decode_ep_dispatch": "D-A2Ad",
     "decode_ep_combine": "D-A2Ac",
 }
-
-
-def format_size(size_bytes: int) -> str:
-    if size_bytes >= 1024**3:
-        return f"{size_bytes / 1024**3:.3g} GiB"
-    if size_bytes >= 1024**2:
-        value = size_bytes / 1024**2
-        return f"{value:.0f} MiB" if value >= 10 else f"{value:.2g} MiB"
-    if size_bytes >= 1024:
-        return f"{size_bytes / 1024:.3g} KiB"
-    return f"{size_bytes} B"
 
 
 def format_size_compact(size_bytes: int) -> str:
@@ -457,47 +435,6 @@ def plot(summary: pd.DataFrame, figure: Path) -> None:
     plt.close(fig)
 
 
-def write_report(summary: pd.DataFrame, output_dir: Path) -> None:
-    lines = [
-        "# CPO Operation-Level Packet Validation",
-        "",
-        "The experiment uses real operations from the packet-validated "
-        "1024-GPU serving configurations. CPO uses pre-FEC BER 1e-9, "
-        "the selected FEC and retransmission policy, and a 15-us protocol "
-        "startup. O/E uses the selected electrical configuration without "
-        "optical errors.",
-        "",
-        "| Model | Operation | Payload | Endpoint | Topology | Time (us) | "
-        "Time/MiB (us) | Speedup | Retransmissions |",
-        "|---|---|---:|---|---|---:|---:|---:|---:|",
-    ]
-    for model in validation.MODELS:
-        for component in COMPONENTS:
-            rows = summary[
-                summary.model.eq(model) & summary.component.eq(component)
-            ]
-            phase, collective = COMPONENT_LABELS[component]
-            size = int(rows.iloc[0].size_bytes)
-            for profile in PROFILES:
-                row = rows[rows.profile.eq(profile.key)].iloc[0]
-                endpoint = (
-                    r"O/E 18x400"
-                    if profile.media_policy == "oe_original"
-                    else f"CPO {profile.channels}x{profile.serdes_gbps}"
-                )
-                lines.append(
-                    f"| {MODEL_LABELS[model]} | {phase} {collective} | "
-                    f"{format_size(size)} | {endpoint} | {row.family} | "
-                    f"{row.operation_time_us:.2f} | "
-                    f"{row.operation_time_per_mib_us:.3f} | "
-                    f"{row.speedup_vs_oe:.2f}x | "
-                    f"{int(row.retransmitted_packets)} |"
-                )
-    (output_dir / "REPORT.md").write_text(
-        "\n".join(lines) + "\n", encoding="ascii"
-    )
-
-
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--workers", type=int, default=12)
@@ -541,14 +478,12 @@ def main() -> None:
     summary = summarize(tasks, raw)
     summary.to_csv(args.output_dir / "operation_summary.csv", index=False)
     plot(summary, args.figure)
-    write_report(summary, args.output_dir)
 
     PAPER_DIR.mkdir(parents=True, exist_ok=True)
     for name in (
         "operations.csv",
         "profile_points.csv",
         "operation_summary.csv",
-        "REPORT.md",
     ):
         (PAPER_DIR / name).write_bytes((args.output_dir / name).read_bytes())
     metadata = {

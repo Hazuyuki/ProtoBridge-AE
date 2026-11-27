@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Calibrate C550 fullmesh algorithm with per-GPU startup delays."""
 
+from pathlib import Path
 import subprocess
 import json
 import sys
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[3])
 REF_DIR = f"{NS3_DIR}/src/gpu-cluster/configs/reference"
 
 def run_sim(topology, collective, numGpus, dataSize, bandwidth, latency,

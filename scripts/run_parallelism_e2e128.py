@@ -11,10 +11,11 @@ Link tech: NVLink scale-up representative (xccl_optical for switched,
 direct_electrical for direct-connect) -- both NVLink fabric.
 Reliability: fec_only (FEC at switch port, no in-network LLR = bufferless).
 """
+from pathlib import Path
 import csv, json, os, signal, subprocess, sys, time
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[1])
 sys.path.insert(0, f"{REPO}/scripts")
 from dse_config_to_ns3 import TOPO_MAP  # topology -> (ns3_topo, algo, feasible, extra_fn)
 

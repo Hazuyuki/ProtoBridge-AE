@@ -46,15 +46,20 @@ def prepare(args):
         with tarfile.open(archive) as stream:
             stream.extractall(source, filter="data")
         relocations = []
-        for folder in (source / "scripts", source / "doc/paper/experiments"):
-            for path in folder.rglob("*.py"):
-                before = path.read_text()
-                after = before.replace("/share_data/zhuyu/ns-3.47", str(source))
-                if before != after:
-                    path.write_text(after)
-                    relocations.append(dict(path=str(path.relative_to(source)),
-                        original_sha256=hashlib.sha256(before.encode()).hexdigest(),
-                        relocated_sha256=ae.sha(path)))
+        if archive_hash != spec["source_archive_sha256"]:
+            # Earlier archives recorded the build host's source root in the command generator.
+            schema = source / "doc/paper/experiments/common/config_schema.py"
+            match = re.search(r'''^NS3_BIN\s*=\s*["'](/[^\n"']+)/build/scratch/''', schema.read_text(), re.M)
+            if match:
+                for folder in (source / "scripts", source / "doc/paper/experiments"):
+                    for path in folder.rglob("*.py"):
+                        before = path.read_text()
+                        after = before.replace(match[1], str(source))
+                        if before != after:
+                            path.write_text(after)
+                            relocations.append(dict(path=str(path.relative_to(source)),
+                                original_sha256=hashlib.sha256(before.encode()).hexdigest(),
+                                relocated_sha256=ae.sha(path)))
         ae.save_json(args.output / "legacy-path-relocations.json", dict(
             transformation="Repository path relocation only; equations and constants unchanged",
             files=relocations))
@@ -231,23 +236,6 @@ def analyze(args):
     ae.save_csv(args.output / "analysis/excluded-runs.csv", exclusions)
     ae.save_csv(args.output / "analysis/seed-coverage.csv", coverage)
     ae.save_json(args.output / "analysis/surrogate-summary.json", summary)
-    gain = read(args.output / "g1/g1-summary.json")
-    values = gain["historical_gains"]
-    lines = ["# Paper headline results", "",
-        "| Measurement | Paper | Replay |",
-        "|---|---:|---:|",
-        f"| Surrogate MAPE | 13.4% | {summary['reproduced_mape_pct']:.8f}% |",
-        f"| Within-task pairwise ranking (three complete seeds) | 87.8% | {ranking['accuracy_pct']:.8f}% |",
-        f"| Fig. 14 G1 interactivity | 1.31× | {values['interactivity_per_s']:.10f}× |",
-        f"| Fig. 14 G1 TGS | 1.31× | {values['tgs_tok_s']:.10f}× |", "",
-        f"The native run attempted {len(raw)} jobs. The estimator uses the mean of available seeds "
-        f"for each of {len(predictions)} configurations. The paper describes 860 configurations. "
-        f"The exclusion ledger accounts for {len(exclusions)} unsuccessful jobs.", "",
-        "The Fig. 14 arrow compares the selected LPDDR5X disaggregated point with its no-pool frontier reference. "
-        "The paper text also describes an HBF colocated design.", "",
-        "[Seed coverage](analysis/seed-coverage.csv) · [Excluded jobs](analysis/excluded-runs.csv) · "
-        "[G1 inputs and outputs](g1/g1-summary.json) · [Frozen source](legacy-source-provenance.json)", ""]
-    (args.output / "TWO_CLAIMS_REPORT.md").write_text("\n".join(lines))
     print(json.dumps(summary, indent=2))
 
 

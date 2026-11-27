@@ -23,7 +23,7 @@ from pathlib import Path
 from itertools import product
 
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
+NS3_BIN = "build/scratch/ns3.47-gpu-cluster-sim"
 
 # Protocol model mapping
 PROTOCOL_MODELS = {

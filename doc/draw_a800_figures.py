@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate A800 ring AllReduce comparison figure (4GPU with numLanes=6 sub-lane spraying)."""
 
+from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -10,7 +11,7 @@ import subprocess
 import sys
 import os
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[1])
 BIN = f"{NS3_DIR}/build/scratch/ns3.47-gpu-cluster-sim"
 REF_DIR = f"{NS3_DIR}/src/gpu-cluster/configs/reference"
 OUT_DIR = f"{NS3_DIR}/doc/a800-figures"

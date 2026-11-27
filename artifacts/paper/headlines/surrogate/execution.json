@@ -12,6 +12,7 @@
   "elapsed_s": 1368.970081,
   "resumed_records": 2626,
   "newly_executed": 14,
-  "archived_prior_stdout_attempts": 14,
-  "scope": "Wall span includes orchestration restarts. All completed and unsuccessful attempts remain explicit."
+  "archived_prior_stdout_attempts": 0,
+  "scope": "Wall span includes orchestration restarts. All completed and unsuccessful attempts remain explicit.",
+  "original_prior_stdout_attempts": 14
 }

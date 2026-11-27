@@ -3,11 +3,11 @@
   "scope": "Original frozen source fingerprint for the retained surrogate measurement records.",
   "public_archive": {
     "path": "artifacts/paper/headlines/inputs/legacy-parent-source.tar.gz",
-    "sha256": "2bd5c31d6dc995371e8357a1a803d604df65d5d7f8ba92e82e525a38693a4fbe",
-    "files": 4802,
-    "bytes": 94930403,
-    "scope": "Public historical source for the headline experiments. Native simulator sources, numerical models, and headline measurement inputs retain their original bytes.",
-    "documentation_only_predecessor_sha256": "0092d5bf68d04d742ea6de6ce311979a2c33b909649e8797da240ba2953e1d78"
+    "sha256": "91434b1fed7811f93a8b9b2975a89d868e94c961a16178149c30239aeb359804",
+    "files": 4657,
+    "bytes": 89450228,
+    "scope": "Historical simulator and model sources used for replay. The public archive uses checkout-relative paths and omits obsolete experiments, caches and reports.",
+    "predecessor_sha256": "2bd5c31d6dc995371e8357a1a803d604df65d5d7f8ba92e82e525a38693a4fbe"
   },
   "public_replay": {
     "attempted": 2640,

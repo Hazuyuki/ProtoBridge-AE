@@ -5,8 +5,8 @@ import csv
 from pathlib import Path
 
 
-REPO = Path("/share_data/zhuyu/ns-3.47")
-BINARY = REPO / "build/scratch/ns3.47-gpu-cluster-sim"
+REPO = Path(__file__).resolve().parents[5]
+BINARY = "build/scratch/ns3.47-gpu-cluster-sim"
 COMMANDS = (
     REPO
     / "doc/paper/experiments/exp3_surrogate/commands"

@@ -1,12 +1,12 @@
 #!/bin/bash
 # Run emulator metadata trace capture (synthetic mode)
-# Usage: ./run_emulator_metadata_trace.sh --model-path /share_data/public_models/Qwen3-0.6B --tp 1
+# Usage: ./run_emulator_metadata_trace.sh --model-path /path/to/models/Qwen3-0.6B --tp 1
 # Legacy: ./run_emulator_metadata_trace.sh --model qwen3-0.6b --tp 1
 
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-TRACE_DIR="/share_data/zhuyu/ns-3.47/src/gpu-cluster/configs/traces"
+TRACE_DIR="$SCRIPT_DIR/../configs/traces"
 
 MODEL=""
 MODEL_PATH=""

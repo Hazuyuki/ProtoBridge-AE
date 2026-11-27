@@ -1,11 +1,12 @@
 {
   "origins": [
     {
-      "path": "artifacts/ae_20261117/ub/reference/runs.csv",
-      "sha256": "e0f040a9a81dcb92ecf31d34b9069e8d8c3a8644a5e23705d9bc19658536a2db"
+      "path": "artifacts/paper/ub/reference/runs.csv",
+      "sha256": "5e5f54dbe95806538b28e5b9d839c812ea1e1e774aaa6823c55585d8e0bcdd70",
+      "original_sha256": "e0f040a9a81dcb92ecf31d34b9069e8d8c3a8644a5e23705d9bc19658536a2db"
     },
     {
-      "path": "artifacts/ae_20261117_repair/final/ub/long-reference/runs.csv",
+      "path": "artifacts/paper/ub/long-reference/runs.csv",
       "sha256": "c67463b78ebce1c98f3feaf4197332719770b8ed5059247ee6777a52d14cd018"
     }
   ],

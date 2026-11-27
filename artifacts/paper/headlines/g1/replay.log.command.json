@@ -1,13 +1,13 @@
 {
   "command": [
-    "/share/zhuyu-nfs/SUS-scale-up-network-simulator/.venv-ae/bin/python",
-    "/share/zhuyu-nfs/SUS-scale-up-network-simulator/scripts/ae/replay_historical_g1.py",
+    "python3",
+    "scripts/ae/replay_historical_g1.py",
     "--source",
-    "/tmp/sus-paper-release.fb8KTC8i/paper/headlines/legacy-source",
+    "runs/paper/headlines/legacy-source",
     "--output",
-    "/tmp/sus-paper-release.fb8KTC8i/paper/headlines/g1"
+    "runs/paper/headlines/g1"
   ],
-  "cwd": "/share/zhuyu-nfs/SUS-scale-up-network-simulator",
+  "cwd": ".",
   "timeout_s": null,
   "started_utc": "2026-11-25T04:25:28.745348+00:00",
   "exit_code": 0,

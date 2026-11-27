@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate 12 C550 comparison figures (4 collectives × 3 GPU counts) with fullmesh algorithm + per-GPU startup."""
 
+from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -9,7 +10,7 @@ import json
 import subprocess
 import sys
 
-NS3_DIR = "/share_data/zhuyu/ns-3.47"
+NS3_DIR = str(Path(__file__).resolve().parents[1])
 BIN = f"{NS3_DIR}/build/scratch/ns3.47-gpu-cluster-sim"
 REF_DIR = f"{NS3_DIR}/src/gpu-cluster/configs/reference"
 OUT_DIR = f"{NS3_DIR}/doc/c550-figures"

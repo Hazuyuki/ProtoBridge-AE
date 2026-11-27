@@ -21,12 +21,13 @@ Output: doc/paper/experiments/exp4_dse/surrogate_enumeration.csv
   rel_policy, pd_pct, ber_intra_node, ber_intra_rack, ber_inter_rack,
   latency_us, goodput_tok_s, cost_usd
 """
+from pathlib import Path
 import csv, math, os, sys, time
 from itertools import product
 sys.path.insert(0, os.path.dirname(__file__))
 from dse_cost_model import config_cost, TOPO_PARAMS, NUM_GPUS
 
-OUT_CSV = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp4_dse/surrogate_enumeration.csv"
+OUT_CSV = str(Path(__file__).resolve().parents[1] / 'doc/paper/experiments/exp4_dse/surrogate_enumeration.csv')
 
 # -----------------------------------------------------------------------------
 # Config space (mirrors calc_cardinality.py)

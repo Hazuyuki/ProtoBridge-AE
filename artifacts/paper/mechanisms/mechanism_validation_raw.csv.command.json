@@ -1,8 +1,8 @@
 {
   "command": [
-    "/share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/continuation/native-credits/build/scratch/ns3.47-mechanism-validation"
+    "build/scratch/ns3.47-mechanism-validation"
   ],
-  "cwd": "/share_data/zhuyu/ns-3.47",
+  "cwd": ".",
   "timeout_s": 600.0,
   "started_utc": "2026-11-17T10:11:46.539242+00:00",
   "exit_code": 0,

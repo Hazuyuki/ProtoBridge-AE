@@ -15,6 +15,7 @@ not just two noisy scalars. Sample count per config:
   - NVLS N=8: 7 samples/run (broadcast, no pipelining)
 """
 
+from pathlib import Path
 import subprocess
 import re
 import sys
@@ -28,7 +29,7 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(__file__))
 from whitebox_surrogate_v2 import make_surrogate
 
-NS3_BIN = '/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim'
+NS3_BIN = str(Path(__file__).resolve().parents[3] / 'build/scratch/ns3.47-gpu-cluster-sim')
 NUM_SEEDS = 3
 NUM_SEEDS_TREE = 20  # Tree: use collective-level variance (per-step is broken by role-mixture)
 TRACE_DIR = '/tmp/step_traces'

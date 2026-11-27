@@ -21,7 +21,7 @@ import sys
 import os
 from pathlib import Path
 
-NS3_DIR = Path("/share_data/zhuyu/ns-3.47")
+NS3_DIR = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(NS3_DIR / "src/gpu-cluster/tools/dse"))
 from analytical_surrogate import AnalyticalSurrogate
 from hierarchical_evaluator import HierarchicalEvaluator

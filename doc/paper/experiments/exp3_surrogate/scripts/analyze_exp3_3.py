@@ -19,10 +19,12 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import numpy as np
 
-sys.path.insert(0, '/share_data/zhuyu/ns-3.47/doc/paper/experiments')
+REPO_ROOT = Path(__file__).resolve().parents[5]
+
+sys.path.insert(0, str(REPO_ROOT / 'doc/paper/experiments'))
 from whitebox_surrogate import make_h200_ring_surrogate as make_ring_surrogate, make_h200_tree_surrogate as make_tree_surrogate, make_h200_nvls_surrogate as make_nvls_surrogate
 
-FIG_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp3_surrogate/figures"
+FIG_DIR = str(REPO_ROOT / 'doc/paper/experiments/exp3_surrogate/figures')
 
 
 def parse_config_id(cid):

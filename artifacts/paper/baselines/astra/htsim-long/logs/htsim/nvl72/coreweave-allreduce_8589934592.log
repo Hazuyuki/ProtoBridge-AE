@@ -2,12 +2,12 @@
 [2026-11-17 07:10:13.061] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 72 index in ring: 0 offset: 1 total nodes in ring: 72
 [2026-11-17 07:10:13.061] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 72 index in ring: 0 offset: 1 total nodes in ring: 72
 [2026-11-17 07:10:13.061] [system::topology::RingTopology] [info] ring of node 0, id: 0 dimension: local total nodes in ring: 72 index in ring: 0 offset: 1 total nodes in ring: 72
---htsim_opts -graph-topo /share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/config/htsim.graph -o /share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/htsim.dat 
-Graph topology input file: /share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/config/htsim.graph
+--htsim_opts -graph-topo artifacts/paper/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/config/htsim.graph -o artifacts/paper/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/htsim.dat
+Graph topology input file: artifacts/paper/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/config/htsim.graph
 Using subflow count 1
 requested nodes 72
 Using algo=5 epsilon=1
-Logging to /share_data/zhuyu/ns-3.47/artifacts/ae_20261117_repair/final/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/htsim.dat
+Logging to artifacts/paper/baselines/astra/htsim-long/cases/nvl72/coreweave-allreduce/8589934592/htsim.dat
 actual nodes 72
 Send flow 1 from 0 to 1 with size 119304647
 Send flow 2 from 0 to 2 with size 119304647

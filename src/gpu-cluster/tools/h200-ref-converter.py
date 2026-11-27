@@ -1,20 +1,23 @@
 #!/usr/bin/env python3
 """Convert H200 NCCL scan CSV data to ns-3 simulator JSON reference format.
 
-Reads from /share_data/zhuyu/nccl_scan_data/nccl_scan/summary/
+Reads raw scan CSVs from NCCL_SCAN_DIR (default: external/nccl_scan/summary).
 Writes to ns-3 configs/reference/
 
 For each (algo, collective), creates one JSON file containing the Simple protocol
 latency measurements (since our simulator auto-selects protocol based on thresholds).
 """
 
+from pathlib import Path
 import csv
 import json
 import os
 import sys
 
-SRC_DIR = "/share_data/zhuyu/nccl_scan_data/nccl_scan/summary"
-OUT_DIR = "/share_data/zhuyu/ns-3.47/src/gpu-cluster/configs/reference"
+REPO_ROOT = Path(__file__).resolve().parents[3]
+
+SRC_DIR = str(Path(os.environ.get("NCCL_SCAN_DIR", REPO_ROOT / "external/nccl_scan/summary")))
+OUT_DIR = str(REPO_ROOT / 'src/gpu-cluster/configs/reference')
 
 # Standard sizes used in simulation calibration (powers of 2 from 1KB to 1GB)
 CALIB_SIZES = [

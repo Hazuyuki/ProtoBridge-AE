@@ -5,13 +5,14 @@ Verifies that transfer_sync_write traces a SEND op with correct byte count
 via the emulator's trace_write_collective, WITHOUT booting full SGLang.
 """
 
+from pathlib import Path
 import json
 import os
 import subprocess
 import sys
 import tempfile
 
-REPO = "/share_data/zhuyu/ns-3.47"
+REPO = str(Path(__file__).resolve().parents[3])
 EMU_BUILD = os.path.join(REPO, "src/gpu-cluster/cuda_emulator/build")
 EMU_PY = os.path.join(REPO, "src/gpu-cluster/cuda_emulator/python")
 

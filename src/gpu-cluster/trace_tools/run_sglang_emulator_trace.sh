@@ -19,7 +19,7 @@ TRACE_TOOLS="$REPO/src/gpu-cluster/trace_tools"
 
 # Defaults
 TP=8
-MODEL_PATH="/share_data/public_models/Llama-3.1-8B-Instruct"
+MODEL_PATH="${MODEL_PATH:-$REPO/models/Llama-3.1-8B-Instruct}"
 MODEL_NAME="llama31-8b"
 PROMPT="Explain quantum entanglement in one sentence."
 MAX_NEW_TOKENS=16

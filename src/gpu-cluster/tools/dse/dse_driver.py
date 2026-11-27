@@ -21,7 +21,7 @@ import time
 from pathlib import Path
 from typing import Optional, Dict, List, Any
 
-NS3_DIR = Path("/share_data/zhuyu/ns-3.47")
+NS3_DIR = Path(__file__).resolve().parents[4]
 NS3_CMD = f"{NS3_DIR}/ns3 run"
 
 

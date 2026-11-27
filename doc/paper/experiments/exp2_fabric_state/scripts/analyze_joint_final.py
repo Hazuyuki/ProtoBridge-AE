@@ -24,7 +24,7 @@ import matplotlib.pyplot as plt
 from pathlib import Path
 from collections import defaultdict
 
-EXP = Path("/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp2_fabric_state")
+EXP = Path(__file__).resolve().parents[5] / 'doc/paper/experiments/exp2_fabric_state'
 SRC = EXP / "parsed/joint_mechanism_microbench.csv"
 OUT_CSV = EXP / "parsed/exp2_joint_validation_final.csv"
 FIG = EXP / "figures/exp2_joint_validation_final.pdf"

@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate 16-GPU hierarchical calibration figures matching c550-figures style."""
 
+from pathlib import Path
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
@@ -8,7 +9,7 @@ import numpy as np
 import json
 import subprocess
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim-default"
+NS3_BIN = str(Path(__file__).resolve().parents[1] / 'build/scratch/ns3.47-gpu-cluster-sim-default')
 OUT_DIR = "doc/c550-figures"
 REF_DIR = "src/gpu-cluster/configs/results"
 

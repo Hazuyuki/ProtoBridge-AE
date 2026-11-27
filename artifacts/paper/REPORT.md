@@ -31,8 +31,8 @@ The original Fig. 12(a) grouped holdout fits 682 configurations and tests 167. I
 
 The surrogate estimator included 828 of 880 planned configurations. On the 814 configurations with all three seeds, the within-task ranking calculation orders 26,150 of 29,799 comparable pairs correctly (87.7546%). [Seed coverage](headlines/analysis/seed-coverage.csv) · [Excluded attempts](headlines/analysis/excluded-runs.csv)
 
-The G1 ratios use the two endpoints of the Figure 14 frontier arrow. [Selected configurations](fig14/g1-selected.csv) · [Frontier](fig14/figure14.pdf)
+The G1 ratios use the two endpoints of the Figure 14 frontier arrow. [Selected configurations](fig14/g1-selected.csv) · [Frontier data](fig14/frontier.csv)
 
-Figure 17 contains 27 operations, 10 profiles and 810 completed runs. Every measured latency and packet counter agreed with the original operator table. [Measurements](cpo/paper-operations/runs.csv) · [Figure](cpo/figures/operations.pdf)
+Figure 17 contains 27 operations, 10 profiles and 810 completed runs. Every measured latency and packet counter agreed with the original operator table. [Measurements](cpo/paper-operations/runs.csv) · [Per-operation measurements](cpo/operations/operation_summary.csv)
 
 Published reference values for Table V and Figures 16 and 18 are supplied in `artifacts/paper/published/`. Run `python scripts/ae/figures/fig16.py` from the repository root to evaluate the pool sensitivity sweep. The Figure 15 event trace and final Figure 18 per-cell design selections are unavailable. [Experiment commands](../../doc/AE_REPRODUCE.md#run-an-individual-experiment)

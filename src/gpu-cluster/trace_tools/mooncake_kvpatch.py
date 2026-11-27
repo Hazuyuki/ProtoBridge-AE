@@ -20,6 +20,7 @@ Byte formula (matches nccl_p2p_kvpatch.py):
         2 * num_layers * kv_heads_per_gpu * head_dim * dtype_size
 """
 
+from pathlib import Path
 import ctypes
 import logging
 import os
@@ -30,7 +31,7 @@ NCCL_BFLOAT16 = 9
 
 _EMU_SO_PATH = os.environ.get(
     "SGLANG_NCCL_SO_PATH",
-    "/share_data/zhuyu/ns-3.47/src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so",
+    str(Path(__file__).resolve().parents[3] / 'src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so'),
 )
 
 _lib = None

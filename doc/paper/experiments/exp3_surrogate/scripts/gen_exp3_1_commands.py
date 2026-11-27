@@ -16,8 +16,8 @@ import csv
 import itertools
 from pathlib import Path
 
-NS3_BIN = "/share_data/zhuyu/ns-3.47/build/scratch/ns3.47-gpu-cluster-sim"
-OUT_DIR = "/share_data/zhuyu/ns-3.47/doc/paper/experiments/exp3_surrogate/commands"
+NS3_BIN = "build/scratch/ns3.47-gpu-cluster-sim"
+OUT_DIR = str(Path(__file__).resolve().parents[5] / 'doc/paper/experiments/exp3_surrogate/commands')
 
 # Parameter space (reduced for feasibility)
 SCALES = [8, 16]

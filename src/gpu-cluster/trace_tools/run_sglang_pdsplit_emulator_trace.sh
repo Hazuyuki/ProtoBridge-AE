@@ -6,7 +6,7 @@
 #
 # Usage:
 #   run_sglang_pdsplit_emulator_trace.sh --tp-p 2 --tp-d 2 \
-#       --model-path /share_data/public_models/Llama-3.1-8B-Instruct \
+#       --model-path /path/to/models/Llama-3.1-8B-Instruct \
 #       --prompt "Hello" --max-new-tokens 8 \
 #       -o configs/traces/llama31-8b_pdsplit_tp2p2_emulator_untimed.json
 #
@@ -24,7 +24,7 @@ TRACE_TOOLS="$REPO/src/gpu-cluster/trace_tools"
 # Defaults
 TP_P=2
 TP_D=2
-MODEL_PATH="/share_data/public_models/Llama-3.1-8B-Instruct"
+MODEL_PATH="${MODEL_PATH:-$REPO/models/Llama-3.1-8B-Instruct}"
 MODEL_NAME="llama31-8b"
 PROMPT="Hello"
 MAX_NEW_TOKENS=8

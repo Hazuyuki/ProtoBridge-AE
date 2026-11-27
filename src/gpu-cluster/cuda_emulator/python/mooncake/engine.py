@@ -8,6 +8,7 @@ transfers appear in the untimed trace and flow through to ns-3 as P2P phases.
 API matches mooncake-transfer-engine >= 0.3.4.post2 (batch_transfer_sync_write).
 """
 
+from pathlib import Path
 import ctypes
 import logging
 import os
@@ -16,7 +17,7 @@ logger = logging.getLogger(__name__)
 
 _EMU_SO_PATH = os.environ.get(
     "SGLANG_NCCL_SO_PATH",
-    "/share_data/zhuyu/ns-3.47/src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so",
+    str(Path(__file__).resolve().parents[5] / 'src/gpu-cluster/cuda_emulator/build/libcuda_emulator.so'),
 )
 
 NCCL_BFLOAT16 = 9

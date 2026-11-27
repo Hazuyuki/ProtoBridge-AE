@@ -1,1 +1,0 @@
-CONFIG: ber=1e-08 berTiers=[intraNodeE=0,intraRackE=0,interRackE=0,interRackO=0] plr=0 errMode=independent fec=0/0/0 llr=gobackn vcCredits=32 llrBuf=1000 memBW=0 contention=[0.7,0.2,0.1] slo=100ms

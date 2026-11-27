@@ -469,7 +469,7 @@ def main() -> int:
     params_json.write_text(
         json.dumps(
             {
-                "topologySource": "/share_data/zhuyu/distributed-inference-model/src/gpu/c500.py",
+                "topologySource": "distributed-inference-model/src/gpu/c500.py",
                 "topology": {
                     "scaleUpDomainGpus": 4,
                     "type": "P2P_FULL_MESH",
