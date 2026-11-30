@@ -31,4 +31,4 @@ python -m pip install -r scripts/ae/requirements.txt
 scripts/ae/run_full.sh
 ```
 
-默认使用 16 个 CPU worker，环境准备完成后预计需 4–5 小时。结果汇总在 `runs/paper/REPORT.md` 和 `runs/paper/results.csv`，各实验子目录保留原始记录。可通过 `AE_WORKERS` 调整并行度；续跑时使用相同输出目录并设置 `AE_RESUME=1`。[与论文数值的逐图比较](doc/AE_REPRODUCE.md#comparing-the-measurements)
+默认使用 16 个 CPU worker，环境准备完成后预计需 4–5 小时。单独跑一张图时，按图号筛选归档参考 CSV，通过 `output_file`、`configuration` 和 `metric` 找到同一项测量。全套实验会生成同格式的 `runs/paper/figure-results.csv`。`runs/paper/results.csv` 对照论文中印出的主要指标。可通过 `AE_WORKERS` 调整并行度，续跑时使用相同输出目录并设置 `AE_RESUME=1`。[逐图参考 CSV](artifacts/paper/figure-results.csv) · [与论文数值的逐图比较](doc/AE_REPRODUCE.md#comparing-the-measurements)

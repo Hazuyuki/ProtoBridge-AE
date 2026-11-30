@@ -18,6 +18,6 @@ ProtoBridge is an ns-3-based simulator for studying how scale-up protocols affec
    scripts/ae/run_full.sh
    ```
 
-   Allow roughly 4–5 hours after setup with the default 16 CPU workers. The driver writes `runs/paper/REPORT.md`, `runs/paper/results.csv` and per-experiment logs. The archived reference measurements are in [Paper results](artifacts/paper/REPORT.md).
+   Allow roughly 4–5 hours after setup with the default 16 CPU workers. The full suite writes `runs/paper/figure-results.csv`. For a single experiment, filter the archived CSV by figure number. [Reference CSV](artifacts/paper/figure-results.csv) · [Comparison with the paper](artifacts/paper/REPORT.md)
 
 [Artifact appendix](doc/ae.tex) · [中文指南](AE.md) · [Source licenses](LICENSE)

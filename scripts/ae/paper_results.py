@@ -3,12 +3,119 @@ import csv
 import json
 import statistics
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 import reproduce as ae
 from reproduce_historical_claims import three_seed_ranking
+from replay_pool_points import DESIGN, METRICS
 
 
-def report(out):
+# Each CSV entry names the columns identifying a point and the values to compare.
+# An empty metric list retains every non-key column. JSON entries select subtrees.
+FIGURE_TABLES = {
+    6: (
+        ("mechanisms/formula-validation.csv", "mechanism size_mib", ""),
+        ("mechanisms/formula-ablation.csv", "mechanism", ""),
+        ("mechanisms/contention.csv", "size_mib offered_load burst_packets phase", ""),
+        ("mechanisms/joint_validation.csv", "size_mib", ""),
+        ("mechanisms/joint-mape.json", "", ""),
+    ),
+    7: (("fig07/algo.csv", "algo", ""), ("fig07/data_size.csv", "data_size", "")),
+    9: (
+        ("figures/fidelity-summary.json", "", "referencePoints configurations models"),
+        ("h200/details.csv", "config data_size_bytes", "sim_time_us reference_latency_us error_pct published_point"),
+        ("platforms/c500/details.csv", "rc_generation collective num_gpus data_size_bytes", "sim_time_us reference_latency_us error_pct"),
+        ("platforms/nvl72/details.csv", "data_size_bytes", "sim_time_us reference_latency_us error_pct"),
+        ("ub/paired-latencies.csv", "collective data_size_bytes", "sim_time_us real_time_us error_pct"),
+        ("baselines/astra/calibrated.csv", "backend platform config data_size_bytes", "status reference_latency_us latency_us error_pct"),
+    ),
+    10: (
+        ("fig10/h200-curves.csv", "config data_size_bytes", "sim_time_us reference_latency_us error_pct"),
+        ("fig10/ablation-seeds.csv", "control seed", "latency_us"),
+        ("fig10/ablation-medians.csv", "control", "latency_us"),
+    ),
+    11: (
+        ("fig11/predictions.csv", "config_id", "actual_us surrogate_us lbw_us ape_pct repeats"),
+        ("fig11/ranks.csv", "config_id", "actual_us_rank surrogate_us_rank"),
+        ("fig11/summary.json", "", ""),
+    ),
+    12: (
+        ("fig12/accuracy.csv", "model", ""),
+        ("fig12/test-predictions.csv", "config_id", ""),
+        ("fig12/holdouts.csv", "held_out model", ""),
+        ("fig12/budgets.csv", "model target_budget_pct", ""),
+        ("fig12/budget-summary.csv", "model", ""),
+    ),
+    13: (("simai/e2e.csv", "tp batch", ""), ("simai/summary.json", "", "paper_mape_pct")),
+    14: (
+        ("fig14/designs.csv", " ".join(DESIGN), " ".join(METRICS)),
+        ("fig14/frontier.csv", " ".join(DESIGN), " ".join(METRICS)),
+        ("fig14/g1-selected.csv", "point", ""),
+        ("headlines/g1/g1-summary.json", "", "historical_gains"),
+        ("fig14/sweep-summary.json", "", ""),
+    ),
+    16: (("fig16/sensitivity.csv", "sweep value", ""),),
+    17: (
+        ("cpo/operations/operation_summary.csv", "model component profile",
+         "operation_time_us operation_time_min_us operation_time_max_us retransmitted_packets "
+         "operation_time_per_mib_us oe_operation_time_us speedup_vs_oe latency_normalized_to_oe"),
+        ("cpo/operations/summary.json", "", "operations runs complete_runs profiles operation_profile_points matching_reference_latency_and_counters"),
+    ),
+}
+SUITE_TABLES = (("results.csv", "measurement", "paper measured matches_printed_precision"),)
+
+
+def json_values(mapping, prefix=()):
+    for name in sorted(mapping):
+        value = mapping[name]
+        path = (*prefix, name)
+        if isinstance(value, dict):
+            yield from json_values(value, path)
+        else:
+            yield "/".join(prefix), name, value
+
+
+def figure_values(out, figure):
+    tables = SUITE_TABLES if figure == "suite" else FIGURE_TABLES[figure]
+    for filename, keys, metrics in tables:
+        with (out / filename).open(newline="") as stream:
+            if filename.endswith(".json"):
+                data = json.load(stream)
+                selected = {key: data[key] for key in metrics.split()} if metrics else data
+                for group, metric, value in json_values(selected):
+                    yield figure, filename, group, metric, value
+                continue
+            reader = csv.DictReader(stream)
+            key_fields = keys.split()
+            fields = metrics.split() or [name for name in (reader.fieldnames or ()) if name not in key_fields]
+            seen = set()
+            for row in sorted(reader, key=lambda entry: tuple(entry[key] for key in key_fields)):
+                point = ", ".join(f"{key}={row[key]}" for key in key_fields)
+                if point in seen:
+                    raise ValueError(f"Duplicate configuration in {filename}: {point}")
+                seen.add(point)
+                for field in fields:
+                    yield figure, filename, point, field, row[field]
+            if not seen:
+                raise ValueError(f"Empty figure output: {filename}")
+
+
+def write_figure_results(out, figure=None):
+    figures = (*FIGURE_TABLES, "suite") if figure is None else [figure]
+    dest = out / "figure-results.csv" if figure is None else out / f"fig{figure:02d}/figure-results.csv"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=dest.parent) as temp:
+        staged = Path(temp) / dest.name
+        with staged.open("w", newline="") as stream:
+            writer = csv.writer(stream, lineterminator="\n")
+            writer.writerow(("figure", "output_file", "configuration", "metric", "value"))
+            for number in figures:
+                writer.writerows(figure_values(out, number))
+        staged.replace(dest)
+    print(dest)
+
+
+def report(out, *, include_figure_results=False):
     def read(name):
         return json.loads((out / name).read_text())
 
@@ -91,6 +198,8 @@ def report(out):
         add(f"Fig. 14 G1 {key} gain (×)", "1.31", g1[key], "headlines/g1/g1-summary.json")
 
     ae.save_csv(out / "results.csv", rows)
+    if include_figure_results:
+        write_figure_results(out)
     lines = ["# Paper results", "", "| Measurement | Paper | Measured | Evidence |",
              "|---|---:|---:|---|"]
     for row in rows:
@@ -128,4 +237,6 @@ def report(out):
             links.append(f"- [{name}]({path})")
     if links:
         lines.extend(["## Further per-figure measurements", "", *links])
+    if (out / "figure-results.csv").is_file():
+        lines.extend(["", "[Measurements for all ten figure experiments](figure-results.csv)"])
     (out / "REPORT.md").write_text("\n".join(lines) + "\n")

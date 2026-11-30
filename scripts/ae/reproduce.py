@@ -947,7 +947,12 @@ def per_figure_measurements(args):
 
 def paper_report(args):
     from paper_results import report
-    report(args.output)
+    report(args.output, include_figure_results=args.stage == "all")
+
+
+def figure_results(args):
+    from paper_results import write_figure_results
+    write_figure_results(args.output, args.figure)
 
 
 # Ordered so that every consumer sees the measurements produced by its prerequisites.
@@ -961,13 +966,14 @@ PAPER_STAGES = {
     "fidelity-summary": fidelity_summary, "runtime-scaling": runtime_scaling,
     "per-figure-measurements": per_figure_measurements, "report": paper_report,
 }
-STAGES = {**PAPER_STAGES, "smoke": smoke, "snapshot": snapshot}
+STAGES = {**PAPER_STAGES, "figure-results": figure_results, "smoke": smoke, "snapshot": snapshot}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("stage", choices=[*STAGES, "all"])
     parser.add_argument("--output", type=Path, default=ROOT / "runs/paper")
+    parser.add_argument("--figure", type=int, help="Export only this figure in the figure-results stage")
     parser.add_argument("--workers", type=int, default=16)
     parser.add_argument("--timeout", type=float, default=600)
     parser.add_argument("--resume", action="store_true", help="Reuse matching recorded jobs")
@@ -975,6 +981,12 @@ def main():
     parser.add_argument("--ub-root", type=Path, default=os.environ.get("AE_UB_ROOT") or ROOT / "external/ns-3-ub-work")
     parser.add_argument("--binaries", type=Path, help="Native binary manifest for individual parent stages")
     args = parser.parse_args()
+    if args.figure is not None:
+        if args.stage != "figure-results":
+            parser.error("--figure applies to the figure-results stage")
+        from paper_results import FIGURE_TABLES
+        if args.figure not in FIGURE_TABLES:
+            parser.error(f"Choose a figure from {', '.join(map(str, FIGURE_TABLES))}")
     if args.workers < 1 or args.timeout <= 0:
         parser.error("workers and timeout must be positive")
     args.simai_root = args.simai_root.expanduser().resolve()
@@ -991,7 +1003,8 @@ def main():
             stage_args.workers = min(8, args.workers)
         if name == "runtime-scaling":
             stage_args.workers = 1
-        status = args.output / f"status/{name}.json"
+        status_name = f"{name}-fig{args.figure:02d}" if args.figure is not None else name
+        status = args.output / f"status/{status_name}.json"
         start = time.monotonic()
         parameters = {k: str(v) if isinstance(v, Path) else v for k, v in vars(stage_args).items()}
         save_json(status, dict(stage=name, status="running", started_utc=stamp(), parameters=parameters))

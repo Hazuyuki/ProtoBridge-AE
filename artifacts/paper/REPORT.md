@@ -1,5 +1,7 @@
 # Paper results
 
+The [figure reference CSV](figure-results.csv) contains the point-by-point measurements for all ten figure experiments. The table below compares selected measurements with the values printed in the paper.
+
 | Measurement | Paper | Measured | Evidence |
 |---|---:|---:|---|
 | Fig. 6 credit with contention MAPE (%) | 0.01 | 0.013414853 | [joint_validation.csv](mechanisms/joint_validation.csv) |
