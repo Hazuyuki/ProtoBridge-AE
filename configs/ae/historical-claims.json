@@ -1,5 +1,5 @@
 {
-  "source_archive_sha256": "521157b48f9d2a3ad2a4720a562f64986ae35379c6b0dc2b0c0d54b31f908d53",
+  "source_archive_sha256": "e12da38b38d69a7de973a1be2a11e2ca9abe7c688566feb4130c4b431d4baf0f",
   "source_archive_default": "artifacts/paper/headlines/inputs/legacy-parent-source.tar.gz",
   "native_build": "ns-3.47 parent source, Release, assertions enabled; original first-AE checkpoint",
   "grid_timeout_s": 300,
@@ -41,6 +41,7 @@
     "e57065162ed604175bb863a3af5a8d5d710f5c9610373fc853e35ab6a184f86f",
     "0092d5bf68d04d742ea6de6ce311979a2c33b909649e8797da240ba2953e1d78",
     "2bd5c31d6dc995371e8357a1a803d604df65d5d7f8ba92e82e525a38693a4fbe",
-    "91434b1fed7811f93a8b9b2975a89d868e94c961a16178149c30239aeb359804"
+    "91434b1fed7811f93a8b9b2975a89d868e94c961a16178149c30239aeb359804",
+    "521157b48f9d2a3ad2a4720a562f64986ae35379c6b0dc2b0c0d54b31f908d53"
   ]
 }
