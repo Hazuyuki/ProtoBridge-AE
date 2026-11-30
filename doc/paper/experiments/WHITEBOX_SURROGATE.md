@@ -850,29 +850,7 @@ and protocol behaviors that would require different parameter values.
   (expected 0.13 errors). Need more seeds or larger data sizes to validate
   NVLS variance.
 
-## 10. File Structure
-
-```
-doc/paper/experiments/
-├── whitebox_surrogate_v2.py      # Core model (WhiteBoxSurrogate class)
-├── WHITEBOX_SURROGATE.md         # This document
-├── tail_latency_validation_v2.py # Per-step variance validation
-├── fig_surrogate_var_step.py     # Variance comparison figure
-├── exp3_surrogate/
-│   ├── scripts/
-│   │   ├── analyze_exp3_1.py     # Full-dataset evaluation
-│   │   ├── analyze_exp3_2.py     # vs ML baselines + extrapolation
-│   │   └── analyze_exp3_3.py     # Generalization tests
-│   ├── parsed/                   # Evaluation CSVs
-│   └── figures/                  # PDF figures
-├── exp4_dse/
-│   ├── scripts/
-│   │   └── analyze_exp4.py       # DSE evaluation
-│   ├── parsed/                   # Summary CSVs
-│   └── figures/                  # PDF figures
-```
-
-## 11. Usage
+## 10. Usage
 
 ```python
 from whitebox_surrogate_v2 import make_ring_surrogate, make_tree_surrogate

@@ -81,14 +81,6 @@ $BIN --topology=fullmesh --collective=allreduce --algorithm=fullmesh \
   --protocolModel=ns3::NcclProtocolModel --fabricType=NVLink
 ```
 
-### Generate Figures
-
-```bash
-python3 doc/draw_c550_figures.py
-```
-
-Outputs: `doc/c550-figures/c550-{collective}-{numGpus}gpu-fullmesh.png` (12 figures)
-
 ### Expected Results
 
 | Collective | 2-GPU | 4-GPU | 8-GPU |
@@ -174,14 +166,6 @@ $BIN --numGpus=16 --numNodes=2 --gpusPerNode=8 \
   --dataSize=1048576
 ```
 
-### Generate Figures
-
-```bash
-python3 doc/draw_c550_16gpu_figures.py
-```
-
-Outputs: `doc/c550-figures/c550-{collective}-16gpu-hierarchical.png` (4 figures)
-
 ### Expected Results
 
 | Collective | Avg Error | Best Size | Worst Size |
@@ -233,14 +217,6 @@ $BIN --topology=ring --collective=allreduce --algorithm=ring \
   --numLanes=6 --sprayChunkSize=4096 --perStepSwOverhead=1500 \
   --protocolModel=ns3::NcclProtocolModel --fabricType=NVLink
 ```
-
-### Generate Figure
-
-```bash
-python3 doc/draw_a800_figures.py
-```
-
-Output: `doc/a800-figures/a800-4gpu-ring-allreduce-numLanes6.png`
 
 ### Expected Results
 
@@ -325,14 +301,6 @@ $BIN --topology=switched --collective=allreduce --algorithm=nvls \
   --forceProtocol=3 \
   --protocolModel=ns3::NcclProtocolModel --fabricType=NVLink
 ```
-
-### Generate Figures
-
-```bash
-python3 doc/draw_h200_figures.py --details artifacts/paper/h200/details.csv
-```
-
-This plots all 21 AE configurations using the paired simulation and hardware measurements available at each size. Use `runs/paper/h200/details.csv` for a new run. Figures are written to `runs/h200-figures/` by default. For the live per-protocol calibration below, run `python3 doc/draw_h200_figures.py` after the AE build, or supply `--binary /path/to/gpu-cluster-sim`. Both modes accept `--output`.
 
 ### Expected Results
 

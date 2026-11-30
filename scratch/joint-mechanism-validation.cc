@@ -9,8 +9,8 @@
  *   - joint_cc: shared-output contention (2 senders) + cr=8 credits
  *   - joint_rc: BER-driven SACK retry + cr=8 credits (with retry losses
  *               injected deterministically via LlrManager-triggered NACK)
- * Output rows are consumed by analyze_joint_mechanism.py which compares
- * ns-3 vs the surrogate formulas.
+ * The Figure 6 joint-mechanism analysis compares these measurements with
+ * the surrogate predictions.
  */
 
 #include "ns3/core-module.h"

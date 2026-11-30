@@ -81,7 +81,7 @@ PDSPLIT_DP_RATIOS = [(2, 32, 32), (4, 16, 16)]  # (n_replicas, P, D)
 # with D, latency-bound), NOT the KV transfer.
 H200_NVLINK_PER_LINK_BW = 50_000  # bytes/us (50 GB/s)
 
-# Phase D workload constants (consistent with dse_e2e_pareto.py / surrogate).
+# Workload constants for the decode phase.
 BATCH = 16
 TOKENS_PER_ITER = 128
 DECODE_STEPS_IN_TRACE = 8  # max_new_tokens=8 in the 8+8 capture

@@ -434,7 +434,6 @@ was not captured in the merged trace (possible merge issue or the P-side
 |------|---------|
 | `create_moe_traces.py` | MoE AlltoAll traces (`workload_phases` format) |
 | `generate_pd_split_trace.py` | PD-split analytical (mismatched format, §8) |
-| `capture_pd_trace.py` | ZMQ-based real PD capture (partial, §8) |
 
 ### Trace files (`configs/traces/`)
 | Pattern | Format | Consumable by ns-3? |
@@ -473,17 +472,11 @@ was not captured in the merged trace (possible merge issue or the P-side
    simple matmul for qwen3-0.6b (hardcoded), not a full SGLang forward
    pass.
 
-6. **`capture_pd_trace.py` is half-implemented.** Attempts ZMQ-based
-   real PD trace capture via `--kv-events-config`, but
-   `pd_model_params.json` explicitly says "timing data requires running
-   sglang PD disaggregation." The actual capture step was never
-   completed.
-
-7. **Mooncake bootstrap handshake fails (task #416).** Pipeline B (§6.2)
+6. **Mooncake bootstrap handshake fails (task #416).** Pipeline B (§6.2)
    cannot complete the P→D registration handshake. Pipeline A (NCCL P2P)
    is the working PD-split path.
 
-8. **`mock_process_group.py` is legacy.** Python-level mock NCCL backend,
+7. **`mock_process_group.py` is legacy.** Python-level mock NCCL backend,
    opt-in via `CUDA_EMULATOR_NCCL_PYMOCK=1`. The default path uses
    C-level `intercept_nccl.c`. Kept as a fallback; not the primary
    mechanism.

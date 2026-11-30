@@ -23,9 +23,8 @@ from run_case1_h200_surrogate import (
     prefill_communication,
 )
 import apply_serving_roofline as serving
-from paper_dse_figures import pool_batch_summary
+from case1_frontier_metrics import apply_packet_adjustments, pool_batch_summary
 from pdsplit_strategies import STRATEGIES
-from plot_case1_h200_surrogate import apply_packet_adjustments
 from prefill_bulk_model import load_profile as load_surrogate_profile
 from serving_parallelism import load_parallelism_profile, parallel_variants
 from serving_roofline import load_model_profile
