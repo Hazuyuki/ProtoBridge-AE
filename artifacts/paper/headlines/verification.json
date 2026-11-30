@@ -16,7 +16,7 @@
     "historical_g1_rounded_match": true,
     "unsuccessful_attempts_explicitly_recorded": true
   },
-  "scope": "Independent native replay with the distributed source. The comparison with the retained paper seed records is in analysis/archive-regression.json.",
+  "scope": "These checks were recorded at the time of the independent native replay, when all run logs were present. The release includes logs for the 178 unsuccessful runs. The seed comparison is in analysis/archive-regression.json.",
   "paper_configuration_count": 860,
   "reproduced_configuration_count": 828
 }

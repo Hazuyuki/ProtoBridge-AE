@@ -1,4 +1,0 @@
-File name, Expose DP comm, Expose DP_EP comm, Expose TP comm, Expose_EP_comm, Expose_PP_comm, bubble time, total comp, total exposed comm, Total time
-ae-r5-prefill-tp32-b8-, 0 (0.00%), 0 (0.00%), 36070 (100.00%), 0 (0.00%), 0 (0.00%), 0 (0.00%), 0 (0.00%), 36070 (100.00%), 36070
-layer_name,Analytical_test,fwd compute,wg compute,ig compute,fwd exposed comm,wg exposed comm,ig exposed comm,fwd total comm,algbw,busbw,wg total comm,algbw,busbw,ig total comm,algbw,busbw
-layer0,Analytical_test,0,0,0,36070,0,0,36070,48.52,94.00,0,-nan,0.00,0,-nan,0.00

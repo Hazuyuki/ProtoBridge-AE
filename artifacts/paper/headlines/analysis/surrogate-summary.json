@@ -20,8 +20,9 @@
   "model_path": "legacy-source/doc/paper/experiments/exp3_surrogate/scripts/unified_analytic_surrogate_v2.py",
   "model_sha256": "c64215c00bcf7388093c6d35550d7cd9eff643f4570f158aa66b6c32bc4288e9",
   "source_archive_sha256": "b294023ea3c40851d9ccc76c6ebc17024e0356a03fa7680e3a3683bd4ce05eaf",
-  "runs_sha256": "daee65cfc54afb98b6279401b8c7f754d74c3c5f63376d792c86381164077fe5",
+  "runs_sha256": "94a33f39c311c9d55826c71d86d6e4f29616fa1fe53235d5135b61737155ee61",
   "driver_sha256": "a48b1b64cdb5576d26c2967a73b8b8b7eeb58aeedb081f4d19e39a80627afcbe",
   "command_fixture_sha256": "8010fb52febebf65a17bd19d3c2df99ece0688d15e85cab01debbf19bb8073bb",
-  "native_provenance": "surrogate/executable-provenance.json"
+  "native_provenance": "surrogate/executable-provenance.json",
+  "original_runs_sha256": "daee65cfc54afb98b6279401b8c7f754d74c3c5f63376d792c86381164077fe5"
 }

@@ -2,6 +2,8 @@
 
 The [figure reference CSV](figure-results.csv) contains the point-by-point measurements for all ten figure experiments. The table below compares selected measurements with the values printed in the paper.
 
+The archive includes individual logs for all 178 unsuccessful runs in the [surrogate exclusion table](headlines/analysis/excluded-runs.csv). In the archived run tables, an empty log field means the bundle contains the measurement only. A fresh run writes its own logs in the chosen output directory.
+
 | Measurement | Paper | Measured | Evidence |
 |---|---:|---:|---|
 | Fig. 6 credit with contention MAPE (%) | 0.01 | 0.013414853 | [joint_validation.csv](mechanisms/joint_validation.csv) |

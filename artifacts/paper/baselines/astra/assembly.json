@@ -1,22 +1,38 @@
 {
   "origins": [
     {
-      "path": "artifacts/paper/baselines/astra/analytical-ns3/astra_sim_fidelity_matrix.csv",
       "sha256": "472733ff4e4dfff7f7880118e5a6c8c317ca90df3b9cedd826994f9784d50a4d",
-      "original_sha256": "8059d45e76ac9e19c64bbc52bbb8106ef5603fd91e5078362872464e168f7e5c"
+      "original_sha256": "8059d45e76ac9e19c64bbc52bbb8106ef5603fd91e5078362872464e168f7e5c",
+      "batch": "Analytical and ns-3",
+      "total": 1000,
+      "complete": 1000
     },
     {
-      "path": "artifacts/paper/baselines/astra/htsim/astra_sim_fidelity_matrix.csv",
       "sha256": "217b0934b860b9085ffa9e53572a6492a5271245dd520024808a0c4203d9726c",
-      "original_sha256": "b19f569482d8bb14a30b16af528b01be41f382bf81c7276d7bd580ec4b18fa0e"
+      "original_sha256": "b19f569482d8bb14a30b16af528b01be41f382bf81c7276d7bd580ec4b18fa0e",
+      "batch": "HTSim",
+      "total": 500,
+      "complete": 499
     },
     {
-      "path": "artifacts/paper/baselines/astra/htsim-long/astra_sim_fidelity_matrix.csv",
       "sha256": "9a21a7948b5b565b49f2b86a75f01974cab016f166925cfe0c028a2eaabd9aff",
-      "original_sha256": "2f25e746835f4804296bd64cdcd02266557002f60ee8ec416634c59314eeb7a8"
+      "original_sha256": "2f25e746835f4804296bd64cdcd02266557002f60ee8ec416634c59314eeb7a8",
+      "batch": "HTSim timeout replay",
+      "total": 1,
+      "complete": 1
     }
   ],
   "total": 1500,
   "complete": 1500,
-  "scope": "All runs executed freshly during this AE session; initial successful runs retained, final long point replaces its earlier timeout"
+  "scope": "The merged matrix contains the completed analytical, ns-3 and HTSim runs, including the HTSim point completed on retry.",
+  "outputs": [
+    {
+      "path": "artifacts/paper/baselines/astra/matrix.csv",
+      "sha256": "8abe3d84fcd42eae2ef2e2e82d16bdf0eef3bf15dd2dfb850a672c6f831ec1f6"
+    },
+    {
+      "path": "artifacts/paper/baselines/astra/calibrated.csv",
+      "sha256": "bcb1a7aaae5385530a2c7d0bc135094359e52f3b53da7a30d693f4f8421f7934"
+    }
+  ]
 }

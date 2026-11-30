@@ -1431,7 +1431,7 @@ htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,536870912,536870912,
 htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,1073741824,1073741824,3108.8,2389.193,23.1474202265,complete,10,Switch,direct,72 GPUs across 18 independent NVSwitch planes,177.835644,0,
 htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,2147483648,2147483648,5589.1,4793.309,14.2382673418,complete,10,Switch,direct,72 GPUs across 18 independent NVSwitch planes,344.115787,0,
 htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,4294967296,4294967296,10094,9596.588,4.92779869229,complete,10,Switch,direct,72 GPUs across 18 independent NVSwitch planes,759.562523,0,
-htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,8589934592,8589934592,20299,19163.369,5.59451697128,complete,10,Switch,direct,72 GPUs across 18 independent NVSwitch planes,1499.464391,0,artifacts/paper/baselines/astra/htsim-long/logs/htsim/nvl72/coreweave-allreduce_8589934592.log
+htsim,nvl72,coreweave-allreduce,allreduce,nccl-auto,NCCL,72,8589934592,8589934592,20299,19163.369,5.59451697128,complete,10,Switch,direct,72 GPUs across 18 independent NVSwitch planes,1499.464391,0,
 htsim,ub,allgather,allgather,ring,MESSAGE,64,1024,16,15.30467,9.339,38.9794095528,complete,142,Ring,ring,8x8 row-column full mesh with shortest-path routing,0.164952,0,
 htsim,ub,allgather,allgather,ring,MESSAGE,64,4096,64,15.358661,9.339,39.1939180115,complete,142,Ring,ring,8x8 row-column full mesh with shortest-path routing,0.214956,0,
 htsim,ub,allgather,allgather,ring,MESSAGE,64,8192,128,15.43067,9.339,39.4776766012,complete,142,Ring,ring,8x8 row-column full mesh with shortest-path routing,0.214858,0,

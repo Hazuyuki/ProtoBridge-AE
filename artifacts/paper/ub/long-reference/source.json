@@ -1,5 +1,0 @@
-{
-  "generator_sha256": "af66a067adc7a156eb93e52bea61a3b772803a4af97d8cd88df4d7bb9dd522ef",
-  "binary_sha256": "20579a4dfd40b33290e6025f84ce31e54181e56b9f586b5d22a203a680bd7e61",
-  "scope": "Retry the three 1-GiB reference points which timed out in the initial 67-run sweep; reference is another simulator"
-}

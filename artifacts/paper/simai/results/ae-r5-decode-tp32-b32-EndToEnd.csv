@@ -1,4 +1,0 @@
-File name, Expose DP comm, Expose DP_EP comm, Expose TP comm, Expose_EP_comm, Expose_PP_comm, bubble time, total comp, total exposed comm, Total time
-ae-r5-decode-tp32-b32-, 0 (0.00%), 0 (0.00%), 135 (100.00%), 0 (0.00%), 0 (0.00%), 0 (0.00%), 0 (0.00%), 135 (100.00%), 135
-layer_name,Analytical_test,fwd compute,wg compute,ig compute,fwd exposed comm,wg exposed comm,ig exposed comm,fwd total comm,algbw,busbw,wg total comm,algbw,busbw,ig total comm,algbw,busbw
-layer0,Analytical_test,0,0,0,135,0,0,135,6.33,12.26,0,-nan,0.00,0,-nan,0.00
