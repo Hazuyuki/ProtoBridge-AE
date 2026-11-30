@@ -97,9 +97,10 @@ also gives the CoreWeave revision used to verify the measurements.
 Install the pinned Python packages from \path{scripts/ae/requirements.txt}.
 
 \subsubsection{Data sets}
-The archive includes collective and serving workloads, simulator
-references and hardware scans. Fig.~9 uses out-of-place AllReduce
-latencies from \href{https://github.com/coreweave/nccl-tests/blob/5df7d3a3b35458c4663fb457edd79ab5c3962644/README.md#single-rack}{CoreWeave's single-rack GB200 NVL72 measurements}.
+The archive includes H200 and C500 hardware measurements,
+\href{https://github.com/coreweave/nccl-tests/blob/5df7d3a3b35458c4663fb457edd79ab5c3962644/README.md#single-rack}{CoreWeave's out-of-place AllReduce latencies for a single GB200 NVL72 rack},
+and reference latencies from the ns-3-UB simulator.
+Figure~9 uses these data to evaluate ProtoBridge.
 
 \subsubsection{Models}
 ProtoBridge uses its packet simulator to measure communication
