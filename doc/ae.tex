@@ -253,18 +253,6 @@ retransmission counts with the operator records.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \subsection{Evaluation and expected results}
-To evaluate overall surrogate accuracy and pairwise ranking, run
-the following command from \path{scripts/ae/figures/}.
-\begin{lstlisting}
-python ../reproduce.py paper-claims --workers 32
-\end{lstlisting}
-For MAPE, the estimator averages successful seeds within each
-configuration and weights configurations equally. See
-\path{headlines/analysis/surrogate-summary.json}. For ranking, it
-compares designs with the same GPU count and message size, using only
-configurations with a complete set of runs. See
-\path{headlines/analysis/ranking-by-workload.csv}. In \path{results.csv},
-\texttt{matches\_printed\_precision} compares each listed measurement
-at the paper's printed precision. See \path{doc/AE_REPRODUCE.md} for
-known differences by figure.
+After running the full suite, compare the reproduced and published
+values in \path{runs/paper/results.csv}.
 \endgroup
