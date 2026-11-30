@@ -97,13 +97,6 @@ Files:
 - `src/gpu-cluster/trace_tools/trace_capture.py` — general analytical
   generator with Llama-2/3, Qwen2 presets. Computes oproj/downproj
   ALLREDUCE, lm_head ALLGATHER, GQA KV ALLGATHER per layer.
-- `scripts/create_moe_traces.py` — MoE AlltoAll dispatch+combine traces
-  for DeepSeek-V3-style EP. Emits `workload_phases` directly.
-- `scripts/generate_pd_split_trace.py` — PD-split analytical trace.
-  **Format mismatch:** emits `{phases: [{name, type, data_size,
-  start_time_us}]}` with `type: allreduce`/`memory_read`, which is NOT
-  the `workload_phases` format. Needs conversion before ns-3 can consume
-  it. See §8 (known issues).
 
 Consumable analytical traces already in the repo:
 `configs/traces/exp3_ar_8mb.json`, `configs/traces/exp3_ar_256mb.json`,
@@ -328,8 +321,7 @@ machine-parseable metrics.
 ## 6. PD-Split KV-Transfer Tracing
 
 PD-split (prefill/decode disaggregation) runs prefill on one GPU pool and
-decode on another, transferring the KV cache between them. Three
-pipelines exist:
+decode on another, transferring the KV cache between them. The following two pipelines capture transfers.
 
 ### 6.1 Pipeline A — NCCL P2P (fake backend, working)
 
@@ -367,18 +359,7 @@ prefill and register, but D can't find P's registration. Pipeline A is
 the working path; Pipeline B is kept for API compatibility with SGLang
 versions that hard-require `TransferEngine`.
 
-### 6.3 Pipeline C — Analytical
-
-`scripts/generate_pd_split_trace.py` generates PD-split decode traces
-analytically (Llama-3.1-70B hardcoded: 80 layers, 8 KV heads, 128
-head_dim, TP=8). Models decode steps as AllReduce (weight sync) + KV
-update, plus new-request KV transfers at a configurable interval.
-
-**Format mismatch (§8):** emits `{phases: [{name, type, data_size,
-start_time_us}]}` with `type: allreduce`/`memory_read`, NOT
-`workload_phases`. Not directly consumable by `gpu-cluster-sim.cc`.
-
-### 6.4 Existing PD-split traces
+### 6.3 Existing PD-split traces
 
 `configs/traces/llama31-8b_pdsplit_tp1p1d_emulator_untimed.json` —
 2-rank (1 P + 1 D), 1846 ops (1845 `GPU_KERNEL` + 1 `RECV` of 524288
@@ -429,12 +410,6 @@ was not captured in the merged trace (possible merge issue or the P-side
 | `test_nccl_p2p_patch.py` | Unit tests for PD-split Pipeline A |
 | `test_mooncake_interceptor.py` | Unit tests for PD-split Pipeline B |
 
-### Analytical generators (`scripts/`)
-| File | Purpose |
-|------|---------|
-| `create_moe_traces.py` | MoE AlltoAll traces (`workload_phases` format) |
-| `generate_pd_split_trace.py` | PD-split analytical (mismatched format, §8) |
-
 ### Trace files (`configs/traces/`)
 | Pattern | Format | Consumable by ns-3? |
 |---------|--------|---------------------|
@@ -457,26 +432,20 @@ was not captured in the merged trace (possible merge issue or the P-side
    `trace_to_ns3.py` detects emulator format by `op_type == "GPU_KERNEL"`.
    Synthetic traces are not auto-detected as emulator format.
 
-3. **`generate_pd_split_trace.py` format mismatch.** Emits
-   `{phases: [{name, type, data_size, start_time_us}]}` with
-   `type: allreduce`/`memory_read`, not `workload_phases` with
-   `is_compute`/`is_memory`/`collective`. Not directly consumable by
-   `gpu-cluster-sim.cc`.
-
-4. **PD-split trace missing P-side SEND.** The existing
+3. **PD-split trace missing P-side SEND.** The existing
    `llama31-8b_pdsplit_tp1p1d_emulator_untimed.json` has 1 `RECV` (D
    side) and 0 `SEND` (P side). The P-side `SEND` was likely lost during
    trace merging or landed in a pid file that wasn't merged.
 
-5. **`collect_nsys_metadata.py --do-run` is partial.** Only profiles a
+4. **`collect_nsys_metadata.py --do-run` is partial.** Only profiles a
    simple matmul for qwen3-0.6b (hardcoded), not a full SGLang forward
    pass.
 
-6. **Mooncake bootstrap handshake fails (task #416).** Pipeline B (§6.2)
+5. **Mooncake bootstrap handshake fails (task #416).** Pipeline B (§6.2)
    cannot complete the P→D registration handshake. Pipeline A (NCCL P2P)
    is the working PD-split path.
 
-7. **`mock_process_group.py` is legacy.** Python-level mock NCCL backend,
+6. **`mock_process_group.py` is legacy.** Python-level mock NCCL backend,
    opt-in via `CUDA_EMULATOR_NCCL_PYMOCK=1`. The default path uses
    C-level `intercept_nccl.c`. Kept as a fallback; not the primary
    mechanism.

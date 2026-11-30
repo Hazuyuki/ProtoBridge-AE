@@ -6,9 +6,9 @@ from common import ROOT, options
 
 if __name__ == "__main__":
     args = options(16, __doc__)
-    sys.path.insert(0, str(ROOT / "scripts"))
-    from analyze_case1_pool_sensitivity import main
+    sys.path.insert(0, str(ROOT / "scripts/ae"))
+    from serving.pool_sensitivity import evaluate_sensitivity
 
     output = args.dest / "sensitivity.csv"
-    main(output, render=False)
+    evaluate_sensitivity(output)
     print(output)

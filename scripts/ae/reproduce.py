@@ -197,15 +197,10 @@ def checks(args):
     for suite in ("gpu-cluster", "gpu-cluster-integration", "drop-tail-queue"):
         command([runner, f"--suite={suite}", "--fullness=EXTENSIVE", "--verbose"],
                 out / f"logs/test-{suite}.log", env=environment(out))
-    command([sys.executable, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py"],
+    command([sys.executable, "-m", "pytest", "-q", "scripts/ae/tests"],
             out / "logs/test-python.log", env=environment(out))
     command([sys.executable, "-m", "unittest", "discover", "-s", "doc/paper/experiments",
              "-p", "test_whitebox_surrogate_v2.py"], out / "logs/test-theory.log", env=environment(out))
-    command([sys.executable, "-m", "unittest", "discover", "-s", "scripts/ae", "-p", "test_*.py"],
-            out / "logs/test-ae-analysis.log", env=environment(out))
-    command([sys.executable, "-m", "pytest", "scripts/test_case1_fair_budget.py",
-             "scripts/test_serving_roofline.py", "-q"],
-            out / "logs/test-topology-export.log", env=environment(out))
     command([sys.executable, ROOT / "scripts/ae/check_packet_regressions.py", "--binaries",
              args.binaries or out / "binaries.json", "--output", out],
             out / "logs/test-packet-regressions.log", env=environment(out))
@@ -631,10 +626,9 @@ def snapshot(args):
 
 def simai(args):
     import numpy as np
-    sys.path.insert(0, str(ROOT / "scripts"))
-    from prefill_bulk_model import load_profile, predict_collective_us
-    from topo_grammar import enumerate_128gpu_specs
-    from run_case1_h200_surrogate import Case1Spec
+    from serving.prefill_bulk_model import load_profile, predict_collective_us
+    from serving.topo_grammar import enumerate_128gpu_specs
+    from serving.case1_model import Case1Spec
     dest = args.output / "simai"
     (dest / "workloads").mkdir(parents=True, exist_ok=True)
     (dest / "results").mkdir(parents=True, exist_ok=True)
@@ -775,10 +769,10 @@ def cpo_operations(args):
             status="ok" if row.get("status")=="complete" else row.get("status"),
             sim_time_us=float(row["simTimeNs"])/1000 if row.get("status")=="complete" else None,
             retransmittedPackets=int(row.get("retransmittedPackets",0)),wall_seconds=row["elapsed_s"]))
-    obj = module(ROOT / "scripts/run_case2_cpo_operation_validation.py")
+    from cpo_operations import summarize_operations
     dest = args.output / "cpo/operations"
     task_frame, raw_frame = pd.DataFrame(tasks.values()), pd.DataFrame(raw)
-    summary = obj.summarize(task_frame,raw_frame)
+    summary = summarize_operations(task_frame, raw_frame)
     task_frame.to_csv(dest / "tasks.csv",index=False)
     raw_frame.to_csv(dest / "raw_runs.csv",index=False)
     summary.to_csv(dest / "operation_summary.csv",index=False)

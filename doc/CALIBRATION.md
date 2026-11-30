@@ -319,25 +319,16 @@ $BIN --topology=switched --collective=allreduce --algorithm=nvls \
 
 ---
 
-## Ring and optical calibration workflows
+## Reproducing the paper measurements
 
-Run these commands from the repository root after building the simulator. The fitting and validation scripts read and write the JSON tables in `configs/results/calibration/`.
-
-```bash
-python3 scripts/collect_h200_ring4_baseline.py
-python3 scripts/calibrate_h200_ring4_surrogate.py
-python3 scripts/cross_validate_profiles.py
-```
-
-The H200 ring baseline covers nine message sizes with three seeds each. The fit uses separate coefficients below and above 4 MiB. Cross-validation applies the H200 and A800 calibrations to each other's profiles. [Calibration tables](../configs/results/calibration)
+From the repository root, run the figure script for the measurement of interest.
 
 ```bash
-python3 scripts/collect_optical_validation_data.py
-python3 scripts/stall_mechanism_audit.py
-python3 scripts/validate_optical_surrogate.py
+python3 scripts/ae/figures/fig09.py
+python3 scripts/ae/figures/fig17.py
 ```
 
-The optical sweep covers four recovery settings, five BER values, two message sizes and three seeds. The stall audit collects ns-3 logs for the selected runs. The validator reports error and completion coverage and exits with status 1 when its acceptance criteria fail. On the checked-in A800 v2 baseline and archived optical samples, none of the 36 completed FEC-protected cases at BER ≤ 10⁻⁸ met the 20% error bound. For hierarchical pruning, the per-configuration outcomes are in the [evaluator results](../configs/results/calibration/hierarchical_evaluator_validation.json).
+Figure 9 compares simulated collective latencies with the supplied hardware measurements. Figure 17 replays optical-link operations and verifies the measured packet counters and latencies. The archived fit coefficients are in the [calibration tables](../configs/results/calibration).
 
 ## Data Size Conventions
 

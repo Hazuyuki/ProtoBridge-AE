@@ -122,7 +122,7 @@ static uint32_t g_traceKvRejectedCount = 0;
 // from (topology, message size, N). Small/latency-bound messages favor tree
 // (2*log2(N) steps); large/bandwidth-bound favor ring (2*(N-1) pipelined);
 // NVSwitch fabrics can use NVLS/SHARP (switch-assisted, ~2 steps). Mirrored
-// in Python by scripts/algo_selector.py.
+// in Python by scripts/ae/serving/algo_selector.py.
 static std::string
 ResolveAutoAlgorithm(const std::string& coll, const std::string& topo,
                      uint64_t dataSize, uint32_t N, bool hasNvls)
