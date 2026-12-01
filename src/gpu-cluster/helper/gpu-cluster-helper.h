@@ -508,7 +508,7 @@ class GpuClusterTopologyHelper
 
     std::unordered_map<uint16_t, DeviceType> m_deviceTypes; ///< rank -> device type overrides
     Ptr<LinkDegradationModel> m_linkDegradationModel; ///< Optional degradation model
-    // Per-tier BER (Phase A.1). When > 0, overrides m_linkDegradationModel's
+    // Per-tier BER. When > 0, overrides m_linkDegradationModel's
     // global BER for channels matching the tier. Zero = fall back to global.
     double m_berIntraNodeElectrical = 0.0;
     double m_berIntraRackElectrical = 0.0;

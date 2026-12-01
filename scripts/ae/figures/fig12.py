@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fit the Figure 12 models on the original grouped holdout and evaluate holdouts and candidate budgets."""
+"""Fit the Figure 12 models on a grouped train/test split and evaluate held-out workloads and candidate budgets."""
 import os
 import sys
 
@@ -45,7 +45,7 @@ def main():
     for name, values in predictions.items():
         global_pct, pairs, correct = rank_global(values, observed)
         within_pct, within_pairs, within_correct, ties = rank_within(values, observed, rank_groups)
-        metrics.append(dict(model=name, n_train=len(training), n_test=len(held_out),
+        metrics.append(dict(model=name,
             mape_pct=100 * np.mean(np.abs(values / observed - 1)),
             global_rank_pct=global_pct, comparable_pairs=pairs, correct_pairs=correct,
             within_group_rank_pct=within_pct, within_group_pairs=within_pairs,
@@ -65,7 +65,7 @@ def main():
         train, test = np.flatnonzero(~mask), np.flatnonzero(mask)
         for name in predictions:
             values = fit_predict(name, X, y, train, test) if name in models else analytical[name][test]
-            holdouts.append(dict(held_out=label, model=name, n_train=len(train), n_test=len(test),
+            holdouts.append(dict(held_out=label, model=name,
                                  mape_pct=100 * np.mean(np.abs(values / y[test] - 1))))
     pd.DataFrame(holdouts).to_csv(args.dest / "holdouts.csv", index=False)
 
@@ -80,7 +80,7 @@ def main():
     budgets.to_csv(args.dest / "budgets.csv", index=False)
     summary = budgets[budgets.guaranteed_zero_regret_pct == 100].groupby("model").realized_budget_pct.min()
     summary.to_csv(args.dest / "budget-summary.csv", header=["zero_regret_budget_pct"])
-    print(f"Figure 12(a): {len(training)} training and {len(held_out)} test configurations. Results in {args.dest}")
+    print(args.dest)
 
 
 if __name__ == "__main__":

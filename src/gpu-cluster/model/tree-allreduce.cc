@@ -15,6 +15,7 @@
 
 #include "tree-allreduce.h"
 #include "ns3/log.h"
+#include "ns3/boolean.h"
 #include "ns3/simulator.h"
 #include "nccl-protocol.h"
 #include "protocol-model.h"
@@ -32,7 +33,12 @@ TreeAllReduce::GetTypeId()
     static TypeId tid = TypeId("ns3::TreeAllReduce")
                             .SetParent<CollectiveInjector>()
                             .SetGroupName("GpuCluster")
-                            .AddConstructor<TreeAllReduce>();
+                            .AddConstructor<TreeAllReduce>()
+                            .AddAttribute("MatchFlowStep",
+                                          "Account received bytes against the step in the flow ID",
+                                          BooleanValue(true),
+                                          MakeBooleanAccessor(&TreeAllReduce::m_matchFlowStep),
+                                          MakeBooleanChecker());
     return tid;
 }
 
@@ -430,27 +436,28 @@ TreeAllReduce::OnPacketReceived(uint16_t srcRank, Ptr<Packet> packet, FabricHead
         effectiveSize = packet->GetSize();
     }
 
-    uint32_t packetStep = GetStepFromFlowId(header.GetFlowId());
+    uint32_t currentStep = m_gpuCurrentStep[destRank];
+    uint32_t packetStep = m_matchFlowStep ? GetStepFromFlowId(header.GetFlowId()) : currentStep;
     if (packetStep >= m_totalSteps)
     {
         return;
     }
 
-    uint32_t currentStep = m_gpuCurrentStep[destRank];
-    m_gpuStepReceivedBytes[packetStep][destRank] += effectiveSize;
+    auto& received = m_gpuStepReceivedBytes[m_matchFlowStep ? packetStep : 0][destRank];
+    received += effectiveSize;
 
     NS_LOG_DEBUG("Tree packet: src=" << srcRank << " -> dest=" << destRank
                  << " effectiveSize=" << effectiveSize
-                 << " totalReceived=" << m_gpuStepReceivedBytes[packetStep][destRank]
+                 << " totalReceived=" << received
                  << " packetStep=" << packetStep
                  << " currentStep=" << currentStep
                  << " threshold=" << m_stepReceiveThreshold[packetStep][destRank]);
 
     uint64_t threshold = m_stepReceiveThreshold[packetStep][destRank];
     if (packetStep == currentStep && threshold > 0
-        && m_gpuStepReceivedBytes[packetStep][destRank] >= threshold)
+        && received >= threshold)
     {
-        m_gpuStepReceivedBytes[packetStep][destRank] = 0;
+        received = 0;
         m_gpuCurrentStep[destRank] = currentStep + 1;
 
         NS_LOG_INFO("GPU " << destRank << " completed step " << currentStep

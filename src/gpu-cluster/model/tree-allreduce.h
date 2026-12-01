@@ -89,6 +89,7 @@ class TreeAllReduce : public CollectiveInjector
 
     // Per-GPU pipeline tracking
     std::vector<uint32_t> m_gpuCurrentStep;
+    bool m_matchFlowStep = true;
     std::vector<std::vector<uint64_t>> m_gpuStepReceivedBytes;
     uint32_t m_gpuDoneCount;
 

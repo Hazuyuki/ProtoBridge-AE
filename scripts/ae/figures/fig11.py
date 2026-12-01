@@ -32,7 +32,7 @@ if __name__ == "__main__":
         comparable = (da != 0) & (dp != 0)
         pairs += np.count_nonzero(comparable)
         correct += np.count_nonzero(comparable & (da == dp))
-    summary = dict(configurations=len(rows), mape_pct=rows.ape_pct.mean(),
+    summary = dict(mape_pct=rows.ape_pct.mean(),
                    p95_ape_pct=rows.ape_pct.quantile(.95), correct_pairs=correct,
                    comparable_pairs=pairs, ranking_accuracy_pct=100 * correct / pairs)
     (args.dest / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")

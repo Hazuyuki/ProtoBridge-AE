@@ -99,3 +99,11 @@ foreach(subdir ${scratch_subdirectories})
     create_scratch("${scratch_sources}")
   endif()
 endforeach()
+
+# Expose the microbenchmarks through the same executable as the packet experiments.
+target_sources(scratch_gpu-cluster-sim PRIVATE
+  contention-surrogate-validation.cc
+  mechanism-validation.cc
+  joint-mechanism-validation.cc
+)
+target_compile_definitions(scratch_gpu-cluster-sim PRIVATE PROTOBRIDGE_EMBED_BENCHMARKS)

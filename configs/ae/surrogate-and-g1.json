@@ -1,0 +1,37 @@
+{
+  "native_build": "Repository gpu-cluster-sim, Release build with assertions enabled",
+  "grid_timeout_s": 300,
+  "grid_workers": 32,
+  "surrogate_statistic": "Per-configuration mean over successful seeds only; every unsuccessful run retained and excluded explicitly",
+  "expected_surrogate_mape_rounded": 13.4,
+  "expected_g1_gain_rounded": 1.31,
+  "g1_recipes": [
+    {
+      "label": "g1",
+      "spec_id": "topo027",
+      "strategy": "pddp_16_16_x4",
+      "prefill_batch": 1,
+      "decode_batch": 64,
+      "pcp": 16,
+      "dcp": 16,
+      "pool_tier": "lpddr5x",
+      "pool_nodes": 46,
+      "pool_content": "kv"
+    },
+    {
+      "label": "no-pool-frontier",
+      "spec_id": "topo028",
+      "strategy": "pd_ind_tp32x2_tp16x4",
+      "prefill_batch": 1,
+      "decode_batch": 64,
+      "pcp": 16,
+      "dcp": 16,
+      "pool_tier": "none",
+      "pool_nodes": 0,
+      "pool_content": "none"
+    }
+  ],
+  "g1_recipe_origin": "Figure 14 frontier selection in artifacts/paper/fig14/g1-selected.csv",
+  "model_archive": "artifacts/paper/headlines/inputs/analysis-models.tar.gz",
+  "model_archive_sha256": "aa41ce334099f3416974a37f1903fd9b3ba4900b7197f82a56737dc3101a91fc"
+}

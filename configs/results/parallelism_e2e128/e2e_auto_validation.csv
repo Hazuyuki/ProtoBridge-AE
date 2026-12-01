@@ -1,8 +1,0 @@
-topology,sim_time_us,status
-hypercube,4568.3,ok
-hier_2level,4665.0,ok
-hier_3level,4665.0,ok
-leaf_spine,4665.0,ok
-dragonfly_plus,4665.0,ok
-fat_tree_k8,4663.6,ok
-multi_plane,4704.2,ok

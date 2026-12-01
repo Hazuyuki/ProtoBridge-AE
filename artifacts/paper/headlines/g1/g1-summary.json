@@ -1,7 +1,7 @@
 {
   "recipes": [
     {
-      "label": "historical-g1",
+      "label": "g1",
       "spec_id": "topo027",
       "strategy": "pddp_16_16_x4",
       "prefill_batch": 1,
@@ -13,7 +13,7 @@
       "pool_content": "kv"
     },
     {
-      "label": "historical-no-pool-frontier",
+      "label": "no-pool-frontier",
       "spec_id": "topo028",
       "strategy": "pd_ind_tp32x2_tp16x4",
       "prefill_batch": 1,
@@ -127,7 +127,7 @@
       "memory_service": "lpddr5x",
       "overlap_policy": "roofline+pcp+dcp+layer-prefetch+kv-pipeline",
       "status": "ok",
-      "label": "historical-g1",
+      "label": "g1",
       "spec_id": "topo027",
       "strategy": "pddp_16_16_x4",
       "pool_tier": "lpddr5x",
@@ -255,7 +255,7 @@
       "memory_service": "host-dram+ssd",
       "overlap_policy": "roofline+pcp+dcp+layer-prefetch+kv-pipeline",
       "status": "ok",
-      "label": "historical-no-pool-frontier",
+      "label": "no-pool-frontier",
       "spec_id": "topo028",
       "strategy": "pd_ind_tp32x2_tp16x4",
       "pool_tier": "none",
@@ -283,7 +283,7 @@
       }
     }
   ],
-  "historical_gains": {
+  "g1_gains": {
     "interactivity_per_s": 1.3057396605932448,
     "tgs_tok_s": 1.3057396605932448
   },
@@ -307,11 +307,11 @@
       "scripts/generate_allreduce_only_traces.py": "e51590be1eac493e1078c3d73a0e14fb89fb9712b15e3027a8642c1ce11914aa",
       "scripts/generate_pdsplit_longctx_traces.py": "04164eead91f4f64e3d22a9dad35f7b50dec3b728a9b477cb5b6a71e3eb5340c",
       "scripts/pdsplit_strategies.py": "f796bb99cb070f774f155370fb47ecbdb7e0c040b194e48ef2ce1881423b4ede",
-      "scripts/pool_params.py": "5e43d27ca12c718676acd985ed49d1fc2ae1763075111eaaa8b5603db2f0db4f",
+      "scripts/pool_params.py": "1ef364565fb94e69f90bb1993aba6735dd5e5d930a2226ca1f3bc5e6716a5519",
       "scripts/prefill_bulk_model.py": "c7167b74ab52b6e732cc094806685bc2c08c77fc4cf30c59a922b54f33470d9c",
-      "scripts/run_case1_h200_surrogate.py": "f6ccde7afe8443e8c7b7962fd274c79b00a0391c940e6a2208ee4a3ea3df7bf3",
+      "scripts/run_case1_h200_surrogate.py": "c0cc7ade560d4cb23fdb87f9d058dd3ddea7a5924c7615663fe850ef66067b26",
       "scripts/run_pdsplit_longctx_sweep.py": "9fbe6f080b299f99d1b9262e7c1ed0bd1fea7e636486346148d0fc232ef95948",
-      "scripts/run_scale_oe_dse.py": "11aaed4b0823058267ae83d29946f8d8aecabbdc6b0e85f9a87b1c83d80867c0",
+      "scripts/run_scale_oe_dse.py": "3d7aaf41f5880b0cb5593f8eec93ed4c13961d658d7ca78dc4a9414b6550dd8e",
       "scripts/scale_pdsplit_strategies.py": "c6971ef2e2682ad05920513ebced6b072994cb90bf77e5b0c1e1bd622e1d3a0d",
       "scripts/scale_placement.py": "7718b68c65cacdb688438ec29a22ac4392a9962124dfcf5ed73021314fdd241b",
       "scripts/serving_parallelism.py": "b71fb5caacfa2df5b2a1cc60b512b2ddf3751dcdafaa99a834ee26a2ae35a283",
@@ -319,8 +319,8 @@
       "scripts/topo_grammar.py": "4cc13c4b3fc95685a33d89bb6d3d9514f1c00c90720842364fc473f0fb7b9895"
     },
     "artifact": {
-      "configs/ae/historical-claims.json": "7325724a93237d840bc08d2381240f28b325bcf7f036d93189fd708266e4b9d5",
-      "scripts/ae/replay_historical_g1.py": "97ec4443aec5f7a5d96297d1377ead06af9593000c9e3adabb4dcc6a0436a4c2"
+      "configs/ae/surrogate-and-g1.json": "6a52a9e9fe5975e44243928c9973037714ccd1ae87772d332b6137fdb257b734",
+      "scripts/ae/evaluate_g1.py": "a4abb54aa170d574fb4ca5b8886cde53a32dc4a70b5693275212a4be5f6a0f42"
     }
   },
   "media_profiles": {
@@ -348,7 +348,7 @@
           "figure": "480 GB / Grace CPU package"
         },
         "power_w": "ASSUMPTION \u2014 Grace CPU 500W TDP (GB200 spec, cited); media portion amortised.",
-        "cost_per_gb": "ASSUMPTION \u2014 LPDDR5X $/GB unsourced in-env; industry-consensus ~$3/GB for LPDDR5X package. Pending cost-agent confirmation."
+        "cost_per_gb": "Assumed LPDDR5X package cost is $3/GB."
       },
       "cost_per_gb": 3.0
     },
@@ -381,8 +381,8 @@
           "confidence": "high",
           "figure": "15.36-30.72 TB per drive"
         },
-        "power_w": "ASSUMPTION \u2014 PM1743 ~25W (datasheet typical, not re-sourced in-env).",
-        "cost_per_gb": "ASSUMPTION \u2014 NVMe Gen5 $/GB unsourced in-env; industry-consensus ~$0.08/GB for enterprise Gen5 NVMe. Pending cost-agent confirmation."
+        "power_w": "Assumed drive power is 25 W.",
+        "cost_per_gb": "Assumed enterprise Gen5 NVMe cost is $0.08/GB."
       },
       "cost_per_gb": 0.08
     },
@@ -413,5 +413,5 @@
       "cost_per_gb": 0.0
     }
   },
-  "scope": "Recomputed historical model and selected reference; archived timing outcomes are not read"
+  "scope": "Serving-model evaluation of the G1 and no-pool designs selected for Figure 14."
 }

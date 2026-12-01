@@ -1,8 +1,7 @@
 """Roofline compute and memory-residency model for serving studies.
 
-The packet simulator supplies communication time.  This module supplies the
-parts that were previously missing from the serving metrics: transformer
-compute, HBM capacity, overflow service, and dependency-safe overlap.
+The serving model combines packet-level communication time with transformer
+compute time, HBM capacity, overflow service, and overlap between independent stages.
 
 H200 SXM remains the default profile.  Case Study II selects GB200 explicitly.
 Model weights occupy FP8 storage, matching the existing long-context memory
@@ -1478,7 +1477,7 @@ def strategy_resources(
         )
     groups_p = P // group_p
     groups_d = D // group_d
-    # Unequal phase pools are disjoint even when a legacy strategy name does
+    # Unequal phase pools are disjoint even when the strategy name does
     # not carry the ``pd`` prefix. Equal P/D values reuse one pool unless the
     # strategy explicitly denotes prefill/decode disaggregation.
     disaggregated = strategy_is_disaggregated(strategy) or P != D

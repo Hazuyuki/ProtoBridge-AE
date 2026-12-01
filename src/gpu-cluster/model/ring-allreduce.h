@@ -78,6 +78,7 @@ private:
     uint16_t m_flowId;
     uint8_t m_protocolId;
     bool m_useTransactionModel;
+    bool m_waitForIncoming = true;
 
     RingState m_state;
     uint64_t m_startupDelayNs;

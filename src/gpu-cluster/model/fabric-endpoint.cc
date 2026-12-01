@@ -99,6 +99,61 @@ FabricEndpoint::GetTypeId()
                       UintegerValue(1000),
                       MakeUintegerAccessor(&FabricEndpoint::GetAsyncMemLatencyNs, &FabricEndpoint::SetAsyncMemLatencyNs),
                       MakeUintegerChecker<uint64_t>())
+        .AddAttribute("SeparateRetryAck",
+                      "Send an explicit retry ACK in addition to the credit on data delivery",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_separateRetryAck),
+                      MakeBooleanChecker())
+        .AddAttribute("CoalesceBulkFragments",
+                      "Coalesce spray units into bulk packets while retaining at least one per path",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&FabricEndpoint::m_coalesceBulkFragments),
+                      MakeBooleanChecker())
+        .AddAttribute("UniformBulkStripes",
+                      "Use ceiling-sized stripes with a trailing partial stripe",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_uniformBulkStripes),
+                      MakeBooleanChecker())
+        .AddAttribute("ProtectOffloadResults",
+                      "Track and acknowledge switch offload packets on their incoming link",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&FabricEndpoint::m_protectOffloadResults),
+                      MakeBooleanChecker())
+        .AddAttribute("BufferOffloadInputs",
+                      "Keep GPU offload inputs in the retry buffer even when switch result protection is disabled",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_bufferOffloadInputs),
+                      MakeBooleanChecker())
+        .AddAttribute("RetryAsData",
+                      "Replay the wire payload in a DATA frame without protocol or effective-size metadata",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_retryAsData),
+                      MakeBooleanChecker())
+        .AddAttribute("CreditOnArrival",
+                      "Return data credits after receive processing, including packets held for reordering",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_creditOnArrival),
+                      MakeBooleanChecker())
+        .AddAttribute("CreditAcknowledgesRetry",
+                      "Use incoming credit sequence numbers to retire retry entries",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&FabricEndpoint::m_creditAcknowledgesRetry),
+                      MakeBooleanChecker())
+        .AddAttribute("RetryBufferOnEnqueue",
+                      "Admit packets to the retry buffer at enqueue instead of physical transmission",
+                      BooleanValue(false),
+                      MakeBooleanAccessor(&FabricEndpoint::m_retryBufferOnEnqueue),
+                      MakeBooleanChecker())
+        .AddAttribute("FilterStaleNacks",
+                      "Ignore NACKs that refer to a superseded transmission attempt",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&FabricEndpoint::m_filterStaleNacks),
+                      MakeBooleanChecker())
+        .AddAttribute("DeduplicateCredits",
+                      "Return a credit only on the first acknowledgment of a sequence number",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&FabricEndpoint::m_deduplicateCredits),
+                      MakeBooleanChecker())
         .AddAttribute("LlrEnabled",
                       "Enable link-level retry (false for NVLink, true for UB)",
                       BooleanValue(false),
@@ -1091,7 +1146,7 @@ FabricEndpoint::ReceiveFromDevice(Ptr<NetDevice> device, Ptr<const Packet> packe
                         if (packet->PeekPacketTag(attempt)) nackPkt->AddPacketTag(attempt);
 
                     uint32_t deviceIndex = ResolveDeviceIndex(header.GetSourceRank());
-                        if (header.GetSourceRank() == 0xFFFF)
+                        if (m_protectOffloadResults && header.GetSourceRank() == 0xFFFF)
                         {
                             deviceIndex = std::find(m_devices.begin(), m_devices.end(), device) -
                                           m_devices.begin();
@@ -1141,7 +1196,7 @@ FabricEndpoint::ReceiveFromDevice(Ptr<NetDevice> device, Ptr<const Packet> packe
                         if (packet->PeekPacketTag(attempt)) nackPkt->AddPacketTag(attempt);
 
                         uint32_t deviceIndex = ResolveDeviceIndex(header.GetSourceRank());
-                        if (header.GetSourceRank() == 0xFFFF)
+                        if (m_protectOffloadResults && header.GetSourceRank() == 0xFFFF)
                         {
                             deviceIndex = std::find(m_devices.begin(), m_devices.end(), device) -
                                           m_devices.begin();
@@ -1186,7 +1241,7 @@ FabricEndpoint::ReceiveFromDevice(Ptr<NetDevice> device, Ptr<const Packet> packe
                         if (packet->PeekPacketTag(attempt)) nackPkt->AddPacketTag(attempt);
 
                         uint32_t deviceIndex = ResolveDeviceIndex(header.GetSourceRank());
-                        if (header.GetSourceRank() == 0xFFFF)
+                        if (m_protectOffloadResults && header.GetSourceRank() == 0xFFFF)
                         {
                             deviceIndex = std::find(m_devices.begin(), m_devices.end(), device) -
                                           m_devices.begin();
@@ -1201,7 +1256,7 @@ FabricEndpoint::ReceiveFromDevice(Ptr<NetDevice> device, Ptr<const Packet> packe
         }
     }
 
-    if (m_llrEnabled && !isProtocolControl && header.GetSourceRank() == 0xFFFF)
+    if (m_protectOffloadResults && m_llrEnabled && !isProtocolControl && header.GetSourceRank() == 0xFFFF)
     {
         SendLlrAckPacket(header, false, device);
     }
@@ -1385,19 +1440,8 @@ FabricEndpoint::ProcessDataPacket(Ptr<Packet> packet, const FabricHeader& header
         {
             NS_LOG_DEBUG("Bypass mode: skipping duplicate seq=" << header.GetSequenceNumber()
                          << " flowKey=" << flowKey);
-            // Still return credit for the retransmitted packet
-            FabricPacketType pktType = header.GetPacketType();
-            if (header.GetSourceRank() != 0xFFFF &&
-                (pktType == FabricPacketType::DATA ||
-                 pktType == FabricPacketType::P2P ||
-                 header.IsCollectivePacket()))
-            {
-                SendCreditPacket(header.GetSourceRank(),
-                                 vcId,
-                                 1,
-                                 header.GetSequenceNumber(),
-                                 header.GetFlowId());
-            }
+            if (m_separateRetryAck) SendLlrAckPacket(header, false);
+            ReturnDataCredit(header);
             return;
         }
         m_bypassDelivered.insert(deliveredKey);
@@ -1410,6 +1454,10 @@ FabricEndpoint::ProcessDataPacket(Ptr<Packet> packet, const FabricHeader& header
         Ptr<ReorderBuffer> rb = GetOrCreateReorderBuffer(vcId, flowId);
         rb->Insert(header.GetSequenceNumber(), packet, header);
         rb->DeliverReadyPackets();
+    }
+    if (m_creditOnArrival)
+    {
+        ReturnDataCredit(header);
     }
 
 }
@@ -1526,7 +1574,7 @@ FabricEndpoint::ProcessNackPacket(Ptr<Packet> packet, const FabricHeader& header
     NS_LOG_INFO("Received NACK for seqNum=" << seqNum << " from rank=" << sourceRank);
 
     LlrAttemptTag tag;
-    uint32_t attempt = packet->PeekPacketTag(tag) ? tag.GetAttempt() : UINT32_MAX;
+    uint32_t attempt = m_filterStaleNacks && packet->PeekPacketTag(tag) ? tag.GetAttempt() : UINT32_MAX;
     if (m_llrEnabled && m_llrManager)
     {
         std::vector<LlrManager::Retransmission> retransmissions;
@@ -1586,7 +1634,7 @@ FabricEndpoint::SendRetransmission(LlrManager::Retransmission retransmission)
 
     packet->RemoveHeader(oldHeader);
     FabricHeader retryHeader;
-    retryHeader.SetPacketType(oldHeader.GetPacketType());
+    retryHeader.SetPacketType(m_retryAsData ? FabricPacketType::DATA : oldHeader.GetPacketType());
     retryHeader.SetFabricType(GetFabricTypeForDest(destRank));
     retryHeader.SetSourceRank(m_rank);
     retryHeader.SetDestRank(destRank);
@@ -1596,8 +1644,11 @@ FabricEndpoint::SendRetransmission(LlrManager::Retransmission retransmission)
     retryHeader.SetSourceMac(m_address);
     retryHeader.SetDestMac(ResolveDestMac(destRank));
     retryHeader.SetPayloadSize(oldHeader.GetPayloadSize());
-    retryHeader.SetEffectiveDataSize(oldHeader.GetEffectiveDataSize());
-    retryHeader.SetProtocol(oldHeader.GetProtocol());
+    if (!m_retryAsData)
+    {
+        retryHeader.SetEffectiveDataSize(oldHeader.GetEffectiveDataSize());
+        retryHeader.SetProtocol(oldHeader.GetProtocol());
+    }
     retryHeader.SetTtl(64);
     packet->AddHeader(retryHeader);
 
@@ -1630,7 +1681,7 @@ FabricEndpoint::ProcessCreditPacket(Ptr<Packet> packet, const FabricHeader& head
     bool newCredit = true;
     bool advanced = false;
     uint32_t nextAck = 0;
-    if (m_llrEnabled && m_llrManager)
+    if (m_llrEnabled && m_llrManager && (m_deduplicateCredits || m_creditAcknowledgesRetry))
     {
         // A retransmission consumes no second credit. Its duplicate ACK must
         // not release a credit belonging to a different outstanding packet.
@@ -1646,7 +1697,7 @@ FabricEndpoint::ProcessCreditPacket(Ptr<Packet> packet, const FabricHeader& head
         }
         nextAck = contiguous;
     }
-    if (newCredit)
+    if (newCredit || !m_deduplicateCredits)
     {
         if (m_flowControlPolicy == FlowControlPolicy::WINDOW)
         {
@@ -1657,7 +1708,7 @@ FabricEndpoint::ProcessCreditPacket(Ptr<Packet> packet, const FabricHeader& head
             m_creditManager->ReturnCredits(vcId, credits);
         }
     }
-    if (m_llrEnabled && m_llrManager)
+    if (m_llrEnabled && m_llrManager && m_creditAcknowledgesRetry)
     {
         if (m_llrManager->GetLlrMode() == LlrMode::SACK)
         {
@@ -1838,6 +1889,23 @@ FabricEndpoint::OnMemoryServiceComplete(uint16_t sourceRank, uint64_t address,
 }
 
 void
+FabricEndpoint::ReturnDataCredit(const FabricHeader& header)
+{
+    FabricPacketType packetType = header.GetPacketType();
+    if ((packetType == FabricPacketType::DATA
+         || packetType == FabricPacketType::P2P
+         || header.IsCollectivePacket())
+        && header.GetSourceRank() != 0xFFFF)
+    {
+        SendCreditPacket(header.GetSourceRank(),
+                         header.GetVirtualChannel(),
+                         1,
+                         header.GetSequenceNumber(),
+                         header.GetFlowId());
+    }
+}
+
+void
 FabricEndpoint::SendCreditPacket(uint16_t destRank, uint8_t vcId, uint16_t count,
                                  uint32_t seqNum, uint16_t flowId)
 {
@@ -1940,7 +2008,7 @@ FabricEndpoint::TrySendQueuedPackets()
 void
 FabricEndpoint::OnPhysicalTransmit(Ptr<const Packet> packet)
 {
-    if (!m_llrEnabled || !m_llrManager) return;
+    if (m_retryBufferOnEnqueue || !m_llrEnabled || !m_llrManager) return;
     auto copy = packet->Copy();
     PppHeader ppp;
     copy->RemoveHeader(ppp);
@@ -1993,13 +2061,22 @@ FabricEndpoint::SendPacketOnDevice(Ptr<Packet> packet, uint32_t deviceIndex,
     {
         FabricHeader hdr;
         packet->PeekHeader(hdr);
-        if (hdr.GetSourceRank() == m_rank &&
-            !hdr.IsControlPacket() && !hdr.IsRetryPacket())
+        bool offload = hdr.GetPacketType() == FabricPacketType::ALLREDUCE ||
+                       hdr.GetPacketType() == FabricPacketType::ALLGATHER;
+        if (hdr.GetSourceRank() == m_rank && !hdr.IsControlPacket() && !hdr.IsRetryPacket() &&
+            (!offload || m_protectOffloadResults || m_bufferOffloadInputs))
         {
             uint64_t key = (static_cast<uint64_t>(hdr.GetDestRank()) << 48) |
                            (static_cast<uint64_t>(hdr.GetFlowId()) << 32) |
                            hdr.GetSequenceNumber();
-            m_llrPending[key] = packet->Copy();
+            if (m_retryBufferOnEnqueue)
+            {
+                m_llrManager->StorePacket(hdr.GetSequenceNumber(), packet, hdr.GetDestRank());
+            }
+            else
+            {
+                m_llrPending[key] = packet->Copy();
+            }
         }
     }
 
@@ -2116,17 +2193,10 @@ FabricEndpoint::OnPacketDelivered(Ptr<Packet> packet, uint32_t seqNum, FabricHea
         m_latencyStatistics->RecordFlowComplete(header.GetFlowId());
     }
 
-    FabricPacketType packetType = header.GetPacketType();
-    if ((packetType == FabricPacketType::DATA
-         || packetType == FabricPacketType::P2P
-         || header.IsCollectivePacket())
-        && header.GetSourceRank() != 0xFFFF)
+    if (m_separateRetryAck) SendLlrAckPacket(header, false);
+    if (!m_creditOnArrival)
     {
-        SendCreditPacket(header.GetSourceRank(),
-                         header.GetVirtualChannel(),
-                         1,
-                         header.GetSequenceNumber(),
-                         header.GetFlowId());
+        ReturnDataCredit(header);
     }
 
     if (!m_receiveCallback.IsNull())
@@ -2206,7 +2276,7 @@ FabricEndpoint::SendBulkWireTransferSize(uint16_t destRank, uint64_t dataSize,
     std::vector<uint32_t> devices = GetPhysicalDevicesForDest(destRank);
     const uint64_t MAX_CHUNK_BYTES = m_bulkChunkSize;
     bool needFragment = (devices.size() > 1) ||
-                        (wireSize > MAX_CHUNK_BYTES);
+                        (wireSize > (m_coalesceBulkFragments ? MAX_CHUNK_BYTES : 500ULL * 1024 * 1024));
 
     if (needFragment)
     {
@@ -2225,16 +2295,33 @@ FabricEndpoint::SendBulkWireTransferSize(uint16_t destRank, uint64_t dataSize,
         // Do not create zero-effective fragments: receivers use zero as the
         // legacy "unspecified" sentinel. Quotient/remainder partitioning
         // conserves both byte counts, including tiny transfers over 18 lanes.
-        uint64_t numChunks = std::min(dataSize, std::max(minChunks, memCapChunks));
-        uint64_t wireChunkSize = wireSize / numChunks;
-        uint64_t dataChunkSize = dataSize / numChunks;
+        uint64_t sprayChunks = (wireSize + m_sprayChunkSize - 1) / m_sprayChunkSize;
+        uint64_t chunks = sprayChunks;
+        if (m_coalesceBulkFragments)
+        {
+            chunks = m_uniformBulkStripes ? std::min(sprayChunks, memCapChunks) : memCapChunks;
+        }
+        uint64_t numChunks = std::max(minChunks, chunks);
+        if (!m_uniformBulkStripes)
+        {
+            numChunks = std::min(dataSize, numChunks);
+        }
+        auto fragmentSize = [this, numChunks](uint64_t bytes, uint64_t index) -> uint32_t {
+            if (m_uniformBulkStripes)
+            {
+                uint64_t stride = (bytes + numChunks - 1) / numChunks;
+                // The fixed-stripe sender emits a full stripe on lanes past
+                // the partial tail, and an empty stripe exactly at the end.
+                uint64_t offset = index * stride;
+                return offset > bytes ? stride : std::min(stride, bytes - offset);
+            }
+            return bytes / numChunks + (index < bytes % numChunks);
+        };
 
         for (uint64_t i = 0; i < numChunks; i++)
         {
-            uint32_t thisWireChunk = static_cast<uint32_t>(
-                wireChunkSize + (i < wireSize % numChunks));
-            uint32_t fragmentDataSize = static_cast<uint32_t>(
-                dataChunkSize + (i < dataSize % numChunks));
+            uint32_t thisWireChunk = fragmentSize(wireSize, i);
+            uint32_t fragmentDataSize = fragmentSize(dataSize, i);
 
             uint64_t seqKey = MakeSeqKey(destRank, vcId, flowId);
             uint32_t seqNum = m_nextSeqNum[seqKey]++;
@@ -2272,12 +2359,9 @@ FabricEndpoint::SendBulkWireTransferSize(uint16_t destRank, uint64_t dataSize,
                 // Queue remaining chunks
                 for (uint64_t j = i + 1; j < numChunks; j++)
                 {
-                    uint32_t remWireChunk = static_cast<uint32_t>(
-                        wireChunkSize + (j < wireSize % numChunks));
-                    uint32_t remFragmentData = static_cast<uint32_t>(
-                        dataChunkSize + (j < dataSize % numChunks));
-                    uint64_t remSeqKey = MakeSeqKey(destRank, vcId, flowId);
-                    uint32_t remSeqNum = m_nextSeqNum[remSeqKey]++;
+                    uint32_t remWireChunk = fragmentSize(wireSize, j);
+                    uint32_t remFragmentData = fragmentSize(dataSize, j);
+                    uint32_t remSeqNum = m_nextSeqNum[seqKey]++;
 
                     Ptr<Packet> remPacket = Create<Packet>(remWireChunk);
                     FabricHeader remHeader;
@@ -2436,6 +2520,10 @@ FabricEndpoint::ProcessProtocolDataPacket(Ptr<Packet> packet, const FabricHeader
             Ptr<ReorderBuffer> rb = GetOrCreateReorderBuffer(vcId, flowId);
             rb->Insert(header.GetSequenceNumber(), dataPacket, header);
             rb->DeliverReadyPackets();
+        }
+        if (m_creditOnArrival)
+        {
+            ReturnDataCredit(header);
         }
 
     }

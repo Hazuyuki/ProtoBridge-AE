@@ -853,7 +853,6 @@ def main() -> int:
         "invocationPlatforms": list(platforms),
         "rawEndpointDelayNs": endpoint_delays,
         "matrixCoverage": coverage,
-        "referencePoints": len(cases),
         "ubAllToAllTopology": "ASTRA analytical and ns-3 use a 1D FullyConnected approximation; the external ns-3-UB reference uses an 8x8 row-column fabric.",
         "htsimBackendTopology": {
             "h200": "generated full-bisection FatTree",

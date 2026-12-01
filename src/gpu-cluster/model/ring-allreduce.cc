@@ -42,6 +42,12 @@ RingAllReduce::GetTypeId()
                                 UintegerValue(0),
                                 MakeUintegerAccessor(&RingAllReduce::m_perStepSwOverheadNs),
                                 MakeUintegerChecker<uint64_t>(0))
+                            .AddAttribute("WaitForIncoming",
+                                "Start each rank's next step after its incoming transfer; "
+                                "when disabled wait for its outgoing transfer",
+                                BooleanValue(true),
+                                MakeBooleanAccessor(&RingAllReduce::m_waitForIncoming),
+                                MakeBooleanChecker())
                             .AddAttribute("UseTransactionModel",
                                 "Use the event-driven protocol transaction model.",
                                 BooleanValue(true),
@@ -242,47 +248,62 @@ RingAllReduce::BuildTransactionGraph()
     const uint16_t invalidGpu = std::numeric_limits<uint16_t>::max();
     const uint32_t invalidStep = std::numeric_limits<uint32_t>::max();
 
-    // A rank's next step consumes its incoming data from the preceding
-    // step. Waiting for that rank's own outgoing send permits invalid early
-    // issue when a different incoming link is delayed or being retried.
-    std::vector<ProtocolTransactionNodeId> incomingWait(m_numGpus, startup);
-    for (uint32_t step = 0; step < m_totalSteps; ++step)
+    auto addTransfer = [&](uint16_t gpu, uint32_t step, ProtocolTransactionNodeId dependency) {
+        ProtocolTransactionRequest request;
+        request.kind = ProtocolTransactionKind::DATA_TRANSFER;
+        request.packetType = FabricPacketType::DATA;
+        request.sourceRank = gpu;
+        request.destinationRank = GetSendTarget(gpu, step);
+        request.flowId = m_flowId + step;
+        request.virtualChannel = 0;
+        request.effectiveBytes = m_segmentSize;
+        request.stageId = step;
+        request.hasProtocolId = true;
+        request.protocolId = m_protocolId;
+        request.label = "gpu-" + std::to_string(gpu) + "-step-" + std::to_string(step);
+        const auto wait = protocolModel->AddTransaction(m_transactionGraph, request, {dependency});
+        if (m_transactionGpuByNode.size() <= wait)
+        {
+            m_transactionGpuByNode.resize(wait + 1, invalidGpu);
+            m_transactionStepByNode.resize(wait + 1, invalidStep);
+        }
+        m_transactionGpuByNode[wait] = m_waitForIncoming ? request.destinationRank : gpu;
+        m_transactionStepByNode[wait] = step;
+        return wait;
+    };
+    auto addStepDelay = [&](uint16_t gpu, ProtocolTransactionNodeId dependency) {
+        return m_transactionGraph.AddDelay(NanoSeconds(GetPerStepSwOverheadNs(m_chunkSize)),
+                                           {dependency}, "gpu-" + std::to_string(gpu) + "-step-delay");
+    };
+    if (m_waitForIncoming)
     {
-        std::vector<ProtocolTransactionNodeId> nextIncoming(m_numGpus);
+        // Each destination becomes ready when its predecessor's data arrives.
+        finalSteps.assign(m_numGpus, startup);
+        for (uint32_t step = 0; step < m_totalSteps; ++step)
+        {
+            std::vector<ProtocolTransactionNodeId> next(m_numGpus);
+            for (uint16_t gpu = 0; gpu < m_numGpus; ++gpu)
+            {
+                auto dependency = step == 0 ? startup : addStepDelay(gpu, finalSteps[gpu]);
+                next[GetSendTarget(gpu, step)] = addTransfer(gpu, step, dependency);
+            }
+            finalSteps.swap(next);
+        }
+    }
+    else
+    {
+        // Each sender advances independently after its previous transfer completes.
         for (uint16_t gpu = 0; gpu < m_numGpus; ++gpu)
         {
-            ProtocolTransactionNodeId dependency = incomingWait[gpu];
-            if (step > 0)
+            auto dependency = startup;
+            for (uint32_t step = 0; step < m_totalSteps; ++step)
             {
-                dependency = m_transactionGraph.AddDelay(
-                    NanoSeconds(GetPerStepSwOverheadNs(m_chunkSize)),
-                    {dependency}, "gpu-" + std::to_string(gpu) + "-step-delay");
+                if (step > 0) dependency = addStepDelay(gpu, dependency);
+                dependency = addTransfer(gpu, step, dependency);
             }
-            ProtocolTransactionRequest request;
-            request.kind = ProtocolTransactionKind::DATA_TRANSFER;
-            request.packetType = FabricPacketType::DATA;
-            request.sourceRank = gpu;
-            request.destinationRank = GetSendTarget(gpu, step);
-            request.flowId = m_flowId + step;
-            request.virtualChannel = 0;
-            request.effectiveBytes = m_segmentSize;
-            request.stageId = step;
-            request.hasProtocolId = true;
-            request.protocolId = m_protocolId;
-            request.label = "gpu-" + std::to_string(gpu) + "-step-" + std::to_string(step);
-            const auto wait = protocolModel->AddTransaction(m_transactionGraph, request, {dependency});
-            if (m_transactionGpuByNode.size() <= wait)
-            {
-                m_transactionGpuByNode.resize(wait + 1, invalidGpu);
-                m_transactionStepByNode.resize(wait + 1, invalidStep);
-            }
-            m_transactionGpuByNode[wait] = request.destinationRank;
-            m_transactionStepByNode[wait] = step;
-            nextIncoming[request.destinationRank] = wait;
+            finalSteps.push_back(dependency);
         }
-        incomingWait = std::move(nextIncoming);
     }
-    finalSteps = incomingWait;
     m_transactionGraph.AddCompletion(finalSteps);
     m_transactionGpuByNode.resize(m_transactionGraph.GetNodeCount(), invalidGpu);
     m_transactionStepByNode.resize(m_transactionGraph.GetNodeCount(), invalidStep);

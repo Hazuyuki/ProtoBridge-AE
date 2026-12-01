@@ -5,6 +5,7 @@
  * bursty packet transfers through an ns-3 switch output.
  */
 
+#include "packet-benchmarks.h"
 #include "ns3/core-module.h"
 #include "ns3/gpu-cluster-module.h"
 #include "ns3/network-module.h"
@@ -186,7 +187,7 @@ RunTransfer(uint64_t rateBps,
 } // namespace
 
 int
-main(int argc, char* argv[])
+RunContentionValidation(int argc, char* argv[])
 {
     (void)argc;
     (void)argv;
@@ -250,3 +251,11 @@ main(int argc, char* argv[])
     }
     return 0;
 }
+
+#ifndef PROTOBRIDGE_EMBED_BENCHMARKS
+int
+main(int argc, char* argv[])
+{
+    return RunContentionValidation(argc, argv);
+}
+#endif

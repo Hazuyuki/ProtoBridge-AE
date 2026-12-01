@@ -2,7 +2,6 @@
   "configuration_recipes": {
     "ring-ar-ll": {
       "canonical": "ring-allreduce-ll",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allreduce",
@@ -20,12 +19,14 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=1",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--useTransactionModel=0"
       ]
     },
     "ring-ar-ll128": {
       "canonical": "ring-allreduce-ll128",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allreduce",
@@ -43,12 +44,14 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=2",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--useTransactionModel=0"
       ]
     },
     "ring-ar-simple": {
       "canonical": "ring-allreduce-simple",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allreduce",
@@ -66,12 +69,14 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=3",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--useTransactionModel=0"
       ]
     },
     "ring-ag-ll": {
       "canonical": "ring-allgather-ll",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allgather",
@@ -89,12 +94,13 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=1",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0"
       ]
     },
     "ring-ag-ll128": {
       "canonical": "ring-allgather-ll128",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allgather",
@@ -112,12 +118,13 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=2",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0"
       ]
     },
     "ring-ag-simple": {
       "canonical": "ring-allgather-simple",
-      "source": "h200-june",
       "args": [
         "--topology=ring",
         "--collective=allgather",
@@ -135,12 +142,13 @@
         "--sprayChunkSize=131072",
         "--forceProtocol=3",
         "--fabricType=1",
-        "--protocolModel=ns3::NcclProtocolModel"
+        "--protocolModel=ns3::NcclProtocolModel",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0"
       ]
     },
     "tree-ar-ll": {
       "canonical": "tree-allreduce-ll",
-      "source": "h200-june",
       "args": [
         "--topology=switched",
         "--collective=allreduce",
@@ -162,12 +170,15 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=80"
+        "--linkDataRate=80",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--ns3::TreeAllReduce::MatchFlowStep=0",
+        "--ns3::FabricEndpoint::CreditOnArrival=1"
       ]
     },
     "tree-ar-ll128": {
       "canonical": "tree-allreduce-ll128",
-      "source": "h200-june",
       "args": [
         "--topology=switched",
         "--collective=allreduce",
@@ -189,12 +200,15 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=100"
+        "--linkDataRate=100",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--ns3::TreeAllReduce::MatchFlowStep=0",
+        "--ns3::FabricEndpoint::CreditOnArrival=1"
       ]
     },
     "tree-ar-simple": {
       "canonical": "tree-allreduce-simple",
-      "source": "h200-june",
       "args": [
         "--topology=switched",
         "--collective=allreduce",
@@ -216,12 +230,15 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=50"
+        "--linkDataRate=50",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1",
+        "--ns3::FabricEndpoint::CoalesceBulkFragments=0",
+        "--ns3::TreeAllReduce::MatchFlowStep=0",
+        "--ns3::FabricEndpoint::CreditOnArrival=1"
       ]
     },
     "ring-a2a-ll": {
       "canonical": "ring-alltoall-ll",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -243,12 +260,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=514"
+        "--linkDataRate=514",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "ring-a2a-ll128": {
       "canonical": "ring-alltoall-ll128",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -270,12 +287,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=272"
+        "--linkDataRate=272",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "ring-a2a-simple": {
       "canonical": "ring-alltoall-simple",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -297,12 +314,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=256"
+        "--linkDataRate=256",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "tree-a2a-ll": {
       "canonical": "tree-alltoall-ll",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -324,12 +341,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=514"
+        "--linkDataRate=514",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "tree-a2a-ll128": {
       "canonical": "tree-alltoall-ll128",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -351,12 +368,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=272"
+        "--linkDataRate=272",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "tree-a2a-simple": {
       "canonical": "tree-alltoall-simple",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -378,12 +395,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=256"
+        "--linkDataRate=256",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnd-a2a-ll": {
       "canonical": "collnetdirect-alltoall-ll",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -405,12 +422,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=514"
+        "--linkDataRate=514",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnd-a2a-ll128": {
       "canonical": "collnetdirect-alltoall-ll128",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -432,12 +449,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=272"
+        "--linkDataRate=272",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnd-a2a-simple": {
       "canonical": "collnetdirect-alltoall-simple",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -459,12 +476,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=256"
+        "--linkDataRate=256",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnc-a2a-ll": {
       "canonical": "collnetchain-alltoall-ll",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -486,12 +503,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=514"
+        "--linkDataRate=514",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnc-a2a-ll128": {
       "canonical": "collnetchain-alltoall-ll128",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -513,12 +530,12 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=272"
+        "--linkDataRate=272",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     },
     "cnc-a2a-simple": {
       "canonical": "collnetchain-alltoall-simple",
-      "source": "h200-frozen",
       "args": [
         "--topology=switched",
         "--collective=alltoall",
@@ -540,18 +557,13 @@
         "--linksPerGpu=18",
         "--switchVoqDepth=10000",
         "--switchArbInterval=100",
-        "--linkDataRate=256"
+        "--linkDataRate=256",
+        "--ns3::FabricEndpoint::UniformBulkStripes=1"
       ]
     }
   },
   "source_run_table_sha256": {
-    "h200-june": "398f33bedebdeaf21e862b71a42564ef193ac1cf95e0c9126fe472857a6a2ec7",
-    "h200-frozen": "a1ec4deb7b776226f8ba75d1b5c5144bb17c3a1b16d547cc1e677b161fc4d0ef"
-  },
-  "collective_source": {
-    "commit": "5966eb1fcf95701d1994c0dfd23648d76bd916e7",
-    "overlay": "collectives-5966eb1f.tar.gz",
-    "sha256": "e9afb84e623d53862f2e10a6d35d9b3d5385273a21959b189bafb29795e4b1c0",
-    "base_sha256": "e12da38b38d69a7de973a1be2a11e2ca9abe7c688566feb4130c4b431d4baf0f"
+    "allreduce_and_allgather": "398f33bedebdeaf21e862b71a42564ef193ac1cf95e0c9126fe472857a6a2ec7",
+    "alltoall": "a1ec4deb7b776226f8ba75d1b5c5144bb17c3a1b16d547cc1e677b161fc4d0ef"
   }
 }

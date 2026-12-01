@@ -38,8 +38,7 @@ def options(number, description, *, workers=None, packet_inputs=False):
             parser.error("Incomplete packet acquisition or inconsistent seed counts. Run surrogate_packets.py.")
     args.dest.mkdir(parents=True, exist_ok=True)
     # Set these before importing numerical libraries or launching model fits.
-    os.environ.update(MPLBACKEND="Agg", MPLCONFIGDIR=str(args.output / "cache/matplotlib"),
-                      OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1")
+    os.environ.update(OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1", MKL_NUM_THREADS="1")
     return args
 
 

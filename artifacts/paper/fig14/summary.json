@@ -1,9 +1,3 @@
 {
-  "one_million_context_feasible": {
-    "deepseek-v3": 519944,
-    "glm-5.2": 493115,
-    "qwen3-235b": 287172
-  },
-  "optimized_points": 5945,
-  "frontier_points": 30
+  "feasible_coverage_sha256": "7a9442f99d8f68d61efa2123309fb069eca77af5d8573dbfc0d493dc9f44c466"
 }

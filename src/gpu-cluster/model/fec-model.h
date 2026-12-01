@@ -173,6 +173,7 @@ class FecModel : public Object
     uint32_t m_n;              ///< Total codeword length (symbols)
     uint32_t m_k;              ///< Data symbols per codeword
     uint32_t m_t;              ///< Error correction capability (symbols)
+    uint32_t m_packingBits;    ///< Bits per symbol used for packet sizing
     Time m_encodeLatency;      ///< Encode latency per codeword
     Time m_decodeLatency;      ///< Decode latency per codeword
     bool m_enabled;            ///< Whether FEC is enabled

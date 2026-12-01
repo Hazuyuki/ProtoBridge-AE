@@ -1,4 +1,4 @@
-"""Read the packet observations and evaluate the two analytical models used in the paper plots."""
+"""Read packet measurements and evaluate the latency models used by the figure experiments."""
 import csv
 import re
 
@@ -41,11 +41,11 @@ def load_configs(allreduce, alltoall):
                         'surrogate_us': pred, 'repeats': int(r.get('repeats', 3)),
                         'startup_us': 15.0})
     for c in configs:
-        if c['algo'] == 'ring':
-            bw, wire = 170.0, c['data_size'] * (c['num_gpus'] - 1) / c['num_gpus']
-        elif c['algo'] == 'cnd':
-            bw, wire = 850.0, c['data_size'] * (c['num_gpus'] - 1) / c['num_gpus']
-        else:
-            bw, wire = 850.0, c['data_size']
-        c['lbw_us'] = 15.0 + wire / (bw / 8.0 * 1000.0)
+        c['lbw_us'] = latency_bandwidth_us(c['data_size'], c['num_gpus'], c['algo'])
     return configs
+
+
+def latency_bandwidth_us(size, num_gpus, algo):
+    bandwidth = 170.0 if algo == 'ring' else 850.0
+    wire = size * (num_gpus - 1) / num_gpus if algo in ('ring', 'cnd') else size
+    return 15.0 + wire / (bandwidth / 8.0 * 1000.0)

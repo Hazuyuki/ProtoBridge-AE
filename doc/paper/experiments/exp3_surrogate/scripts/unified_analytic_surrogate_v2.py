@@ -142,7 +142,7 @@ def post_fec_ber(ber: float) -> float:
     """Equivalent residual bit rate for a CHUNK-byte packet, PDF Eq. (6).
 
     Each data symbol holds 10 bits; a codeword holds 10*K data bits. This
-    conversion is used only by this historical four-algorithm approximation.
+    conversion is used only by the four-algorithm approximation.
     """
     p_bad_cw = codeword_failure_probability(ber)
     if p_bad_cw <= 0:

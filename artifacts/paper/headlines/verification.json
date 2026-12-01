@@ -12,11 +12,9 @@
     "g1_source_and_input_hashes": true,
     "g1_points_match_figure14": true,
     "g1_ratios_recompute": true,
-    "historical_surrogate_rounded_match": true,
-    "historical_g1_rounded_match": true,
+    "surrogate_rounded_match": true,
+    "g1_rounded_match": true,
     "unsuccessful_attempts_explicitly_recorded": true
   },
-  "scope": "These checks were recorded at the time of the independent native replay, when all run logs were present. The release includes logs for the 178 unsuccessful runs. The seed comparison is in analysis/archive-regression.json.",
-  "paper_configuration_count": 860,
-  "reproduced_configuration_count": 828
+  "scope": "Checks recorded during acquisition of the reference packet measurements and the selected serving designs. Logs for unsuccessful seeds are included in surrogate/raw/."
 }

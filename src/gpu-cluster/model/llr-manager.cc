@@ -10,6 +10,7 @@
 #include "ns3/log.h"
 #include "ns3/simulator.h"
 #include "ns3/uinteger.h"
+#include "ns3/boolean.h"
 #include "ns3/enum.h"
 
 #include <algorithm>
@@ -48,13 +49,15 @@ LlrManager::GetTypeId()
                           LlrMode::GO_BACK_N, "ns3::LlrMode::GO_BACK_N",
                           LlrMode::SACK, "ns3::LlrMode::SACK"))
         .AddAttribute("MaxBufferSize",
-                      "Maximum retry buffer entries (0 = unlimited). Bounds memory; "
-                      "evicted fast copies are reconstructed from the backing source "
-                      "when needed. 8192 covers normal "
-                      "credit-window depth with retransmission headroom.",
+                      "Maximum number of packets held in the retry buffer (0 = unlimited).",
                       UintegerValue(8192),
                       MakeUintegerAccessor(&LlrManager::m_maxBufferSize),
                       MakeUintegerChecker<uint32_t>())
+        .AddAttribute("RetainEvictedSource",
+                      "Keep the source payload available for retransmission after retry-buffer eviction",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&LlrManager::m_retainEvictedSource),
+                      MakeBooleanChecker())
         .AddAttribute("SourceReloadBandwidth",
                       "Bandwidth in bytes/s for reconstructing an evicted packet "
                       "from its backing source (0 = unlimited)",
@@ -157,8 +160,8 @@ LlrManager::StorePacket(uint32_t seqNum, Ptr<Packet> packet, uint16_t destRank)
     uint16_t flowId = hdr.GetFlowId();
     RetryKey key = MakeRetryKey(seqNum, destRank, flowId);
 
-    // The finite retry buffer stores a fast packet copy. The source store
-    // represents the original payload in GPU memory and is retained until ACK.
+    // Track the outstanding packet separately from its retry-buffer copy.
+    // RetainEvictedSource determines whether it can be reloaded after eviction.
     auto sourceIt = m_sourceStore.find(key);
     if (sourceIt == m_sourceStore.end())
     {
@@ -172,6 +175,10 @@ LlrManager::StorePacket(uint32_t seqNum, Ptr<Packet> packet, uint16_t destRank)
     {
         sourceIt->second.packet = packet->Copy();
         sourceIt->second.destRank = destRank;
+        if (!m_retainEvictedSource)
+        {
+            sourceIt->second.retryCount = 0;
+        }
     }
 
     // Remove any existing entry with the same composite key
@@ -190,7 +197,10 @@ LlrManager::StorePacket(uint32_t seqNum, Ptr<Packet> packet, uint16_t destRank)
     {
         if (m_overflowPolicy == LlrOverflowPolicy::DROP_NEWEST)
         {
-            // Refuse the fast copy; the source record remains reconstructable.
+            if (!m_retainEvictedSource)
+            {
+                m_sourceStore.erase(key);
+            }
             m_overflowTrace(seqNum, m_retryBuffer.size());
             m_overflowCount++;
             NS_LOG_DEBUG("Retry buffer full (DROP_NEWEST), refusing seqNum " << seqNum);
@@ -708,17 +718,15 @@ LlrManager::EnforceBufferLimit()
             if (it != m_retryBuffer.end())
             {
                 uint32_t evictedSeq = it->first & 0xFFFFFFFF;
-                // Eviction drops the retry-buffer entry — the packet itself
-                // is already on the wire and may still arrive successfully.
-                // Do NOT fire PermanentLossCallback: that would tell the
-                // receiver to skip a packet that is still in flight,
-                // corrupting the collective. If the packet IS subsequently
-                // lost and a retry request arrives, the sender reconstructs
-                // it from the backing source and pays the configured reload
-                // delay.
+                // The in-flight packet can still arrive after eviction. A later
+                // retry can reload it when the sender retains a source copy.
                 if (!it->second.timeoutEvent.IsExpired())
                 {
                     Simulator::Cancel(it->second.timeoutEvent);
+                }
+                if (!m_retainEvictedSource)
+                {
+                    m_sourceStore.erase(it->first);
                 }
                 m_overflowTrace(evictedSeq, m_retryBuffer.size());
                 m_overflowCount++;

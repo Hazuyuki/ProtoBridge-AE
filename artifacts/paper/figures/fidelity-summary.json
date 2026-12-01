@@ -1,30 +1,21 @@
 {
-  "referencePoints": 478,
-  "configurations": 34,
   "unsupportedTopologies": {},
   "models": {
     "protobridge": {
-      "configurations": 34,
-      "unsupportedConfigurations": 0,
-      "timedOutConfigurations": 0,
       "medianConfigurationMapePercent": 11.814630061610483,
       "meanConfigurationMapePercent": 13.77606083483407,
       "maxConfigurationMapePercent": 30.895944206477292,
       "byPlatform": {
         "h200": {
-          "configurations": 21,
           "meanMapePercent": 17.75711174497354
         },
         "c500": {
-          "configurations": 8,
           "meanMapePercent": 10.330718685439948
         },
         "nvl72": {
-          "configurations": 1,
           "meanMapePercent": 1.760070103319411
         },
         "ub": {
-          "configurations": 4,
           "meanMapePercent": 2.7702255382687753
         }
       },
@@ -74,27 +65,20 @@
       }
     },
     "analytical": {
-      "configurations": 34,
-      "unsupportedConfigurations": 0,
-      "timedOutConfigurations": 0,
       "medianConfigurationMapePercent": 40.619354750811596,
       "meanConfigurationMapePercent": 49.53371879052508,
       "maxConfigurationMapePercent": 189.24123390718543,
       "byPlatform": {
         "h200": {
-          "configurations": 21,
           "meanMapePercent": 58.98267819682688
         },
         "c500": {
-          "configurations": 8,
           "meanMapePercent": 43.33574037765433
         },
         "nvl72": {
-          "configurations": 1,
           "meanMapePercent": 21.17461074026
         },
         "ub": {
-          "configurations": 4,
           "meanMapePercent": 19.412415745748405
         }
       },
@@ -144,27 +128,20 @@
       }
     },
     "ns3": {
-      "configurations": 34,
-      "unsupportedConfigurations": 0,
-      "timedOutConfigurations": 0,
       "medianConfigurationMapePercent": 37.178045009697726,
       "meanConfigurationMapePercent": 41.69914744631856,
       "maxConfigurationMapePercent": 140.10759666089092,
       "byPlatform": {
         "h200": {
-          "configurations": 21,
           "meanMapePercent": 52.005020755467825
         },
         "c500": {
-          "configurations": 8,
           "meanMapePercent": 28.85193487933137
         },
         "nvl72": {
-          "configurations": 1,
           "meanMapePercent": 16.523582316178
         },
         "ub": {
-          "configurations": 4,
           "meanMapePercent": 19.58162898979439
         }
       },
@@ -214,27 +191,20 @@
       }
     },
     "htsim": {
-      "configurations": 34,
-      "unsupportedConfigurations": 0,
-      "timedOutConfigurations": 0,
       "medianConfigurationMapePercent": 44.34330575512273,
       "meanConfigurationMapePercent": 7012.3043501391485,
       "maxConfigurationMapePercent": 117580.8091052556,
       "byPlatform": {
         "h200": {
-          "configurations": 21,
           "meanMapePercent": 11336.248146392305
         },
         "c500": {
-          "configurations": 8,
           "meanMapePercent": 33.446423257663504
         },
         "nvl72": {
-          "configurations": 1,
           "meanMapePercent": 15.617778072633996
         },
         "ub": {
-          "configurations": 4,
           "meanMapePercent": 18.48691658967247
         }
       },

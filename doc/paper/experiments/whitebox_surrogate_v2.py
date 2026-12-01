@@ -8,7 +8,7 @@ The H200 profile uses three schedule-throughput quantities and two
 schedule-specific credit-window quantities. This is the same profile budget as
 the previous link-bandwidth, switch-efficiency, credit-batch formulation.
 
-Key derivations (see WHITEBOX_SURROGATE.md for the complete equations):
+Mechanisms modeled here:
 
 1. Credit pressure:
    Phi_credit = max(1, C_bdp,a / C)
@@ -655,7 +655,7 @@ class TheoryDerivedSurrogate:
                     fec_n, fec_k, fec_t, retry_mode,
                     optical_fraction, optical_hops)
             else:
-                T_gbn_legacy = self._gbn_cascade(
+                T_gbn_cascade = self._gbn_cascade(
                     T_step, steps, data_bytes, num_gpus, algo, credits,
                     effective_ber, llr_enabled, retry_mode,
                     retry_buffer_entries)
@@ -667,7 +667,7 @@ class TheoryDerivedSurrogate:
                 bdp = self._bdp(num_gpus, algo)
                 window = credits if bdp == float('inf') else min(credits, bdp)
                 gbn_floor = sack_floor * (1.0 + 1.0 / max(window, 1.0))
-                T_gbn = max(T_gbn_legacy, gbn_floor)
+                T_gbn = max(T_gbn_cascade, gbn_floor)
             T_reload = self._source_reload_penalty(
                 data_bytes, num_gpus, algo, credits, effective_ber, llr_enabled,
                 retry_mode, retry_buffer_entries)

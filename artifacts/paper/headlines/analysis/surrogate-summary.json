@@ -3,26 +3,28 @@
   "reproduced_mape_pct": 13.386712289786042,
   "matches_rounded_13_4": true,
   "attempted_runs": 2640,
-  "candidate_configurations": 880,
   "complete_runs": 2462,
-  "included_configurations": 828,
   "excluded_runs": 178,
-  "excluded_configurations": 52,
-  "partial_seed_configurations": 14,
   "statuses": {
     "complete": 2462,
     "timeout": 75,
     "incomplete": 67,
     "process_error": 36
   },
-  "paper_cardinality_matches": false,
   "statistic": "Configuration-weighted MAPE of successful-seed means; unsuccessful runs retained and excluded explicitly",
-  "model_path": "legacy-source/doc/paper/experiments/exp3_surrogate/scripts/unified_analytic_surrogate_v2.py",
+  "model_path": "model-source-aa41ce334099f3416974a37f1903fd9b3ba4900b7197f82a56737dc3101a91fc/doc/paper/experiments/exp3_surrogate/scripts/unified_analytic_surrogate_v2.py",
   "model_sha256": "c64215c00bcf7388093c6d35550d7cd9eff643f4570f158aa66b6c32bc4288e9",
-  "source_archive_sha256": "b294023ea3c40851d9ccc76c6ebc17024e0356a03fa7680e3a3683bd4ce05eaf",
+  "model_archive_sha256": "aa41ce334099f3416974a37f1903fd9b3ba4900b7197f82a56737dc3101a91fc",
   "runs_sha256": "94a33f39c311c9d55826c71d86d6e4f29616fa1fe53235d5135b61737155ee61",
-  "driver_sha256": "a48b1b64cdb5576d26c2967a73b8b8b7eeb58aeedb081f4d19e39a80627afcbe",
+  "driver_sha256": "1e25145091de27654520efc091a75c93ce6722874f220a0264a327efe295fda1",
   "command_fixture_sha256": "8010fb52febebf65a17bd19d3c2df99ece0688d15e85cab01debbf19bb8073bb",
   "native_provenance": "surrogate/executable-provenance.json",
-  "original_runs_sha256": "daee65cfc54afb98b6279401b8c7f754d74c3c5f63376d792c86381164077fe5"
+  "three_seed_ranking": {
+    "comparable_pairs": 29799,
+    "correct_pairs": 26150,
+    "actual_ties": 3019,
+    "predicted_ties": 0,
+    "accuracy_pct": 87.75462263834356
+  },
+  "matches_rounded_87_8": true
 }

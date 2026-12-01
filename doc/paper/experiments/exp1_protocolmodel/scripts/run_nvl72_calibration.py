@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import re
 import subprocess
@@ -19,7 +20,7 @@ DEFAULT_CACHE = (
     ROOT / "src/gpu-cluster/configs/results/nvl72-coreweave-calibration/runs.json"
 )
 DEFAULT_BINARY = ROOT / "build/scratch/ns3.47-gpu-cluster-sim-default"
-SOURCE_REPO = ROOT / "external/coreweave-nccl-tests"
+REFERENCE_DIGEST = "93b6a9a9dcff54de518d549daa20b4f60f07a4d757d2d422aeca44229143c5bf"
 SOURCE_COMMIT = "5df7d3a3b35458c4663fb457edd79ab5c3962644"
 SIM_TIME_RE = re.compile(r"^simTimeNs=(\d+)$", re.MULTILINE)
 
@@ -37,13 +38,17 @@ def write_csv(path: Path, rows: list[dict[str, object]]) -> None:
         writer.writerows(rows)
 
 
-def verify_source() -> str:
-    commit = subprocess.check_output(
-        ["git", "-C", str(SOURCE_REPO), "rev-parse", "HEAD"], text=True
-    ).strip()
-    if commit != SOURCE_COMMIT:
-        raise ValueError(f"CoreWeave source commit is {commit}, expected {SOURCE_COMMIT}")
-    return commit
+def verify_source(reference: Path = DEFAULT_REFERENCE) -> str:
+    if reference.resolve() == DEFAULT_REFERENCE:
+        if hashlib.sha256(reference.read_bytes()).hexdigest() != REFERENCE_DIGEST:
+            raise ValueError(f"NVL72 reference checksum mismatch: {reference}")
+        return SOURCE_COMMIT
+    # An alternate table may omit its source revision. Preserve that distinction
+    # in the output metadata.
+    commits = {row.get("source_commit", "") for row in read_csv(reference)}
+    if len(commits) != 1:
+        raise ValueError(f"Expected one source revision in {reference}")
+    return commits.pop()
 
 
 def load_cache(path: Path) -> dict[str, int]:
@@ -149,7 +154,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    source_commit = verify_source()
+    source_commit = verify_source(args.reference)
     reference = read_csv(args.reference)
     if len(reference) != 5:
         raise ValueError(f"expected five NVL72 points, found {len(reference)}")

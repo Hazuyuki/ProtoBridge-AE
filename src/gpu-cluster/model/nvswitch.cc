@@ -31,6 +31,17 @@ NvSwitch::GetTypeId()
         .SetParent<FabricSwitch>()
         .SetGroupName("GpuCluster")
         .AddConstructor<NvSwitch>()
+        .AddAttribute("ReliableVoqFeedback",
+                      "Admit feedback past a full output queue and NACK rejected data; "
+                      "when disabled all traffic shares the queue depth and tail-drop policy",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&NvSwitch::m_reliableVoqFeedback),
+                      MakeBooleanChecker())
+        .AddAttribute("ProtectOffloadResults",
+                      "Apply the link encoder and switch retry buffer to collective offload results",
+                      BooleanValue(true),
+                      MakeBooleanAccessor(&NvSwitch::m_protectOffloadResults),
+                      MakeBooleanChecker())
         .AddAttribute("VoqDepth",
                       "Maximum number of packets in each VOQ",
                       UintegerValue(64),
@@ -601,23 +612,22 @@ NvSwitch::EnqueueToVoq(uint32_t outPort, const VoqEntry& entry)
         NS_FATAL_ERROR("Invalid output port " << outPort << " >= " << m_voqs.size());
     }
 
-    FabricHeader header;
-    bool hasHeader = entry.packet->PeekHeader(header);
-    bool control = hasHeader && (header.IsControlPacket() || header.IsRetryPacket());
-    if (m_voqs[outPort].size() >= m_voqDepth && !control)
+    if (m_voqs[outPort].size() >= m_voqDepth)
     {
-        NS_LOG_WARN("VOQ for port " << outPort << " is full, requesting retry");
-        if (m_llrEnabled && hasHeader)
-            SendNack(entry.packet, header, entry.inPort);
-        m_dropTrace(entry.packet);
-        m_droppedPackets++;
-        return;
+        FabricHeader header;
+        bool hasHeader = m_reliableVoqFeedback && entry.packet->PeekHeader(header);
+        bool feedback = hasHeader && (header.IsControlPacket() || header.IsRetryPacket());
+        if (!feedback)
+        {
+            if (m_llrEnabled && hasHeader)
+            {
+                SendNack(entry.packet, header, entry.inPort);
+            }
+            m_dropTrace(entry.packet);
+            m_droppedPackets++;
+            return;
+        }
     }
-
-    // Control uses the reliable feedback lane. Its admission cannot depend on
-    // space becoming available through the very ACK/NACK being held here.
-    NS_ASSERT_MSG(control || m_voqs[outPort].size() < m_voqDepth,
-                  "Data exceeded the configured VOQ depth");
 
     // For non-blocking switch with egress serialization:
     // If VOQ is empty and output port is free, forward immediately with
@@ -820,6 +830,7 @@ NvSwitch::GetLlrManager() const
 bool
 NvSwitch::AcceptOffload(const FabricHeader& header, uint32_t inPort)
 {
+    if (!m_protectOffloadResults) return true;
     if (m_llrEnabled)
     {
         FabricHeader ack;
@@ -841,6 +852,11 @@ NvSwitch::AcceptOffload(const FabricHeader& header, uint32_t inPort)
 void
 NvSwitch::SendOffloadResult(Ptr<Packet> packet, uint32_t outPort, bool retry)
 {
+    if (!m_protectOffloadResults)
+    {
+        FabricLinkSender::Send(m_ports[outPort], packet, Mac48Address::GetBroadcast());
+        return;
+    }
     FabricHeader header;
     packet->PeekHeader(header);
     if (m_llrEnabled)
@@ -881,7 +897,7 @@ NvSwitch::SendOffloadResult(Ptr<Packet> packet, uint32_t outPort, bool retry)
 bool
 NvSwitch::ProcessOffloadControl(Ptr<const Packet> packet, const FabricHeader& header)
 {
-    if (!m_llrEnabled || header.GetDestRank() != 0xFFFF ||
+    if (!m_protectOffloadResults || !m_llrEnabled || header.GetDestRank() != 0xFFFF ||
         (header.GetPacketType() != FabricPacketType::ACK &&
          header.GetPacketType() != FabricPacketType::NACK))
     {

@@ -115,8 +115,8 @@ class LlrManager : public Object
      * @param seqNum Packet sequence number
      * @param packet The packet to store
      * @param destRank Destination rank
-     * @return True if retained in the retry buffer. False means the source
-     *         record remains available but retransmission requires a reload.
+     * @return True if the packet was stored in the retry buffer. On refusal,
+     *         RetainEvictedSource determines whether the source keeps a copy.
      */
     bool StorePacket(uint32_t seqNum, Ptr<Packet> packet, uint16_t destRank);
 
@@ -272,6 +272,7 @@ class LlrManager : public Object
     LlrMode m_llrMode;
     uint32_t m_maxBufferSize;        ///< 0 = unlimited
     LlrOverflowPolicy m_overflowPolicy;
+    bool m_retainEvictedSource = true;
     TimeoutCallback m_timeoutCallback;
     PermanentLossCallback m_permanentLossCallback;
     uint32_t m_peakBufferSize;

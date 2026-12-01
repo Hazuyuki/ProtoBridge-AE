@@ -8,6 +8,7 @@
  * Output format: machine-parseable RESULT_START/RESULT_END block
  */
 
+#include "packet-benchmarks.h"
 #include "ns3/core-module.h"
 #include "ns3/node-list.h"
 #include "ns3/gpu-cluster-helper.h"
@@ -848,6 +849,23 @@ static std::vector<TracePhaseInfo> ParseTracePhases(const std::string& filePath)
 int
 main(int argc, char* argv[])
 {
+    if (argc > 1)
+    {
+        const std::string subcommand = argv[1];
+        if (subcommand == "validate-contention")
+        {
+            return RunContentionValidation(argc - 1, argv + 1);
+        }
+        if (subcommand == "validate-mechanisms")
+        {
+            return RunMechanismValidation(argc - 1, argv + 1);
+        }
+        if (subcommand == "validate-joint-mechanisms")
+        {
+            return RunJointMechanismValidation(argc - 1, argv + 1);
+        }
+    }
+
     std::string topology = "ring";
     std::string collective = "allreduce";
     std::string algorithm = "ring";
@@ -904,6 +922,7 @@ main(int argc, char* argv[])
     uint32_t railCoreSwitches = 0;
     uint32_t bulkChunkSize = 8 * 1024 * 1024;
     bool useTransactionModel = true;
+    bool sharedEndpointErrorModel = false;
     std::string fecScope = "all";
     uint64_t llrReloadBandwidthGBps = 4800;
     uint64_t llrReloadLatencyNs = 300;
@@ -921,7 +940,7 @@ main(int argc, char* argv[])
     uint32_t rackCols = 8;
     uint32_t numRacks = 1;
     uint32_t numSpineSwitchesUb = 0;
-    // Phase A.4: new topology parameters
+    // Topology parameters
     uint32_t dflyGroups = 4;
     uint32_t dflyRoutersPerGroup = 2;
     uint32_t multiPlaneCount = 4;
@@ -931,7 +950,7 @@ main(int argc, char* argv[])
     uint64_t memNodeBandwidthGbps = 0;  // pool node aggregate fabric link rate (0=use GPU link rate)
     bool llrEnabled = false;
     uint64_t vcCreditsBytes = 104857600;
-    uint64_t vcBufferSizeBytes = 0;   // Phase A.2: credits = vcBufferSizeBytes / sprayChunkSize
+    uint64_t vcBufferSizeBytes = 0;   // credits = vcBufferSizeBytes / sprayChunkSize
     uint32_t sprayChunkSize = 131072;
     uint32_t numLanes = 1;
     uint32_t switchVoqDepth = 10000;
@@ -965,7 +984,7 @@ main(int argc, char* argv[])
     std::string llrModeStr = "gobackn";  // gobackn/sack
     uint32_t llrRetryLimit = UINT32_MAX;  // unlimited retries — real NVLink retries until success
     uint32_t llrBufferSize = 1000;
-    uint64_t llrBufferSizeBytes = 0;  // Phase A.2: packets = llrBufferSizeBytes / sprayChunkSize
+    uint64_t llrBufferSizeBytes = 0;  // packets = llrBufferSizeBytes / sprayChunkSize
     std::string llrOverflowPolicyStr = "dropoldest";  // dropoldest/dropnewest
     uint64_t llrRetryTimeoutNs = 0;
 
@@ -1196,6 +1215,8 @@ main(int argc, char* argv[])
     cmd.AddValue("concurrentMemColl", "Run memory and collective concurrently in trace mode (0=sequential, 1=concurrent)", concurrentMemColl);
     std::string stepTraceFile = "";
     cmd.AddValue("stepTraceFile", "Path to write per-step completion CSV (gpu,step,startNs,completeNs,delayNs)", stepTraceFile);
+    cmd.AddValue("sharedEndpointErrorModel", "Use a common link-error model and RNG for endpoint receives",
+                 sharedEndpointErrorModel);
     cmd.AddValue("useTransactionModel", "Execute Ring/SHARP AllReduce through packet-driven transaction graphs", useTransactionModel);
     cmd.AddValue("fecScope", "FEC scope: all/optical", fecScope);
     cmd.AddValue("llrReloadBandwidth", "Source reload bandwidth in GB/s", llrReloadBandwidthGBps);
@@ -1205,7 +1226,7 @@ main(int argc, char* argv[])
     Config::SetDefault("ns3::RingAllReduce::UseTransactionModel", BooleanValue(useTransactionModel));
     Config::SetDefault("ns3::SharpAllReduce::UseTransactionModel", BooleanValue(useTransactionModel));
 
-    // Phase A.2: derive effective VC credit count and LLR buffer packet count
+    // Derive effective VC credit count and LLR buffer packet count
     // from byte-based flags when set. credits = buffer_size / chunk_size.
     uint32_t effectiveVcCredits = static_cast<uint32_t>(vcCreditsBytes);
     if (vcBufferSizeBytes > 0 && sprayChunkSize > 0)
@@ -1568,7 +1589,7 @@ main(int argc, char* argv[])
             || topology == "multiplane" || topology == "railfattree"))
         {
             topoHelper.SetLinkDegradationModel(degradation);
-            // Per-tier BER overrides (Phase A.1). When set (>0), Build* functions
+            // Per-tier BER overrides. When set (>0), Build* functions
             // pick the BER for each channel based on its link class and medium.
             topoHelper.SetBerTiers(berIntraNodeElectrical,
                                    berIntraRackElectrical,
@@ -1933,11 +1954,17 @@ main(int argc, char* argv[])
     {
         for (auto& ep : endpoints)
         {
-            if (!ep->GetLinkDegradationModel()) ep->SetLinkDegradationModel(degradation);
+            if (sharedEndpointErrorModel || !ep->GetLinkDegradationModel())
+            {
+                ep->SetLinkDegradationModel(degradation);
+            }
         }
         for (auto& ep : memoryEndpoints)
         {
-            if (!ep->GetLinkDegradationModel()) ep->SetLinkDegradationModel(degradation);
+            if (sharedEndpointErrorModel || !ep->GetLinkDegradationModel())
+            {
+                ep->SetLinkDegradationModel(degradation);
+            }
         }
     }
 
@@ -2876,6 +2903,7 @@ main(int argc, char* argv[])
     uint64_t retrySourceServiceNs = 0;
     std::vector<Ptr<FabricEndpoint>> retryEndpoints(endpoints);
     retryEndpoints.insert(retryEndpoints.end(), memoryEndpoints.begin(), memoryEndpoints.end());
+    uint64_t switchTxPackets = 0;
     std::vector<Ptr<LlrManager>> retryManagers;
     for (const auto& ep : retryEndpoints) retryManagers.push_back(ep->GetLlrManager());
     for (auto it = NodeList::Begin(); it != NodeList::End(); ++it)
@@ -2883,9 +2911,14 @@ main(int argc, char* argv[])
         for (uint32_t i = 0; i < (*it)->GetNDevices(); ++i)
         {
             auto sw = DynamicCast<NvSwitch>((*it)->GetDevice(i));
-            if (sw) retryManagers.push_back(sw->GetLlrManager());
+            if (sw)
+            {
+                switchTxPackets += sw->GetTxPackets();
+                retryManagers.push_back(sw->GetLlrManager());
+            }
         }
     }
+    std::cout << "switchTxPackets=" << switchTxPackets << std::endl;
     for (const auto& llr : retryManagers)
     {
         if (!llr) continue;

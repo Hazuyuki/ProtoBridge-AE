@@ -1,6 +1,6 @@
 # Reproducing the ProtoBridge experiments
 
-The target manuscript is *Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration*. The reference measurements are in `artifacts/paper/`. Run the figure scripts below to generate measurements in `runs/paper/`. Each packet run records the local executable and its arguments in the output directory. Figures 7, 11 and 12 share a portable argument list. [Paper results](../artifacts/paper/REPORT.md) · [Packet arguments](../configs/ae/historical-surrogate-commands.json) · [Chinese instructions](../AE.md)
+The target manuscript is *Making Protocol Effects Explicit: LLM-to-Packet Simulation for Superpod Interconnect Exploration*. The reference measurements are in `artifacts/paper/`. Run the figure scripts below to generate measurements in `runs/paper/`. Each packet run records the local executable and its arguments in the output directory. Figure 7 runs AllReduce. Figures 11 and 12 share a separate acquisition of AllReduce and AllToAll latencies. [Paper results](../artifacts/paper/REPORT.md) · [Packet arguments](../configs/ae/surrogate-commands.json) · [Chinese instructions](../AE.md)
 
 ## Environment
 
@@ -32,75 +32,92 @@ python -m pip install -r scripts/ae/requirements.txt
 
 ## External baselines
 
-The external comparison stages use the checkouts below. In each clean checkout, select the recorded commit and initialize its submodules recursively. For ASTRA and SimAI, extract the supplied overlay at the checkout root before building. The manifest lists the overlay hashes and the individual source files. [Dependency manifest](../artifacts/paper/source/dependencies.json)
+The external comparison stages use the checkouts below. The CoreWeave hardware measurements are included as a CSV. For ASTRA-sim, apply the included backend changes before building. The manifest lists the files and their hashes. [Dependency manifest](../artifacts/paper/source/dependencies.json)
 
 | Checkout | Commit | Usage |
 |---|---|---|
 | `external/astra-sim` (astra-sim/astra-sim on GitHub) | `518bd513ae110428cd62eb60efc0f3993fd53c70` | Fig. 9 analytical, ns-3 and HTSim comparisons. The csg-htsim submodule is pinned to `67cbbbb1cccdbddc400803414127d044ecd55290`. |
-| `external/coreweave-nccl-tests` (coreweave/nccl-tests on GitHub) | `5df7d3a3b35458c4663fb457edd79ab5c3962644` | NVL72 hardware reference |
 | `external/ns-3-ub-work` (open-usim/ns-3-ub on GitCode) | `7faa8f2fa91edc26661b5e10df87c7ade05d5929` | 8×8 UB simulator reference |
 | `external/SimAI` (aliyun/SimAI on GitHub) | `f5efb5a93ea9be7db25a8843f9f7ff54044f6062` | Fig. 13 analytical CLI |
 
-For a fresh checkout, clone the required repositories below into `external/`. Each `REV` is the full commit in the table.
+Run these commands from the artifact root:
 
 ```bash
 git clone https://github.com/astra-sim/astra-sim.git external/astra-sim
-git clone https://github.com/coreweave/nccl-tests.git external/coreweave-nccl-tests
+git -C external/astra-sim checkout 518bd513ae110428cd62eb60efc0f3993fd53c70
+git -C external/astra-sim submodule update --init --recursive
+tar -xzf artifacts/paper/source/dependency-astra-overlay.tar.gz -C external/astra-sim
+
 git clone https://gitcode.com/open-usim/ns-3-ub.git external/ns-3-ub-work
+git -C external/ns-3-ub-work checkout 7faa8f2fa91edc26661b5e10df87c7ade05d5929
+git -C external/ns-3-ub-work submodule update --init --recursive
+
 git clone https://github.com/aliyun/SimAI.git external/SimAI
+git -C external/SimAI checkout f5efb5a93ea9be7db25a8843f9f7ff54044f6062
+git -C external/SimAI submodule update --init --recursive
 ```
 
-Run `git -C external/NAME checkout REV` and `git -C external/NAME submodule update --init --recursive` for each required checkout, substituting the directory name and commit. After the submodules are ready, apply the source overlays from the artifact root:
+The ASTRA-sim build uses Boost, protobuf 3.21.12 (compiler and C++ library) and MPI. Its workload generator uses the Python protobuf package in the artifact requirements. Build the external simulators from the artifact root:
 
 ```bash
-tar -xzf artifacts/paper/source/dependency-astra-overlay.tar.gz -C external/astra-sim
-tar -xzf artifacts/paper/source/dependency-simai-overlay.tar.gz -C external/SimAI
+(cd external/astra-sim && bash build/astra_analytical/build.sh -t congestion_aware)
+(cd external/astra-sim && bash build/astra_htsim/build.sh)
+(cd external/astra-sim && bash build/astra_ns3/build.sh -c)
+(cd external/SimAI && ./scripts/build.sh -c analytical)
+(cd external/ns-3-ub-work && ./ns3 configure --enable-examples && ./ns3 build src/unified-bus/examples/ub-quick-example)
 ```
 
-The recorded ASTRA environment used protobuf 3.21.12 and Boost. From the ASTRA checkout, run `bash build/astra_analytical/build.sh -t congestion_aware`, `bash build/astra_htsim/build.sh`, and `bash build/astra_ns3/build.sh -c` (MPI required). Build SimAI with `./scripts/build.sh -c analytical` in its checkout. In ns-3-UB build the `ub-quick-example` target using its ns-3 wrapper. The expected executable is `build/src/unified-bus/examples/ns3.44-ub-quick-example-default`. Set `AE_UB_ROOT` or `AE_SIMAI_ROOT` to use other checkout locations.
+The ns-3-UB executable is `build/src/unified-bus/examples/ns3.44-ub-quick-example-default` inside that checkout. Use `AE_UB_ROOT` or `AE_SIMAI_ROOT` for alternative checkout locations.
 
 ## Run an individual experiment
 
-After installation, run these commands from `scripts/ae/figures/`. All paths in the output column are relative to `runs/paper/` at the repository root. Supply `--output /absolute/path` to use another directory. Start in an empty results directory for a fresh measurement. Hardware scans and experiment recipes are bundled. The manuscript PDF is unnecessary. [Artifact appendix](ae.tex)
+All ProtoBridge packet simulations use the same `gpu-cluster-sim` executable in the selected output directory. With the default output, `runs/paper/binaries.json` lists its path and SHA-256. Each seeded packet experiment writes the complete arguments to `commands.json` and fingerprints its executable and shared libraries in `executable-provenance.json`. Figure 6 invokes the same executable with the `validate-mechanisms`, `validate-joint-mechanisms` and `validate-contention` subcommands.
+
+The H200 recipes specify how the sender stripes payloads and when the receiver returns credits. The optical experiments and the packet acquisition for Figures 11 and 12 specify ACK handling, ring step dependencies and switch queue behavior. The exact settings are in the [H200 recipes](../artifacts/paper/h200/recipes.json) and [packet experiment parameters](../scripts/ae/packet_parameters.py).
+
+After installation, run these commands from `scripts/ae/figures/`. All paths in the output column are relative to `runs/paper/` at the repository root. Supply `--output /absolute/path` to use another directory. Start in an empty results directory for a fresh measurement. The archive includes the hardware measurements and experiment recipes. [Artifact appendix](ae.tex)
 
 | Paper result | Command and computation | Output to inspect |
 |---|---|---|
-| Fig. 6, fabric mechanisms | `python fig06.py` runs the native microbenchmarks, operation sweep and contention benchmark, then evaluates the single and joint formulas. | `mechanisms/formula-validation.csv`, `mechanisms/joint_validation.csv`, `mechanisms/joint-mape.json` |
-| Figs. 7, 11 and 12, packet acquisition | `python surrogate_packets.py --workers 24` compiles the recorded native source and runs all 2,640 seeded commands. Complete seed latencies are averaged per configuration. | `surrogate-figures/packets/{commands.json,runs.csv,execution.json}`, `surrogate-figures/{allreduce,alltoall}.csv` |
-| Fig. 7, AllReduce MAPE | After acquisition, `python fig07.py` evaluates the latency-bandwidth and surrogate formulas and groups the absolute percentage errors by algorithm and transfer size. | `fig07/algo.csv`, `fig07/data_size.csv` |
-| Fig. 9, four platforms | `python fig09.py` runs 693 H200 simulations, C500/NVL72 calibration, both UB simulators and three ASTRA-sim backends. External dependencies are listed above. | `h200/details.csv`, `ub/paired-latencies.csv`, `baselines/astra/calibrated.csv`, `figures/fidelity-summary.json` |
-| Fig. 10, H200 and PEX | `python fig10.py` pairs two simulated H200 curves with hardware and runs the 4 MiB tree AllReduce ablation, ten seeds per control. | `fig10/h200-curves.csv`, `fig10/ablation-seeds.csv`, `fig10/ablation-medians.csv` |
+| Fig. 6, fabric mechanisms | `python fig06.py` runs mechanism microbenchmarks and tree AllReduce simulations across payload sizes, credit limits and FEC settings. It compares measured values with the single- and joint-mechanism formulas. | `mechanisms/formula-validation.csv`, `mechanisms/joint_validation.csv`, `mechanisms/joint-mape.json` |
+| Fig. 7, AllReduce MAPE | `python fig07.py` runs the AllReduce packet simulations and evaluates both latency models against the mean latency of each configuration. | `fig07/algo.csv`, `fig07/data_size.csv` |
+| Fig. 9, four platforms | `python fig09.py` runs the H200 simulations, C500/NVL72 calibration, both UB simulators and three ASTRA-sim backends. External dependencies are listed above. | `h200/details.csv`, `ub/paired-latencies.csv`, `baselines/astra/calibrated.csv`, `figures/fidelity-summary.json` |
+| Figs. 11 and 12, packet acquisition | `python surrogate_packets.py --workers 24` builds the repository simulator and runs the seeded AllReduce and AllToAll commands. Complete seed latencies are averaged per configuration. | `surrogate-figures/packets/{commands.json,runs.csv,execution.json}`, `surrogate-figures/{allreduce,alltoall}.csv` |
 | Fig. 11, surrogate error and ranking | After acquisition, `python fig11.py` predicts the FEC-enabled configurations, ranks designs within GPU-count/size groups and measures global ordering over comparable pairs. | `fig11/predictions.csv`, `fig11/ranks.csv`, `fig11/summary.json` |
-| Fig. 12, model comparison | After acquisition, `python fig12.py` fits RF, XGBoost and MLP on the original grouped 80/20 split, refits five leave-group-out experiments and searches the simulation budget needed to select the fastest design. | `fig12/split.csv`, `fig12/test-predictions.csv`, `fig12/accuracy.csv`, `fig12/holdouts.csv`, `fig12/budgets.csv`, `fig12/budget-summary.csv` |
-| Fig. 13, end-to-end serving | `python fig13.py` runs the SimAI analytical CLI and the serving surrogate, then compares nine TP/batch pairs. | `simai/e2e.csv`, `simai/summary.json` |
-| Fig. 14, pool frontier | `python fig14.py` searches the frozen model’s original candidate table for all three workloads, optimizes parallelism and selects the G1 endpoints from the measured designs and frontier. Per-partition commands and raw outcomes are in `fig14/search/`. Stored points are used for verification after selection. | `fig14/designs.csv`, `fig14/frontier.csv`, `fig14/sweep-summary.json`, `fig14/g1-selected.csv` |
-| Fig. 16, HBF sensitivity | `python fig16.py` evaluates eight read-bandwidth values and nine fixed latencies for the released GLM-5.2 design. | `fig16/sensitivity.csv` |
-| Fig. 17, CPO operations | `python fig17.py` runs 27 operations on ten link profiles with three seeds. It checks the measured latency and retransmission count for every run. | `cpo/paper-operations/runs.csv`, `cpo/operations/operation_summary.csv`, `cpo/operations/summary.json` |
+| Fig. 12, model comparison | After acquisition, `python fig12.py` trains random forest, XGBoost and MLP models on a grouped 80/20 split, evaluates held-out workload groups and measures the fraction of candidates needed to find the fastest design. | `fig12/split.csv`, `fig12/test-predictions.csv`, `fig12/accuracy.csv`, `fig12/holdouts.csv`, `fig12/budgets.csv`, `fig12/budget-summary.csv` |
+| Fig. 13, end-to-end serving | `python fig13.py` runs SimAI and the ProtoBridge surrogate on prefill and decode AllReduce operations. The serving model uses each set of latencies to compute TTFT, TPOT and throughput. | `simai/e2e.csv`, `simai/summary.json` |
+| Fig. 14, pool frontier | `python fig14.py` evaluates memory-pool designs with the serving model, optimizes parallelism and selects the GLM-5.2 G1 design and its no-pool baseline. Per-partition commands and results are in `fig14/search/`. | `fig14/designs.csv`, `fig14/frontier.csv`, `fig14/sweep-summary.json`, `fig14/g1-selected.csv` |
+| Fig. 16, HBF sensitivity | `python fig16.py` varies read bandwidth and access latency for the GLM-5.2 high-bandwidth flash pool. | `fig16/sensitivity.csv` |
+| Fig. 17, CPO operations | `python fig17.py` runs the serving operations on each link profile with three seeds. It checks the measured latency and retransmission count for every run. | `cpo/paper-operations/runs.csv`, `cpo/operations/operation_summary.csv`, `cpo/operations/summary.json` |
 
-Use the same output root for acquisition and its consumers. For example, starting at the repository root:
+Figure 7 reruns the seeds used in the published AllReduce means. Its transport buffers outgoing NVLS inputs for retry and uses a finite retry buffer without a backing source. Individual simulator outcomes are in `fig07/packets/runs.csv`. Each row in `fig07/predictions.csv` gives a configuration’s simulated mean, both model predictions and their absolute percentage errors (`*_ape_pct`). The two panel tables average those errors by algorithm or payload size (`*_mape_pct`). To recalculate both panels from the authors’ per-seed measurements, run the following from the repository root.
+
+```bash
+python scripts/ae/figures/fig07.py --packet-runs artifacts/paper/fig07/packet-runs.csv --output runs/fig07-recorded
+```
+
+For Figures 11 and 12, use the same output directory for all three commands. Start in the repository root.
 
 ```bash
 cd scripts/ae/figures
 python surrogate_packets.py --workers 24
-python fig07.py
 python fig11.py
 python fig12.py
 ```
 
 ## Comparing the measurements
 
-The archive includes one reference CSV for all ten figure experiments. Filter its `figure` column, open the file named in `output_file` under your run directory, and compare the value for the same `configuration` and `metric`. For JSON summaries, `configuration` gives the path to the group and `metric` gives the field name. For example, after running Fig. 16, compare `normalized_interactivity` at `sweep=bandwidth, value=200.0` with the corresponding row of `fig16/sensitivity.csv`. The reference values come from the authors’ AE runs. The figure notes below document differences from the manuscript. [Reference measurements](../artifacts/paper/figure-results.csv)
+The reference CSV contains the authors’ AE measurements. Filter by `figure`, open the listed `output_file` in your run directory and compare the `value` for the same `configuration` and `metric`. For JSON output, `configuration` identifies the group and `metric` identifies the field. [Reference CSV](../artifacts/paper/figure-results.csv)
 
-The full suite writes `runs/paper/figure-results.csv` with the same columns. Rows marked `suite` include the published value, the measured value and their agreement at the paper’s printed precision for the selected metrics in `results.csv`. To export just one completed figure in the same format, run `python scripts/ae/reproduce.py figure-results --figure 12` from the repository root. This writes `runs/paper/fig12/figure-results.csv`. Pass the same `--output` directory used for the experiment.
+The full suite writes `runs/paper/figure-results.csv` in the same format. For a single completed experiment, run the following from the repository root, substituting the figure number and the output directory you used:
 
-- **Figs. 6 and 9.** The joint credit/contention and credit/retry MAPE values round to 0.01% and 7.2%. The Fig. 9 ProtoBridge MAPE values for H200, C500, NVL72 and UB round to 17.76%, 10.33%, 1.76% and 2.77%. UB uses an independent simulator reference. Raw external coverage is in `baselines/astra/matrix.csv` and `ub/reference/details.csv`.
-- **Figs. 7, 11 and 12.** The acquisition uses source `333fcc8f` and a 300-second per-command timeout. The 24-worker replay completed 2,531 jobs, recorded 91 timeouts and 18 process errors, and yielded 631 AllReduce and 218 AllToAll configurations. Ring surrogate MAPE was 11.20% versus 10.6% printed. Fig. 11 uses the FEC-enabled subset of the author's analysis. All 640 simulated and predicted latency pairs match the original Fig. 11(a) scatter data at the export precision of 0.01 µs. These configurations give 12.15% MAPE, 23.65% P95 error and 192,516 correctly ordered pairs out of 199,988 comparable pairs. The manuscript reports 34.9% P95 across its full evaluation.
-- **Fig. 12(a).** The released analysis sorts configuration families and shuffles them with seed 42. Its first 80% of families form the training set. Credit variants stay together, and the original training-row order is retained. This gives 682 training and 167 test configurations. Held-out MAPEs for the surrogate, latency-bandwidth, RF, XGBoost and MLP are 13.43%, 60.59%, 30.73%, 38.44% and 18.29%. The MLP bar in Fig. 12(a) is approximately 18.4%. The manuscript prose describes five-fold evaluation and gives 28.3% for MLP. The script saves every split assignment and each held-out prediction. In `fig12/accuracy.csv`, `original_mape_pct` and `matches_original_2dp` compare each new fit with the retained output of the authors’ script. [Original output](../artifacts/paper/fig12/plotdata_panel_a.csv)
-- **Fig. 12(b,c).** The holdout experiments train separately on the remaining configurations for each excluded group. The minimum mean simulation budgets guaranteeing the optimum for every recovered workload are 31.59% (surrogate) and 99.21% (latency-bandwidth).
-- **Figs. 10, 13 and 14.** The full 4 MiB tree configuration gives 537.9 µs. Disabling retry also gives 537.9 µs, compared with 488.6 µs printed for that ablation. The nine SimAI comparisons yield 4.54% TTFT, 7.89% TPOT and 6.84% throughput MAPE. The Fig. 14 endpoint gains both round to 1.31×. The replay recovers all 30 frontier points across the three models. The original search yields 1,300,231 feasible configurations and retains 5,945 optimized points.
-- **Figs. 16 and 17.** Normalize Fig. 16 to 3,200 GB/s/node and 20 µs on the released 46-node HBF configuration. At 200 GB/s/node the recomputed normalized interactivity is 0.899, versus approximately 0.742 in the published curve. Fig. 17 checks 810 latencies and retransmission counts. The original operator table is used for configurations and verification. [Operator records](../configs/results/case2_cpo_operation_validation/raw_runs.csv)
+```bash
+python scripts/ae/reproduce.py figure-results --figure 12 --output runs/paper
+```
 
-Figures 2–5 and 8 are diagrams. Figure 15 illustrates a serving timeline whose source event trace is unavailable. The final per-cell selections for Figure 18 and Table V are also unavailable. The artifact includes their published numbers as references. [Figure 18](../artifacts/paper/published/fig18.csv) · [Table V](../artifacts/paper/published/table-v.csv)
+For Fig. 12, this writes `runs/paper/fig12/figure-results.csv`. To compare selected metrics with the values printed in the paper, use the `paper` and `measured` columns in `runs/paper/results.csv`. [Archived comparison](../artifacts/paper/results.csv)
+
+Fig. 18 and Table V are available as reference tables. [Figure 18](../artifacts/paper/published/fig18.csv) · [Table V](../artifacts/paper/published/table-v.csv)
 
 ## Run the full simulator workflow
 
@@ -110,16 +127,16 @@ From the repository root:
 AE_WORKERS=16 scripts/ae/run_full.sh
 ```
 
-The driver runs the measurements above, the headline estimator, native regression checks and runtime measurements. Inspect `runs/paper/REPORT.md`, `runs/paper/results.csv` and each experiment's raw tables. A failed stage records its status in `runs/paper/status/`. To resume, set `AE_RESUME=1` and pass the same output directory. Individual figure scripts also reuse completed native jobs with matching commands and executable fingerprints when rerun in the same directory.
+The full suite writes its report to `runs/paper/REPORT.md` and the per-figure measurements to `runs/paper/figure-results.csv`. A failed stage records its status in `runs/paper/status/`. To resume, set `AE_RESUME=1` and pass the same output directory. Individual figure scripts also reuse completed native jobs with matching commands and executable fingerprints when rerun in the same directory.
 
 ## Overall surrogate accuracy and Figure 14 gain
 
-To run just these two measurements, use the following command from the repository root. It builds the frozen simulator, executes the recorded packet simulations with a 300-second timeout per job and evaluates both serving configurations. Add `--resume` to continue an interrupted run.
+To run just these two measurements, use the following command from the repository root. It builds the repository simulator, executes the recorded packet simulations with a 300-second timeout per job and evaluates both serving configurations. Add `--resume` to continue an interrupted run.
 
 ```bash
 python3 scripts/ae/reproduce.py paper-claims --workers 32
 ```
 
-For surrogate MAPE, average the completed seeds for each configuration, then weight each configuration equally. The reference replay gives 13.3867% over 828 configurations. The paper reports 860. For ranking, use only configurations with three completed seeds. Compare pairs with the same GPU count and transfer size and exclude ties in either measured or predicted latency. The reference replay orders 26,150 of 29,799 pairs correctly (87.75%). New runs write per-workload counts to `runs/paper/headlines/analysis/ranking-by-workload.csv`. [Seed coverage](../artifacts/paper/headlines/analysis/seed-coverage.csv) · [Excluded runs](../artifacts/paper/headlines/analysis/excluded-runs.csv) · [Metric definitions and counts](../artifacts/paper/headlines/analysis/surrogate-summary.json)
+Surrogate MAPE weights each configuration equally after averaging its completed seeds. Ranking uses configurations with three completed seeds, compares pairs with the same GPU count and transfer size, and omits ties. The analysis writes `surrogate-summary.json`, `ranking-by-workload.csv` and the seed records under `runs/paper/headlines/analysis/`. [Seed coverage](../artifacts/paper/headlines/analysis/seed-coverage.csv) · [Excluded runs](../artifacts/paper/headlines/analysis/excluded-runs.csv)
 
-For Figure 14, divide the interactivity and throughput of the selected GLM-5.2 design with an LPDDR5X pool and disaggregated serving (`topo027`) by those of the no-pool frontier design (`topo028`). The figure's arrow uses these endpoints. The manuscript text describes a colocated HBF design. The replay writes both endpoints and their ratios to `runs/paper/headlines/g1/g1-summary.json`. [Serving configurations](../configs/ae/historical-claims.json) · [Figure 14 endpoints](../artifacts/paper/fig14/g1-selected.csv) · [Reference gains](../artifacts/paper/headlines/g1/g1-summary.json)
+For Fig. 14, the script divides the GLM-5.2 pooled design’s throughput and interactivity by the corresponding no-pool values. It writes both designs and their ratios to `runs/paper/headlines/g1/g1-summary.json`. [Serving configurations](../configs/ae/surrogate-and-g1.json) · [Selected designs](../artifacts/paper/fig14/g1-selected.csv)

@@ -18,8 +18,9 @@
     }
   },
   "coreweave": {
-    "path": "external/coreweave-nccl-tests",
-    "head": "5df7d3a3b35458c4663fb457edd79ab5c3962644"
+    "head": "5df7d3a3b35458c4663fb457edd79ab5c3962644",
+    "repository": "https://github.com/coreweave/nccl-tests",
+    "reference_csv": "doc/paper/experiments/exp1_protocolmodel/reference/coreweave_gb200_nvl72_allreduce.csv"
   },
   "ub": {
     "path": "external/ns-3-ub-work",
@@ -27,36 +28,6 @@
   },
   "simai": {
     "path": "external/SimAI",
-    "head": "f5efb5a93ea9be7db25a8843f9f7ff54044f6062",
-    "overlay": "source/dependency-simai-overlay.tar.gz",
-    "overlay_sha256": "ae99af205d936a1add5667c3b7160e2f02f9189eddcad5196fa82f32822d16c6",
-    "changed_files": {
-      "example/busbw_case1_tp16.yaml": "8c0ac8e9cfa78f5e0bf3b1b1f58920d1570ecdc023fb26bed6d3e9e6cb5a70b3",
-      "tmp_simai_inference_workload/d1_decode_ourconv.txt": "fe96e5115e2cbf11e08722e8ea488cc1fec8160374cba4b3e333c425ff0d930c",
-      "tmp_simai_inference_workload/d1_decode_step_tp16.txt": "51143bd8319bf67a6e69336cd929aa986a0d0a9297675949a075c46f3de13a95",
-      "tmp_simai_inference_workload/d1_prefill_chunk_tp16.txt": "89b012c9e3537bff5403e9df2b15a5a29f6af92a0fd0e85ee085d267d6b25d96",
-      "tmp_simai_inference_workload/d1_prefill_ourconv.txt": "f0eb7040ecd120c4a4cf323ac71e206972852490b9759231e8fa497825986d43",
-      "tmp_simai_inference_workload/ds_sw_decode_tp16.txt": "56123f5cfa319d554cf8248e6af5ef9ad8ca7f11b08e618e5ecdd2e9e4e5f63b",
-      "tmp_simai_inference_workload/ds_sw_decode_tp32.txt": "b29e5e1a10a6f42597c59fa9253a6ea81847088a1130f8d189f9bccdd776c8e8",
-      "tmp_simai_inference_workload/ds_sw_decode_tp8.txt": "f58a12dc8c3f4ddb2f589cc9ecad6058cbb0d8fdf723e28adf3912053aa0f905",
-      "tmp_simai_inference_workload/ds_sw_prefill_tp16.txt": "1cbe180b36f04bdc5413d7797a50046981956a78762857ad435e021c1a346dd2",
-      "tmp_simai_inference_workload/ds_sw_prefill_tp32.txt": "56c52963bf7be587b6f5a6596ec3c4b2ff5ccb3aa8a93b4224d22e95cb01d393",
-      "tmp_simai_inference_workload/ds_sw_prefill_tp8.txt": "c851f29b69c52965385069a6695a2cf4e4295c6bb5f33e0fd8c22d4ca0a28727",
-      "tmp_simai_inference_workload/runtime_decode_tp16.txt": "56123f5cfa319d554cf8248e6af5ef9ad8ca7f11b08e618e5ecdd2e9e4e5f63b",
-      "tmp_simai_inference_workload/runtime_decode_tp32.txt": "b29e5e1a10a6f42597c59fa9253a6ea81847088a1130f8d189f9bccdd776c8e8",
-      "tmp_simai_inference_workload/runtime_decode_tp8.txt": "f58a12dc8c3f4ddb2f589cc9ecad6058cbb0d8fdf723e28adf3912053aa0f905",
-      "tmp_simai_inference_workload/runtime_prefill_tp16.txt": "1cbe180b36f04bdc5413d7797a50046981956a78762857ad435e021c1a346dd2",
-      "tmp_simai_inference_workload/runtime_prefill_tp32.txt": "56c52963bf7be587b6f5a6596ec3c4b2ff5ccb3aa8a93b4224d22e95cb01d393",
-      "tmp_simai_inference_workload/runtime_prefill_tp8.txt": "c851f29b69c52965385069a6695a2cf4e4295c6bb5f33e0fd8c22d4ca0a28727",
-      "tmp_simai_inference_workload/runtime_warm_tp16.txt": "aa27ea5e9703f405b59e4e2fe149e972266ae995a54ac994d377288340ad82a6",
-      "tmp_simai_inference_workload/runtime_warm_tp32.txt": "d037180d4ba51ea5deb9a7887088504076cb287b0b42b8509da33bcae6081373",
-      "tmp_simai_inference_workload/runtime_warm_tp8.txt": "920b64181a5ca350c520cee6c0ab7453d2cbed3093b00990b2122c289e400c85",
-      "tmp_simai_inference_workload/sw8k_decode_tp16.txt": "56123f5cfa319d554cf8248e6af5ef9ad8ca7f11b08e618e5ecdd2e9e4e5f63b",
-      "tmp_simai_inference_workload/sw8k_decode_tp32.txt": "b29e5e1a10a6f42597c59fa9253a6ea81847088a1130f8d189f9bccdd776c8e8",
-      "tmp_simai_inference_workload/sw8k_decode_tp8.txt": "f58a12dc8c3f4ddb2f589cc9ecad6058cbb0d8fdf723e28adf3912053aa0f905",
-      "tmp_simai_inference_workload/sw8k_prefill_tp16.txt": "1cbe180b36f04bdc5413d7797a50046981956a78762857ad435e021c1a346dd2",
-      "tmp_simai_inference_workload/sw8k_prefill_tp32.txt": "56c52963bf7be587b6f5a6596ec3c4b2ff5ccb3aa8a93b4224d22e95cb01d393",
-      "tmp_simai_inference_workload/sw8k_prefill_tp8.txt": "c851f29b69c52965385069a6695a2cf4e4295c6bb5f33e0fd8c22d4ca0a28727"
-    }
+    "head": "f5efb5a93ea9be7db25a8843f9f7ff54044f6062"
   }
 }

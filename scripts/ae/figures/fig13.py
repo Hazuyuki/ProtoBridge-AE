@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run SimAI and the serving surrogate for the nine TP and batch combinations."""
+"""Run SimAI and the serving surrogate for the TP and batch combinations."""
 from common import options, stages
 
 

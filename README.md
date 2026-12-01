@@ -11,7 +11,7 @@ ProtoBridge is an ns-3-based simulator for studying how scale-up protocols affec
    python scripts/ae/figures/fig16.py
    ```
 
-   Read the bandwidth and latency measurements in `runs/paper/fig16/sensitivity.csv`. Figures 7, 11 and 12 share the packet runs produced by `surrogate_packets.py`.
+   Read the bandwidth and latency measurements in `runs/paper/fig16/sensitivity.csv`. For Figure 7, run `python scripts/ae/figures/fig07.py` from the repository root. For Figures 11 and 12, first run `python scripts/ae/figures/surrogate_packets.py`.
 3. To run the full suite from the repository root:
 
    ```bash

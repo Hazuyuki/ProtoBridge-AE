@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""Regenerate the packet observations for Figures 7, 11 and 12."""
+"""Regenerate the packet observations for Figures 11 and 12."""
 import argparse
 import json
 from pathlib import Path
 import sys
 from types import SimpleNamespace
 
-from common import ROOT, PAPER, SURROGATE
+from common import ROOT, SURROGATE
 
 
 def main():
@@ -20,19 +20,16 @@ def main():
     sys.path[:0] = [str(ROOT / "scripts/ae"), str(SURROGATE)]
     import reproduce as ae
     from aggregate_rerun import aggregate_a2a, aggregate_ar
-    from paper_native import build_native
+    from packet_parameters import SURROGATE_FIGURES
 
-    source = PAPER / "cpo"
-    spec = json.loads((source / "operation-source.json").read_text())
+    ae.build(args)
+    manifest = args.output / "binaries.json"
+    exe = ae.binary(SimpleNamespace(output=args.output, binaries=manifest))
     dest = args.output / "surrogate-figures"
-    dest.mkdir(parents=True, exist_ok=True)
-    exe = build_native(args, source, spec, dest / "native")
-    manifest = dest / "binaries.json"
-    ae.save_json(manifest, {"gpu-cluster-sim": {"path": exe, "sha256": ae.sha(exe)}})
-    commands = json.loads((ROOT / "configs/ae/historical-surrogate-commands.json").read_text())
-    jobs = [dict(config_id=row["config_id"], command=[exe, *row["argv"]]) for row in commands]
+    commands = json.loads((ROOT / "configs/ae/surrogate-commands.json").read_text())
+    jobs = [dict(config_id=row["config_id"], command=[exe, *row["argv"], *SURROGATE_FIGURES]) for row in commands]
     if len(jobs) != 2640 or len({job["config_id"] for job in jobs}) != 2640:
-        raise ValueError("Expected 2,640 distinct seeded packet commands")
+        raise ValueError("The packet command list is incomplete or contains duplicate seed IDs")
     run = SimpleNamespace(output=dest, workers=args.workers, timeout=300, resume=True, binaries=manifest)
     ae.run_jobs(run, "packets", jobs)
     results = dest / "packets/runs.csv"

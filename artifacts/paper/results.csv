@@ -1,6 +1,22 @@
 measurement,paper,measured,matches_printed_precision,evidence
 Fig. 6 credit with contention MAPE (%),0.01,0.013414853095057301,True,mechanisms/joint_validation.csv
 Fig. 6 credit with retry MAPE (%),7.2,7.2248437675611665,True,mechanisms/joint_validation.csv
+Fig. 7 RING latency-bandwidth MAPE (%),72.9,72.86586632454794,True,fig07/algo.csv
+Fig. 7 RING surrogate MAPE (%),10.6,10.560897686459052,True,fig07/algo.csv
+Fig. 7 TREE latency-bandwidth MAPE (%),36.9,36.870277442246866,True,fig07/algo.csv
+Fig. 7 TREE surrogate MAPE (%),15.1,15.147594305030376,True,fig07/algo.csv
+Fig. 7 NVLS latency-bandwidth MAPE (%),58.5,58.51986060972607,True,fig07/algo.csv
+Fig. 7 NVLS surrogate MAPE (%),9.7,9.718813666426843,True,fig07/algo.csv
+Fig. 7 4096 bytes latency-bandwidth MAPE (%),41.1,41.115608355570714,True,fig07/data_size.csv
+Fig. 7 4096 bytes surrogate MAPE (%),9.1,9.145877292635367,True,fig07/data_size.csv
+Fig. 7 65536 bytes latency-bandwidth MAPE (%),43.3,43.272594420972815,True,fig07/data_size.csv
+Fig. 7 65536 bytes surrogate MAPE (%),7.1,7.053758416460041,True,fig07/data_size.csv
+Fig. 7 1048576 bytes latency-bandwidth MAPE (%),27.2,27.187043603429153,True,fig07/data_size.csv
+Fig. 7 1048576 bytes surrogate MAPE (%),14.0,14.018283200074977,True,fig07/data_size.csv
+Fig. 7 16777216 bytes latency-bandwidth MAPE (%),74.2,74.15563455571008,True,fig07/data_size.csv
+Fig. 7 16777216 bytes surrogate MAPE (%),17.9,17.92780048537775,True,fig07/data_size.csv
+Fig. 7 268435456 bytes latency-bandwidth MAPE (%),98.2,98.20461313018657,True,fig07/data_size.csv
+Fig. 7 268435456 bytes surrogate MAPE (%),11.3,11.251117869891806,True,fig07/data_size.csv
 Fig. 9 H200 MAPE (%),17.76,17.75711174497354,True,figures/fidelity-summary.json
 Fig. 9 H200 best ASTRA backend MAPE (%),52.01,52.005020755467825,True,figures/fidelity-summary.json
 Fig. 9 C500 MAPE (%),10.33,10.330718685439948,True,figures/fidelity-summary.json
@@ -9,17 +25,17 @@ Fig. 9 NVL72 MAPE (%),1.76,1.760070103319411,True,figures/fidelity-summary.json
 Fig. 9 NVL72 best ASTRA backend MAPE (%),15.62,15.617778072633996,True,figures/fidelity-summary.json
 Fig. 9 UB MAPE (%),2.77,2.7702255382687753,True,figures/fidelity-summary.json
 Fig. 9 UB best ASTRA backend MAPE (%),18.49,18.48691658967247,True,figures/fidelity-summary.json
-"Surrogate MAPE, successful-seed configuration means (%)",13.4,13.386712289786042,True,headlines/analysis/surrogate-summary.json
+Fig. 11(a) MAPE (%),12.2,12.154655614323584,True,fig11/summary.json
+Fig. 11(a) 95th percentile absolute percentage error (%),23.7,23.651021976333176,True,fig11/summary.json
+"Section V-C surrogate MAPE, successful-seed configuration means (%)",13.4,13.386712289786042,True,headlines/analysis/surrogate-summary.json
 "Surrogate within-task ranking, three complete seeds (%)",87.8,87.75462263834356,True,headlines/analysis/predictions.csv
-"Fig. 12(a) Surrogate MAPE (%, paper text)",13.4,13.43,True,fig12/plotdata_panel_a.csv
-"Fig. 12(a) Latency-bandwidth MAPE (%, paper text)",60.6,60.59,True,fig12/plotdata_panel_a.csv
-"Fig. 12(a) Random forest MAPE (%, paper text)",30.7,30.73,True,fig12/plotdata_panel_a.csv
-"Fig. 12(a) XGBoost MAPE (%, paper text)",38.4,38.44,True,fig12/plotdata_panel_a.csv
-"Fig. 12(a) MLP MAPE (%, paper text)",28.3,18.29,False,fig12/plotdata_panel_a.csv
-Fig. 12(c) Surrogate simulation budget (%),31.6,31.6,True,fig12/plotdata_panel_c_summary.csv
-Fig. 12(c) Latency-bandwidth simulation budget (%),99.2,99.2,True,fig12/plotdata_panel_c_summary.csv
-Fig. 13 ttft_s MAPE (%),4.54,4.539719481290685,True,simai/e2e.csv
-Fig. 13 tpot_ms MAPE (%),7.89,7.888896764666814,True,simai/e2e.csv
-Fig. 13 tgs MAPE (%),6.84,6.84045485796246,True,simai/e2e.csv
+Fig. 12(a) Surrogate MAPE (%),13.4,13.434623447808933,True,fig12/accuracy.csv
+Fig. 12(a) Latency-bandwidth MAPE (%),60.6,60.592100958553516,True,fig12/accuracy.csv
+Fig. 12(a) Random forest MAPE (%),30.7,30.729418054711253,True,fig12/accuracy.csv
+Fig. 12(a) XGBoost MAPE (%),38.4,38.436676962936254,True,fig12/accuracy.csv
+Fig. 12(c) Latency-bandwidth simulation budget (%),99.2,99.20652135058916,True,fig12/budget-summary.csv
+Fig. 12(c) Surrogate simulation budget (%),31.6,31.591195997975657,True,fig12/budget-summary.csv
+Fig. 13 minimum MAPE across serving metrics (%),4.5,4.539719481290685,True,simai/e2e.csv
+Fig. 13 maximum MAPE across serving metrics (%),7.9,7.888896764666813,True,simai/e2e.csv
 Fig. 14 G1 interactivity_per_s gain (×),1.31,1.3057396605932448,True,headlines/g1/g1-summary.json
 Fig. 14 G1 tgs_tok_s gain (×),1.31,1.3057396605932448,True,headlines/g1/g1-summary.json

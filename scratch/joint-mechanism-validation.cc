@@ -13,6 +13,7 @@
  * the surrogate predictions.
  */
 
+#include "packet-benchmarks.h"
 #include "ns3/core-module.h"
 #include "ns3/gpu-cluster-module.h"
 #include "ns3/network-module.h"
@@ -281,7 +282,7 @@ PrintRow(const std::string& mechanism,
 } // namespace
 
 int
-main(int argc, char* argv[])
+RunJointMechanismValidation(int argc, char* argv[])
 {
     CommandLine commandLine;
     commandLine.Parse(argc, argv);
@@ -347,3 +348,11 @@ main(int argc, char* argv[])
     }
     return 0;
 }
+
+#ifndef PROTOBRIDGE_EMBED_BENCHMARKS
+int
+main(int argc, char* argv[])
+{
+    return RunJointMechanismValidation(argc, argv);
+}
+#endif

@@ -20,11 +20,6 @@
 namespace ns3
 {
 
-namespace
-{
-constexpr uint32_t RS_SYMBOL_BITS = 10;
-}
-
 NS_LOG_COMPONENT_DEFINE("FecModel");
 
 NS_OBJECT_ENSURE_REGISTERED(FecModel);
@@ -51,6 +46,12 @@ FecModel::GetTypeId()
                                           UintegerValue(15),
                                           MakeUintegerAccessor(&FecModel::m_t),
                                           MakeUintegerChecker<uint32_t>())
+                            .AddAttribute("PackingBits",
+                                          "Bits occupied by one RS symbol in packet sizing; "
+                                          "the channel error model always uses 10-bit RS symbols",
+                                          UintegerValue(10),
+                                          MakeUintegerAccessor(&FecModel::m_packingBits),
+                                          MakeUintegerChecker<uint32_t>(8, 10))
                             .AddAttribute("EncodeLatency",
                                           "FEC encode latency per codeword",
                                           TimeValue(NanoSeconds(50)),
@@ -77,6 +78,7 @@ FecModel::FecModel()
     : m_n(544),
       m_k(514),
       m_t(15),
+      m_packingBits(10),
       m_encodeLatency(NanoSeconds(50)),
       m_decodeLatency(NanoSeconds(80)),
       m_enabled(true),
@@ -318,7 +320,7 @@ FecModel::DecodePacket(double preFecBer, uint32_t payloadSize) const
     }
 
     uint64_t payloadBits = static_cast<uint64_t>(payloadSize) * 8;
-    uint64_t dataBitsPerCodeword = static_cast<uint64_t>(m_k) * RS_SYMBOL_BITS;
+    uint64_t dataBitsPerCodeword = static_cast<uint64_t>(m_k) * m_packingBits;
     uint32_t numCodewords = static_cast<uint32_t>(
         (payloadBits + dataBitsPerCodeword - 1) / dataBitsPerCodeword);
 
@@ -369,9 +371,9 @@ FecModel::GetEncodedSize(uint32_t payloadSize) const
     }
 
     uint64_t payloadBits = static_cast<uint64_t>(payloadSize) * 8;
-    uint64_t dataBitsPerCodeword = static_cast<uint64_t>(m_k) * RS_SYMBOL_BITS;
+    uint64_t dataBitsPerCodeword = static_cast<uint64_t>(m_k) * m_packingBits;
     uint64_t numCodewords = (payloadBits + dataBitsPerCodeword - 1) / dataBitsPerCodeword;
-    uint64_t encodedBits = numCodewords * m_n * RS_SYMBOL_BITS;
+    uint64_t encodedBits = numCodewords * m_n * m_packingBits;
     return static_cast<uint32_t>((encodedBits + 7) / 8);
 }
 
@@ -384,9 +386,9 @@ FecModel::GetPayloadSize(uint32_t encodedSize) const
     }
 
     uint64_t encodedBits = static_cast<uint64_t>(encodedSize) * 8;
-    uint64_t codewordBits = static_cast<uint64_t>(m_n) * RS_SYMBOL_BITS;
+    uint64_t codewordBits = static_cast<uint64_t>(m_n) * m_packingBits;
     uint64_t numCodewords = encodedBits / codewordBits;
-    uint64_t payloadBits = numCodewords * m_k * RS_SYMBOL_BITS;
+    uint64_t payloadBits = numCodewords * m_k * m_packingBits;
     return static_cast<uint32_t>(payloadBits / 8);
 }
 

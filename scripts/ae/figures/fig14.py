@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Search the original pool candidates and select their Pareto frontier and both G1 endpoints with the frozen serving model."""
+"""Search the original pool candidates and select their Pareto frontier and both G1 endpoints with the paper serving model."""
 from common import options, stages
 
 

@@ -88,10 +88,7 @@ def main() -> int:
         fitted_mape, delay = min(candidates)
         fits[group] = (delay, fitted_mape)
         raw_mape = sum(float(row["error_pct"]) for row, _ in rows) / len(rows)
-        configs = {row["config"] for row, _ in rows}
         summary["groups"][f"{backend}:{platform}"] = {
-            "points": len(rows),
-            "configurations": len(configs),
             "rawMapePercent": raw_mape,
             "endpointDelayNs": delay,
             "fittedMapePercent": fitted_mape,

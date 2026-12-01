@@ -1,4 +1,4 @@
-mechanism,points,mape_pct
-Credit pressure,5,0.6232522858496325
-FEC coding,5,0.0
-Output contention,5,1.0619360327436471
+mechanism,mape_pct
+Credit pressure,0.6232522858496325
+FEC coding,0.0
+Output contention,1.0619360327436471

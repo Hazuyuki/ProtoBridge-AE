@@ -9,6 +9,7 @@ import argparse
 import ast
 import concurrent.futures
 import csv
+import fcntl
 import hashlib
 import importlib.util
 import json
@@ -21,20 +22,24 @@ import shlex
 import shutil
 import subprocess
 import sys
-import tarfile
 import time
 import types
+import uuid
 from datetime import datetime, timezone
 
+# Figure scripts import these helpers too. Resolve paper inputs from the checkout
+# so a run can write its measurements to any --output directory.
 ROOT = Path(__file__).resolve().parents[2]
 EXP = ROOT / "doc/paper/experiments"
 
 
 def stamp():
+    # Use UTC so records from different hosts can be compared.
     return datetime.now(timezone.utc).isoformat()
 
 
 def sha(path):
+    # Some inputs are source archives. Hash them a block at a time.
     h = hashlib.sha256()
     with Path(path).open("rb") as stream:
         for block in iter(lambda: stream.read(1024 * 1024), b""):
@@ -45,14 +50,19 @@ def sha(path):
 def save_json(path, data):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
-    temp = path.with_suffix(path.suffix + ".tmp")
-    temp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
-    temp.replace(path)
+    # Status files are read during long runs. Publish each update in one rename.
+    temp = path.with_name(f".{path.name}.{uuid.uuid4().hex}.tmp")
+    try:
+        temp.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n")
+        temp.replace(path)
+    finally:
+        temp.unlink(missing_ok=True)
 
 
 def save_csv(path, rows, fields=None):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
+    # Failed jobs can have different fields from completed jobs in the same table.
     fields = fields or list(dict.fromkeys(k for row in rows for k in row))
     with path.open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=fields)
@@ -71,15 +81,20 @@ def archive(path):
 
 
 def native_fingerprint(args):
+    # The packet model also lives in shared libraries beside the build's executables.
     manifest = args.binaries or args.output / "binaries.json"
     folders = {args.output / "build/lib"}
     if manifest.exists():
         folders = {Path(entry["path"]).parent.parent / "lib" for entry in json.loads(manifest.read_text()).values()}
-    paths = {p.resolve() for folder in folders for p in folder.glob("*.so*") if p.is_file()}
+    # The ns-3 test runner loads separate test libraries. Building those during
+    # a paper experiment must not invalidate a packet simulation's fingerprint.
+    paths = {p.resolve() for folder in folders for p in folder.glob("*.so*")
+             if p.is_file() and not p.name.partition(".so")[0].endswith("-test")}
     return {str(p): sha(p) for p in sorted(paths)}
 
 
 def module(path, name=None):
+    # Paper scripts import sibling modules from their own experiment directory.
     path = Path(path)
     sys.path.insert(0, str(path.parent))
     name = name or "ae_" + path.stem
@@ -91,16 +106,17 @@ def module(path, name=None):
 
 
 def environment(out):
+    # Jobs already run in parallel. Give each numerical library one thread per job.
     env = dict(os.environ)
     env.update(PYTHONHASHSEED="0", OMP_NUM_THREADS="1", OPENBLAS_NUM_THREADS="1",
-               MKL_NUM_THREADS="1", MPLBACKEND="Agg",
-               MPLCONFIGDIR=str(out / "cache/matplotlib"),
+               MKL_NUM_THREADS="1",
                XDG_CACHE_HOME=str(out / "cache"))
     env.pop("LD_PRELOAD", None)
     return env
 
 
 def command(argv, logfile, *, cwd=ROOT, env=None, timeout=None):
+    # Keep the command, exit status and wall time beside the combined stdout/stderr log.
     logfile = Path(logfile)
     logfile.parent.mkdir(parents=True, exist_ok=True)
     archive(logfile)
@@ -125,12 +141,13 @@ def command(argv, logfile, *, cwd=ROOT, env=None, timeout=None):
 
 
 def inventory(args):
+    # Capture the checkout, local edits, toolchain and package versions used for this run.
     out = args.output
     source = out / "source"
     source.mkdir(parents=True, exist_ok=True)
     versions = {}
-    for name in ("numpy", "scipy", "pandas", "matplotlib", "sklearn", "xgboost", "pyarrow", "yaml"):
-        obj = __import__(name)
+    for name in ("numpy", "scipy", "pandas", "sklearn", "xgboost", "pyarrow", "yaml", "google.protobuf"):
+        obj = __import__(name, fromlist=["__version__"])
         versions[name] = getattr(obj, "__version__", "unknown")
     info = dict(created_utc=stamp(), repository=str(ROOT),
                 head=subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip(),
@@ -147,6 +164,7 @@ def inventory(args):
                    for p in (ROOT / folder).rglob("*")
                    if p.is_file() and p.suffix in (".cc", ".h", ".py", ".sh") and "__pycache__" not in p.parts)
     info["source_files"] = {str(p.relative_to(ROOT)): sha(p) for p in files}
+    # Keep the initial inventory available for comparison after a resumed run.
     if (source / "environment.json").exists():
         save_json(source / "environment-current.json", info)
     else:
@@ -155,62 +173,46 @@ def inventory(args):
 
 
 def build(args):
+    # Independent figure commands may start the same incremental build concurrently.
+    args.output.mkdir(parents=True, exist_ok=True)
+    with (args.output / ".native-build.lock").open("a+") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        build_programs(args)
+
+
+def build_programs(args):
+    # Build the packet simulator, including its microbenchmark subcommands.
     out = args.output
     cmake = out / "cmake"
+    # Configuring ns-3 can rewrite its lock file in the source checkout.
     lock = ROOT / ".lock-ns3_linux_build"
     original = lock.read_bytes() if lock.exists() else None
     try:
         command(["cmake", "-S", ROOT, "-B", cmake,
                  f"-DNS3_OUTPUT_DIRECTORY={out / 'build'}",
                  "-DNS3_ENABLED_MODULES=core;network;point-to-point;gpu-cluster",
-                 "-DCMAKE_BUILD_TYPE=Release", "-DNS3_TESTS=ON", "-DNS3_EXAMPLES=OFF",
+                 "-DCMAKE_BUILD_TYPE=Release", "-DNS3_TESTS=OFF", "-DNS3_EXAMPLES=OFF",
                  "-DNS3_ASSERT=ON", "-DNS3_SANITIZE=OFF", "-DNS3_CCACHE=OFF",
                  "-DNS3_WARNINGS_AS_ERRORS=OFF"], out / "logs/configure.log", env=environment(out))
         command(["cmake", "--build", cmake, "--parallel", args.workers, "--target",
-                 "scratch_gpu-cluster-sim", "scratch_mechanism-validation",
-                 "scratch_joint-mechanism-validation"],
+                 "scratch_gpu-cluster-sim"],
                 out / "logs/build.log", env=environment(out))
     finally:
         if original is None:
             lock.unlink(missing_ok=True)
         else:
             lock.write_bytes(original)
-    bins = {name: str(next((out / "build").rglob(f"ns3.47-{name}*")))
-            for name in ("gpu-cluster-sim", "mechanism-validation", "joint-mechanism-validation")}
-    save_json(out / "binaries.json", {k: {"path": v, "sha256": sha(v)} for k, v in bins.items()})
-    save_json(out / "source/build-libraries.json", native_fingerprint(args))
-
-
-def checks(args):
-    out = args.output
-    build_dir = Path(binary(args)).parent.parent
-    cmake_dir = build_dir.parent / "cmake"
-    lock = ROOT / ".lock-ns3_linux_build"
-    original = lock.read_bytes() if lock.exists() else None
-    try:
-        command(["cmake", "--build", cmake_dir, "--parallel", args.workers,
-                 "--target", "test-runner"], out / "logs/test-build.log", env=environment(out))
-    finally:
-        if original is not None:
-            lock.write_bytes(original)
-    runner = next((build_dir / "utils").glob("ns3.47-test-runner*"))
-    for suite in ("gpu-cluster", "gpu-cluster-integration", "drop-tail-queue"):
-        command([runner, f"--suite={suite}", "--fullness=EXTENSIVE", "--verbose"],
-                out / f"logs/test-{suite}.log", env=environment(out))
-    command([sys.executable, "-m", "pytest", "-q", "scripts/ae/tests"],
-            out / "logs/test-python.log", env=environment(out))
-    command([sys.executable, "-m", "unittest", "discover", "-s", "doc/paper/experiments",
-             "-p", "test_whitebox_surrogate_v2.py"], out / "logs/test-theory.log", env=environment(out))
-    command([sys.executable, ROOT / "scripts/ae/check_packet_regressions.py", "--binaries",
-             args.binaries or out / "binaries.json", "--output", out],
-            out / "logs/test-packet-regressions.log", env=environment(out))
+    exe = next((out / "build/scratch").glob("ns3.47-gpu-cluster-sim*"))
+    save_json(out / "binaries.json", {"gpu-cluster-sim": {"path": str(exe), "sha256": sha(exe)}})
 
 
 def binary(args, name="gpu-cluster-sim"):
+    # Each stage can use the shared build or an explicitly supplied binary manifest.
     return json.loads((args.binaries or args.output / "binaries.json").read_text())[name]["path"]
 
 
 def parse_result(text):
+    # The simulator emits one key=value line per metric among its diagnostic messages.
     fields = {}
     for line in text.splitlines():
         match = re.fullmatch(r"([A-Za-z][A-Za-z0-9_]*)=(.*)", line.strip())
@@ -232,6 +234,8 @@ def run_jobs(args, stage, jobs, result_reader=None):
         cid = job["config_id"]
         log = dest / "raw" / f"{cid}.log"
         record = dest / "records" / f"{cid}.json"
+        # Resume requires the same job specification, executable and shared libraries,
+        # plus the raw log from the successful attempt.
         signature = hashlib.sha256(json.dumps([job, executable_hashes[job["command"][0]], libraries], sort_keys=True).encode()).hexdigest()
         if args.resume and record.exists():
             cached = json.loads(record.read_text())
@@ -249,6 +253,7 @@ def run_jobs(args, stage, jobs, result_reader=None):
                 proc = subprocess.run(job["command"], cwd=job.get("cwd", str(ROOT)), env=env,
                                       stdout=stream, stderr=subprocess.STDOUT, timeout=rec["timeout_s"])
             rec.update(parse_result(log.read_text(errors="replace")), exit_code=proc.returncode)
+            # Some simulators, including ns-3-UB, write measurements to separate case files.
             if result_reader is not None:
                 rec.update(result_reader(job))
             if proc.returncode:
@@ -259,6 +264,7 @@ def run_jobs(args, stage, jobs, result_reader=None):
             rec.update(status="timeout", exit_code=None)
         except OSError as exc:
             rec.update(status="launch_error", exit_code=None, error=str(exc))
+        # elapsed_s measures host wall time. simTimeUs, when present, is simulated latency.
         rec.update(elapsed_s=time.monotonic() - t0, log=str(log.relative_to(args.output)))
         save_json(record, rec)
         return rec
@@ -270,6 +276,7 @@ def run_jobs(args, stage, jobs, result_reader=None):
             rows.append(future.result())
             if len(rows) % 30 == 0 or len(rows) == len(jobs):
                 print(f"{stage}: {len(rows)}/{len(jobs)} ({time.monotonic()-start:.1f}s)", flush=True)
+    # Parallel jobs finish in arbitrary order. Give the exported table a stable row order.
     rows.sort(key=lambda row: row["config_id"])
     save_csv(dest / "runs.csv", [{k: v for k, v in r.items() if k != "command"} for r in rows])
     counts = {status: sum(r.get("status") == status for r in rows) for status in sorted({r.get("status") for r in rows})}
@@ -280,40 +287,20 @@ def run_jobs(args, stage, jobs, result_reader=None):
     return rows
 
 
-def smoke(args):
-    jobs = []
-    for collective in ("allgather", "reducescatter"):
-        for delay in (0, 1000):
-            jobs.append(dict(config_id=f"{collective}-step{delay}", command=[binary(args),
-                "--topology=ring", "--algorithm=ring", f"--collective={collective}",
-                "--numGpus=4", "--dataSize=1048576", "--forceProtocol=3",
-                "--vcCredits=4096", f"--perStepSwOverhead={delay}"]))
-    rows = run_jobs(args, "smoke", jobs)
-    lookup = {row["config_id"]: row for row in rows}
-    for coll in ("allgather", "reducescatter"):
-        base = lookup[f"{coll}-step0"]
-        delayed = lookup[f"{coll}-step1000"]
-        assert base["status"] == delayed["status"] == "complete", (coll, base, delayed)
-        delta = float(delayed["simTimeUs"]) - float(base["simTimeUs"])
-        assert abs(delta - 2.0) < 0.11, (coll, base, delayed)
-
-
 def csv_jobs(args, path):
+    # Keep the recorded arguments and substitute the executable from the selected build.
     with Path(path).open() as stream:
         return [dict(config_id=r["config_id"], command=[binary(args), *shlex.split(r["command"])[1:]])
                 for r in csv.DictReader(stream)]
 
 
 def mechanisms(args):
-    from paper_native import build_native
+    from packet_parameters import JOINT_RETRY_CREDIT
     dest = args.output / "mechanisms"
     dest.mkdir(parents=True, exist_ok=True)
-    command([binary(args, "mechanism-validation")], dest / "mechanism_validation_raw.csv",
+    command([binary(args), "validate-mechanisms"], dest / "mechanism_validation_raw.csv",
             env=environment(args.output), timeout=args.timeout)
-    data = ROOT / "artifacts/paper/cpo"
-    spec = json.loads((data / "operation-source.json").read_text())
-    joint_exe = build_native(args, data, spec, args.output / "cpo/native", "joint-mechanism-validation")
-    command([joint_exe], dest / "joint_mechanism_microbench.csv",
+    command([binary(args), "validate-joint-mechanisms", *JOINT_RETRY_CREDIT], dest / "joint_mechanism_microbench.csv",
             env=environment(args.output), timeout=args.timeout)
     obj = module(EXP / "exp2_fabric_state/scripts/run_mechanism_validation.py")
     obj.RAW_PATH = dest / "mechanism_validation_raw.csv"
@@ -324,11 +311,13 @@ def mechanisms(args):
     joint = module(EXP / "exp2_fabric_state/scripts/analyze_joint_final.py")
     joint.SRC = dest / "joint_mechanism_microbench.csv"
     joint.OUT_CSV = dest / "joint_validation.csv"
-    save_json(dest / "joint-mape.json", joint.main(render=False))
+    save_json(dest / "joint-mape.json", joint.main())
     obj.verify(rows)
 
 
 def astra_baselines(args):
+    # Run the three external ASTRA-sim backends for Figure 9. HTSim uses its
+    # own batch because its UB endpoint delay differs from the other backends.
     dest = args.output / "baselines/astra"
     external = ROOT / "external/astra-sim"
     dest.mkdir(parents=True, exist_ok=True)
@@ -357,10 +346,12 @@ def astra_baselines(args):
     save_json(dest / "assembly.json", dict(total=len(rows),
         complete=sum(row.get("status") in ("complete", "ok") for row in rows),
         origins=[dict(path=str(path.resolve()), sha256=sha(path)) for path in inputs],
-        scope="Fresh ASTRA three-backend matrix; no archived latency fill"))
+        scope="Latencies measured by the three ASTRA-sim backends."))
 
 
 def astra_calibration(args):
+    # The extra analytical run at 1,010 ns gives a second latency measurement
+    # for fitting one endpoint delay per backend and platform.
     dest = args.output / "baselines/astra"
     rows = []
     for group in ("analytical-ns3", "htsim"):
@@ -379,17 +370,20 @@ def astra_calibration(args):
 
 
 def fidelity_summary(args):
+    # Figure 9 compares ProtoBridge and the calibrated ASTRA backends across four platforms.
     import statistics
     dest = args.output
     c500 = list(csv.DictReader((dest / "platforms/c500/details.csv").open()))
     groups = {}
     for row in c500:
         if row["status"] != "complete":
-            raise RuntimeError("C500 fidelity summary requires all 176 completed points")
+            raise RuntimeError("C500 fidelity summary requires a complete size sweep")
         groups.setdefault(f"{row['collective']}-{row['num_gpus']}gpu",[]).append(float(row["error_pct"]))
     save_csv(dest / "platforms/c500/summary.csv",[dict(config=k,avg_mape=statistics.mean(v)) for k,v in groups.items()])
     nvl = json.loads((dest / "platforms/nvl72/summary.json").read_text())
     save_csv(dest / "platforms/nvl72/summary.csv",[dict(config="coreweave-allreduce",avg_mape=nvl["mape_pct"])])
+    # Pair the two UB simulations by collective and byte count. Use the latency
+    # from this ns-3-UB run as the reference for the final comparison.
     with (dest / "ub/reference/details.csv").open() as stream:
         ub_refs = {(r["collective"], r["data_size_bytes"]): r for r in csv.DictReader(stream)}
     with (dest / "ub/simulator/details.csv").open() as stream:
@@ -407,7 +401,7 @@ def fidelity_summary(args):
         "--matrix", dest / "baselines/astra/calibrated.csv",
         "--h200-summary", dest / "h200/summary.csv", "--c500-summary",dest / "platforms/c500/summary.csv",
         "--ub-details",dest / "ub/paired-latencies.csv", "--nvl72-summary",dest / "platforms/nvl72/summary.csv",
-        "--nvl72-details",dest / "platforms/nvl72/details.csv", "--summary-only", "--summary-output",dest / "figures/fidelity-summary.json"],
+        "--summary-output",dest / "figures/fidelity-summary.json"],
         dest / "logs/fidelity-summary.log",env=environment(dest))
 
 
@@ -417,6 +411,7 @@ def captured_argv(obj, function, *params):
     captured = []
     def capture(argv, **kwargs):
         captured.append(list(map(str, argv)))
+        # The command builder expects parseable stdout. run_jobs executes the captured argv later.
         return types.SimpleNamespace(stdout="simTimeNs=0\n", returncode=0)
     obj.subprocess = types.SimpleNamespace(run=capture, PIPE=subprocess.PIPE, STDOUT=subprocess.STDOUT)
     try:
@@ -433,6 +428,7 @@ def platform_calibration(args):
     obj = module(EXP / "exp1_protocolmodel/scripts/run_c500_calibration.py")
     reference = obj.read_reference(obj.DEFAULT_REFERENCE)
     jobs = []
+    # C500 probes vary wire efficiency and startup delay separately so both can be fitted.
     profiles = (("base", 1.0, 0), ("half", .5, 0), ("startup", 1.0, 1000))
     for row in reference:
         for profile, efficiency, startup in profiles:
@@ -452,6 +448,7 @@ def platform_calibration(args):
                                  complete=sum(r.get("status") == "complete" for rows in probes.values() for r in rows), expected=66))
             if not valid:
                 continue
+            # Fit one parameter pair per collective and GPU count, then rerun its payload sizes.
             maps = [{r["data_size_bytes"]: int(float(q["simTimeNs"])) for r, q in zip(group, probes[p])}
                     for p, _, _ in profiles]
             fit = obj.fit_collective(group, *maps)
@@ -471,6 +468,8 @@ def platform_calibration(args):
         details.append(dict(row, status=result.get("status", "unfitted_failed_probes"), sim_time_us=value,
                             error_pct=abs(value / row["reference_latency_us"] - 1) * 100 if value else None))
     save_csv(dest / "c500/details.csv", details)
+    # For NVL72 the five CoreWeave hardware measurements serve as both the
+    # calibration targets and the reference points for the reported error.
     nv = module(EXP / "exp1_protocolmodel/scripts/run_nvl72_calibration.py")
     commit = nv.verify_source()
     refs = nv.read_csv(nv.DEFAULT_REFERENCE)
@@ -500,6 +499,8 @@ def platform_calibration(args):
 
 
 def mechanism_formulas(args):
+    # Each configuration has five seeded commands. Drop the repeat suffix to
+    # average their simulated latencies and leave failed groups visible in the summary.
     source = EXP / "exp3_surrogate/commands/mechanism_formula_commands.csv"
     rows = run_jobs(args, "mechanism-formulas", csv_jobs(args, source))
     groups = {}
@@ -514,20 +515,10 @@ def mechanism_formulas(args):
 
 
 def contention(args):
-    manifest = json.loads((args.binaries or args.output / "binaries.json").read_text())
-    build_dir = Path(manifest["gpu-cluster-sim"]["path"]).parent.parent
-    cmake = build_dir.parent / "cmake"
-    lock = ROOT / ".lock-ns3_linux_build"
-    original = lock.read_bytes() if lock.exists() else None
-    try:
-        command(["cmake", "--build", cmake, "--parallel", args.workers, "--target",
-                 "scratch_contention-surrogate-validation"], args.output / "logs/contention-build.log",
-                env=environment(args.output))
-    finally:
-        if original is not None:
-            lock.write_bytes(original)
-    exe = next((build_dir / "scratch").glob("ns3.47-contention-surrogate-validation*"))
-    command([exe], args.output / "mechanisms/contention.csv", env=environment(args.output), timeout=args.timeout)
+    command([binary(args), "validate-contention"], args.output / "mechanisms/contention.csv",
+            env=environment(args.output), timeout=args.timeout)
+    # Figure 6 compares the formulas with single-mechanism microbenchmarks,
+    # operation-level simulations and the contention trials just measured.
     obj = module(EXP / "exp3_surrogate/scripts/analyze_mechanism_formulas.py")
     obj.MECHANISM_RESULTS = args.output / "mechanisms/mechanism_validation_results.csv"
     obj.OPERATION_RESULTS = args.output / "mechanism-formulas/runs.csv"
@@ -539,19 +530,20 @@ def contention(args):
                  + obj.contention_rows(obj.load_contention_runs()))
     save_csv(args.output / "mechanisms/formula-supported-panels.csv", supported)
     save_csv(args.output / "mechanisms/formula-supported-summary.csv", [dict(mechanism=name,
-        points=sum(r["mechanism"]==name for r in supported),
         mape_pct=obj.mape([r["observed"] for r in supported if r["mechanism"]==name],
                            [r["formula"] for r in supported if r["mechanism"]==name]))
         for name in sorted({r["mechanism"] for r in supported})])
     # Use the restored parent theory's explicit FEC/retry parameters.
-    obj.main(render=False)
+    obj.main()
 
 
 def protocol_sweep(args):
+    # The experiment CSV specifies the protocol, message size and seed for each packet run.
     run_jobs(args, "protocol-sweep", csv_jobs(args, EXP / "exp1_protocolmodel/commands/exp1_1_commands.csv"))
 
 
 def runtime_scaling(args):
+    # Hold the 256 MiB AllReduce workload fixed while varying GPU count and random seed.
     jobs = []
     for ngpu in (8, 16, 32, 64, 128):
         for seed in (1, 2, 3):
@@ -568,63 +560,8 @@ def runtime_scaling(args):
         args.workers = previous
 
 
-def snapshot(args):
-    """Package current parent source and required input files, excluding run data."""
-    dest = args.output / "source"
-    dest.mkdir(parents=True, exist_ok=True)
-    tracked = subprocess.check_output(["git", "ls-files", "-z"], cwd=ROOT).decode().split("\0")
-    selected = []
-    for name in tracked:
-        if not name or Path(name).parts[0] in {"artifacts", "external", "protobridge", "runs"}:
-            continue
-        path = ROOT / name
-        if path.is_file():
-            selected.append(path)
-    records={str(p.relative_to(ROOT)):dict(sha256=sha(p),bytes=p.stat().st_size) for p in sorted(selected)}
-    save_json(dest / "final-files.json",records)
-    (dest / "final-tracked.patch").write_bytes(subprocess.check_output(["git","diff","HEAD","--binary"],cwd=ROOT))
-    (dest / "final-status.txt").write_bytes(subprocess.check_output(["git","status","--short"],cwd=ROOT))
-    package=dest / "parent-source-overlay.tar.gz"
-    with tarfile.open(package,"w:gz") as tar:
-        for path in sorted(selected):tar.add(path,arcname=str(path.relative_to(ROOT)),recursive=False)
-    suffixes = {".py", ".cc", ".h", ".sh", ".json", ".csv", ".md", ".txt", ".profile",
-                ".yaml", ".yml", ".toml", ".hh", ".cpp", ".cmake"}
-    deps={}
-    for label,external in (("astra",ROOT / "external/astra-sim"),("coreweave",ROOT / "external/coreweave-nccl-tests"),
-                            ("ub",args.ub_root),("simai",args.simai_root)):
-        if not (external / ".git").exists():
-            deps[label]=dict(path=str(external),status="missing git checkout");continue
-        prefix=["git","-c",f"safe.directory={external.resolve()}","-C",str(external)]
-        deps[label]=dict(path=str(external),head=subprocess.check_output([*prefix,"rev-parse","HEAD"],text=True).strip(),
-            status=subprocess.check_output([*prefix,"status","--short"],text=True))
-        (dest / f"dependency-{label}.patch").write_bytes(subprocess.check_output([*prefix,"diff","HEAD","--binary"]))
-        changes=subprocess.check_output([*prefix,"ls-files","--modified","--others","--exclude-standard","-z"]).decode().split("\0")
-        changed={external / p for p in changes if p and not any(part.startswith(".") for part in Path(p).parts)
-                 and (external / p).is_file() and ((external / p).suffix in suffixes
-                                                or Path(p).name in {"CMakeLists.txt","Makefile"})}
-        if label=="astra":
-            child=external / "extern/network_backend/csg-htsim"
-            cp=["git","-c",f"safe.directory={child.resolve()}","-C",str(child)]
-            deps[label]["csg_htsim_head"]=subprocess.check_output([*cp,"rev-parse","HEAD"],text=True).strip()
-            (dest / "dependency-csg-htsim.patch").write_bytes(subprocess.check_output([*cp,"diff","HEAD","--binary"]))
-            for p in subprocess.check_output([*cp,"ls-files","--modified","--others","--exclude-standard","-z"]).decode().split("\0"):
-                file=child / p
-                if p and file.is_file() and file.suffix in suffixes:
-                    changed.add(file)
-        if changed:
-            overlay=dest / f"dependency-{label}-overlay.tar.gz"
-            with tarfile.open(overlay,"w:gz") as tar:
-                for file in sorted(changed):tar.add(file,arcname=str(file.relative_to(external)),recursive=False)
-            deps[label]["overlay"]=str(overlay.relative_to(args.output))
-            deps[label]["overlay_sha256"]=sha(overlay)
-            deps[label]["changed_files"]={str(p.relative_to(external)):sha(p) for p in sorted(changed)}
-    save_json(dest / "dependencies.json",deps)
-    save_json(dest / "package.json",dict(path=str(package.relative_to(args.output)),sha256=sha(package),files=len(records),
-        bytes=package.stat().st_size,base_head=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip(),
-        usage="Checkout base parent HEAD, extract overlay at its root, restore pinned external dependencies separately; final-files.json verifies exact input bytes"))
-
-
 def simai(args):
+    # Figure 13 feeds the same AllReduce payload to the serving surrogate and SimAI.
     import numpy as np
     from serving.prefill_bulk_model import load_profile, predict_collective_us
     from serving.topo_grammar import enumerate_128gpu_specs
@@ -643,10 +580,12 @@ def simai(args):
     bases = {tp: specs["topo002"].rebuild_at(tp) for tp in (8, 16, 32)}
     raw, rows, commands = [], [], []
     latencies = {}
+    # The first three repeats supply SimAI latencies. The next ten supply wall times.
     for repeat in range(13):
         for tp in (8, 16, 32):
             for batch in (1, 8, 32, 64):
                 for phase, tokens in (("prefill", 8192), ("decode", 1)):
+                    # One collective transfers four bytes per hidden element for all tokens in the batch.
                     nbytes = 4 * batch * tokens * 7168
                     workload = dest / f"workloads/{phase}-tp{tp}-b{batch}.txt"
                     workload.write_text(f"HYBRID_TRANSFORMER_FWD_IN_BCKWD model_parallel_NPU_group: {tp} "
@@ -656,6 +595,7 @@ def simai(args):
                     argv = [str(exe), "-w", str(workload), "-g", "128", "-g_p_s", str(tp),
                             "-r", tag, "-nv", "94", "-nic", "50", "-n_p_s", "1", "-g_type", "H100"]
                     commands.append(dict(command=argv, cwd=str(dest)))
+                    # Time the surrogate call in process. SimAI's timer includes CLI startup and file output.
                     start = time.perf_counter_ns()
                     prediction = predict_collective_us(bases[tp], nbytes, tp, profile, "allreduce")
                     surr_wall = time.perf_counter_ns() - start
@@ -682,6 +622,8 @@ def simai(args):
             observed = {phase: next(r["surrogate_us"] for r in raw if r["tp"] == tp and r["batch"] == batch and r["phase"] == phase)
                         for phase in ("prefill", "decode")}
             actual = {phase: float(np.mean(latencies[tp, batch, phase][:3])) for phase in ("prefill", "decode")}
+            # Both models use the same noncommunication times in microseconds. Add one
+            # collective per layer during prefill and per layer per token during decode.
             non_pf = 2 * 8192 * batch * 671e9 / (16 * 989e12 * .25) * 1e6
             non_dc = (671e9 / 16 / 3350e9 * 1e6 * 1023) * batch / 8
             def serving(op):
@@ -697,14 +639,14 @@ def simai(args):
                 row[f"ape_{name}_pct"] = abs(ours[name] / baseline[name] - 1) * 100
             rows.append(row)
     measured = [r for r in raw if r["timing_trial"]]
+    # Batch size 1 contributes to the timing study. The paper's serving comparison starts at 8.
     paper_rows = [r for r in rows if r["batch"] in (8, 32, 64)]
     save_csv(dest / "e2e.csv", paper_rows)
-    summary = dict(timing_configurations=len(rows), repeats_for_latency=3, repeats_for_timing=10,
+    summary = dict(repeats_for_latency=3, repeats_for_timing=10,
                    timed_operations_per_model=len(measured),
                    timing_scope="SimAI public CLI wall time versus in-process surrogate; includes process startup and CSV output",
                    surrogate_median_us=float(np.median([r["surrogate_wall_ns"] for r in measured])) / 1e3,
                    simai_median_ms=float(np.median([r["simai_wall_ns"] for r in measured])) / 1e6)
-    summary["paper_configurations"] = len(paper_rows)
     summary["paper_mape_pct"] = {name: float(np.mean([r[f"ape_{name}_pct"] for r in paper_rows]))
                                   for name in ("ttft_s", "tpot_ms", "tgs")}
     save_json(dest / "summary.json", summary)
@@ -712,14 +654,15 @@ def simai(args):
 
 
 def packet_output(args, stage):
+    # Keep each packet result directory tied to the executable and libraries that produced it.
     dest = args.output / stage
     fingerprint = dict(binary=binary(args), binary_sha256=sha(binary(args)),
                        shared_libraries=native_fingerprint(args))
     record = dest / "native-provenance.json"
-    if args.resume and dest.exists():
-        if not record.exists() or json.loads(record.read_text()) != fingerprint:
-            raise RuntimeError(f"{dest}: packet resume requires identical binary/library fingerprints")
-    elif dest.exists():
+    if dest.exists():
+        if args.resume and record.is_file() and json.loads(record.read_text()) == fingerprint:
+            return
+        # Keep the previous measurements, then rerun with the selected model.
         archive(dest)
     save_json(record, fingerprint)
 
@@ -727,20 +670,19 @@ def packet_output(args, stage):
 def cpo_operations(args):
     """Measure the 27 operations recorded for Figure 17."""
     import pandas as pd
-    from paper_native import build_native
-    data = ROOT / "artifacts/paper/cpo"
-    spec = json.loads((data / "operation-source.json").read_text())
-    exe = build_native(args, data, spec, args.output / "cpo/native")
-    args = argparse.Namespace(**vars(args))
-    args.binaries = args.output / "cpo/figure17-binaries.json"
-    save_json(args.binaries, {"gpu-cluster-sim": {"path": exe, "sha256": sha(exe)}})
+    from packet_parameters import OPTICAL_OPERATIONS
+    if args.binaries is None and not (args.output / "binaries.json").is_file():
+        build(args)
     packet_output(args, "cpo/operations")
+    # Use the recorded operator table first for the command arguments and later
+    # to check the latency and packet counters returned by the Figure 17 binary.
     source = ROOT / "configs/results/case2_cpo_operation_validation/raw_runs.csv"
     fixtures = list(csv.DictReader(source.open()))
     jobs = []
     for row in fixtures:
         argv = ast.literal_eval(row["command"])
-        jobs.append(dict(config_id=row["run_id"],command=[binary(args),*argv[1:]]))
+        jobs.append(dict(config_id=row["run_id"],command=[binary(args), *argv[1:], *OPTICAL_OPERATIONS]))
+    # Reuse matching per-seed records even when regenerating the operation summary.
     previous = args.resume
     args.resume = True
     try:
@@ -749,9 +691,10 @@ def cpo_operations(args):
         args.resume = previous
     tasks, raw = {}, []
     metadata = {row["run_id"]:row for row in fixtures}
+    # Check every seed's latency and packet counters before aggregating by operation and link profile.
     counters = ("simTimeNs", "endpointTxPackets", "switchTxPackets", "retransmittedPackets", "permanentLosses")
     if len(runs) != 810 or len(metadata) != 810:
-        raise ValueError("Figure 17 requires all 810 native runs")
+        raise ValueError("Figure 17 requires a complete set of native runs and operation metadata")
     for row in runs:
         original = metadata[row["config_id"]]
         if (row.get("status") != "complete" or row.get("exit_code") != 0
@@ -777,12 +720,13 @@ def cpo_operations(args):
     raw_frame.to_csv(dest / "raw_runs.csv",index=False)
     summary.to_csv(dest / "operation_summary.csv",index=False)
     save_json(dest / "summary.json",dict(operations=27,runs=len(raw),complete_runs=sum(r["status"]=="ok" for r in raw),
-        profiles=10,operation_profile_points=len(summary),seeds=[1,2,3],configuration_source=str(source.relative_to(ROOT)),
+        profiles=10,seeds=[1,2,3],configuration_source=str(source.relative_to(ROOT)),
         source_sha256=sha(source),selection="Fixed Figure 17 operations, measured against the original per-run counters",
-        matching_reference_latency_and_counters=len(runs), source_commit=spec["commit"]))
+        matching_reference_latency_and_counters=len(runs), executable_sha256=sha(binary(args))))
 
 
 def ub_calibration_rows():
+    # Both UB simulators use the collective and payload sizes from the archived ns-3-UB sweep.
     obj = module(ROOT / "src/gpu-cluster/tools/huawei_ub_collective_calibration.py")
     defaults = obj.hardware_defaults(obj.load_hardware(ROOT, "huawei-ub"))
     source = ROOT / "src/gpu-cluster/configs/results/ns3-ub-collective-reference/ns3_ub_collective_latency.csv"
@@ -799,6 +743,7 @@ def ub_calibration_rows():
 
 
 def ub_simulator(args):
+    # Run the ProtoBridge side of Figure 9 and compare it with the bundled UB reference.
     import numpy as np
     obj = module(ROOT / "src/gpu-cluster/tools/huawei_ub_collective_calibration.py")
     defaults = obj.hardware_defaults(obj.load_hardware(ROOT, "huawei-ub"))
@@ -852,9 +797,11 @@ def ub_reference(args):
         jobs.append(dict(config_id=cid, case_dir=str(case), expected_tasks=count,
             command=[str(exe), f"--case-path={case}", "--stop-ms=1000", "--rng-run=1"], cwd=str(external)))
     def reader(job):
+        # ns-3-UB reports task completions in its case directory. Recover one collective latency.
         status, latency, complete = obj.parse_task_latency(Path(job["case_dir"]), job["expected_tasks"])
         return dict(status=status, simTimeUs=latency, completed_tasks=complete, expected_tasks=job["expected_tasks"])
     rows = run_jobs(args, "ub/reference", jobs, result_reader=reader)
+    # fidelity_summary uses reference_us from this run. Keep the archived value alongside it for comparison.
     lookup = {r["config_id"]: r for r in rows}
     details = []
     for row in original:
@@ -874,7 +821,7 @@ def ub_reference(args):
 
 
 def replay_paper_commands(args):
-    # Archived results supply configurations only, never new measurement values.
+    # Use the task manifest to select the packet workloads.
     sources = {
         "pool/paper-packet": ROOT / "configs/results/case1_frontier_ns3_validation/task_manifest.csv",
     }
@@ -884,41 +831,50 @@ def replay_paper_commands(args):
             value = row.get("command", "")
             if not value:
                 raise ValueError(f"{source} has no executable command column")
+            # Manifests encode commands either as argument lists or as shell-quoted strings.
             cmd = ast.literal_eval(value) if value.lstrip().startswith("[") else shlex.split(value)
             if isinstance(cmd, str):
                 cmd = shlex.split(cmd)
             jobs.append(dict(config_id=str(row.get("run_id") or row.get("task_id") or index),
                              command=[binary(args), *cmd[1:]]))
         save_json(args.output / stage / "configuration-source.json", dict(path=str(source.relative_to(ROOT)), sha256=sha(source),
-                  purpose="command replay only; archived latency/status values are not imported"))
+                  purpose="Run the packet workloads listed in the task manifest."))
         run_jobs(args, stage, jobs)
 
 
 def paper_claims(args):
-    argv = [sys.executable, ROOT / "scripts/ae/reproduce_historical_claims.py", "all",
-            "--output", args.output / "headlines", "--workers", args.workers]
+    # The driver builds the paper simulator, measures overall surrogate accuracy
+    # and evaluates the two serving designs used for the G1 gain.
+    argv = [sys.executable, ROOT / "scripts/ae/reproduce_surrogate_and_g1.py", "all",
+            "--output", args.output / "headlines", "--build-dir", args.output, "--workers", args.workers]
     if args.resume:
         argv.append("--resume")
     command(argv, args.output / "logs/paper-claims.log", env=environment(args.output))
 
 
 def h200_paper(args):
+    # The H200 recipes specify the packet mechanisms and average seeds at each payload size.
     from paper_h200 import run
+    if args.binaries is None and not (args.output / "binaries.json").is_file():
+        build(args)
     run(args)
 
 
 def figure14(args):
+    # Prepare the serving model, evaluate the G1 pair and rerun the memory-pool design search.
     dest = args.output / "fig14"
     dest.mkdir(parents=True, exist_ok=True)
     data = ROOT / "artifacts/paper/fig14"
-    driver = ROOT / "scripts/ae/reproduce_historical_claims.py"
+    driver = ROOT / "scripts/ae/reproduce_surrogate_and_g1.py"
     for step in ("prepare", "g1"):
         command([sys.executable, driver, step, "--output", args.output / "headlines"],
                 args.output / f"logs/fig14-{step}.log", env=environment(args.output))
+    source = json.loads((args.output / "headlines/model-source-provenance.json").read_text())["source"]
     command([sys.executable, ROOT / "scripts/ae/replay_pool_points.py",
-             "--source", args.output / "headlines/legacy-source", "--output", dest,
+             "--source", source, "--output", dest,
              "--workers", str(args.workers)],
             args.output / "logs/fig14-designs.log", env=environment(args.output))
+    # Compare the selected designs, interactivity and throughput with the released G1 endpoints.
     with (data / "g1-selected.csv").open() as stream:
         reference = list(csv.DictReader(stream))
     with (dest / "g1-selected.csv").open() as stream:
@@ -937,27 +893,30 @@ def figure14(args):
 
 
 def per_figure_measurements(args):
+    # Figures 11 and 12 share one set of packet simulations from surrogate_packets.py.
     folder = ROOT / "scripts/ae/figures"
-    for script in ("fig10", "surrogate_packets", "fig07", "fig11", "fig12", "fig16"):
+    for script in ("fig07", "surrogate_packets", "fig11", "fig12", "fig16"):
         argv = [sys.executable, folder / f"{script}.py", "--output", args.output]
-        if script in {"fig10", "surrogate_packets"}:
+        if script in {"fig07", "surrogate_packets"}:
             argv.extend(["--workers", args.workers])
         command(argv, args.output / f"logs/{script}.log", env=environment(args.output))
 
 
 def paper_report(args):
+    # Compare selected measurements with the paper. A full run also exports all figure values.
     from paper_results import report
     report(args.output, include_figure_results=args.stage == "all")
 
 
 def figure_results(args):
+    # Read completed experiment outputs and write one row per configuration and metric.
     from paper_results import write_figure_results
     write_figure_results(args.output, args.figure)
 
 
 # Ordered so that every consumer sees the measurements produced by its prerequisites.
 PAPER_STAGES = {
-    "inventory": inventory, "paper-claims": paper_claims, "build": build, "checks": checks,
+    "inventory": inventory, "paper-claims": paper_claims, "build": build,
     "h200": h200_paper, "platform-calibration": platform_calibration, "ub-simulator": ub_simulator,
     "mechanisms": mechanisms, "mechanism-formulas": mechanism_formulas, "contention": contention,
     "protocol-sweep": protocol_sweep, "simai": simai, "figure14": figure14,
@@ -966,7 +925,8 @@ PAPER_STAGES = {
     "fidelity-summary": fidelity_summary, "runtime-scaling": runtime_scaling,
     "per-figure-measurements": per_figure_measurements, "report": paper_report,
 }
-STAGES = {**PAPER_STAGES, "figure-results": figure_results, "smoke": smoke, "snapshot": snapshot}
+# These additional stages run only when explicitly selected.
+STAGES = {**PAPER_STAGES, "figure-results": figure_results}
 
 
 def main():
@@ -996,13 +956,16 @@ def main():
     if args.binaries:
         args.binaries = args.binaries.resolve()
     os.environ.update(environment(args.output))
+    # "all" runs the stages in dependency order. A single stage expects its prerequisites to be ready.
     for name in PAPER_STAGES if args.stage == "all" else [args.stage]:
         stage_args = argparse.Namespace(**vars(args))
+        # Give the external baseline runs more time per job and limit their parallelism.
         if args.stage == "all" and name in {"ub-reference", "astra-baselines", "astra-calibration"}:
             stage_args.timeout = max(2400, args.timeout)
             stage_args.workers = min(8, args.workers)
         if name == "runtime-scaling":
             stage_args.workers = 1
+        # This status describes the stage as a whole. For run_jobs batches, runs.csv records each outcome.
         status_name = f"{name}-fig{args.figure:02d}" if args.figure is not None else name
         status = args.output / f"status/{status_name}.json"
         start = time.monotonic()

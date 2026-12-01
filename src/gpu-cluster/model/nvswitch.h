@@ -132,6 +132,9 @@ class NvSwitch : public FabricSwitch
     /// Retry ownership for switch-generated collective results.
     Ptr<LlrManager> GetLlrManager() const;
 
+    /// Packets forwarded to output ports by the switch.
+    uint32_t GetTxPackets() const { return m_txPackets; }
+
     /**
      * @brief Set arbitration interval
      * @param interval Arbitration interval in nanoseconds
@@ -401,6 +404,8 @@ class NvSwitch : public FabricSwitch
     // Link degradation
     std::vector<Ptr<LinkDegradationModel>> m_portDegradationModels; ///< Per-port degradation models
     Ptr<FecModel> m_fecModel;                     ///< FEC decode model (shared with endpoints)
+    bool m_protectOffloadResults = true;
+    bool m_reliableVoqFeedback = true;
     bool m_llrEnabled = false;                    ///< LLR enabled on switch NVLink ports
 
     // Arbitration

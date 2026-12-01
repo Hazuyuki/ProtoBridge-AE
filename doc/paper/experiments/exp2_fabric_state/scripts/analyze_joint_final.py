@@ -2,7 +2,7 @@
 """Joint mechanism validation: Fig-6 style panels for contention+credit and
 retry+credit, ns-3 microbench vs analytical composition.
 
-Data: joint_mechanism_microbench.csv (real ns-3 runs, ASan-clean binary).
+Data: joint_mechanism_microbench.csv (gpu-cluster-sim validate-joint-mechanisms).
 Cases per size (1/4/16/64/256 MiB, 100 Gb/s, 5us, 4096B, cr=8):
   joint_sc  single flow, credit-limited            (credit alone)
   joint_ccu two flows shared output, cr=unlimited  (contention alone)
@@ -18,16 +18,12 @@ Oracles:
 """
 import csv, math
 import numpy as np
-import matplotlib
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 from pathlib import Path
 from collections import defaultdict
 
-EXP = Path(__file__).resolve().parents[5] / 'doc/paper/experiments/exp2_fabric_state'
-SRC = EXP / "parsed/joint_mechanism_microbench.csv"
-OUT_CSV = EXP / "parsed/exp2_joint_validation_final.csv"
-FIG = EXP / "figures/exp2_joint_validation_final.pdf"
+OUTPUT = Path(__file__).resolve().parents[5] / "runs/paper/mechanisms"
+SRC = OUTPUT / "joint_mechanism_microbench.csv"
+OUT_CSV = OUTPUT / "joint_validation.csv"
 SIZES = [1, 4, 16, 64, 256]
 WIRE = 41
 RATE = 100e9
@@ -85,7 +81,7 @@ def retry_credit_completion(P, n_lost):
     wave = 2 * DELAY + CR * T + T_CREDIT
     return base + hoq + n_lost * wave
 
-def main(*, render=True):
+def main():
     g = defaultdict(list)
     with SRC.open(newline="") as f:
         for row in csv.DictReader(f):
@@ -133,55 +129,8 @@ def main(*, render=True):
     }
     print("MAPE:", {k: round(v, 2) for k, v in stats.items()})
 
-    if not render:
-        return stats
+    return stats
 
-    # Fig-6 style: 4 panels
-    plt.rcParams.update({
-        "font.family": "serif", "font.size": 6.8,
-        "axes.labelsize": 6.8, "axes.titlesize": 7.0,
-        "legend.fontsize": 6.2, "xtick.labelsize": 6.2, "ytick.labelsize": 6.2,
-        "axes.linewidth": 0.65, "pdf.fonttype": 42, "ps.fonttype": 42,
-    })
-    panels = [
-        ("single_credit", "Credit pressure (single)"),
-        ("contention_only", "Output contention (single)"),
-        ("joint_cc", "Contention + credit (joint)"),
-        ("joint_rc", "Retry + credit (joint)"),
-    ]
-    fig, axes = plt.subplots(2, 2, figsize=(3.45, 2.78))
-    x = np.arange(len(rows))
-    oracle_key = {
-        "single_credit": "oracle_single",
-        "contention_only": "oracle_contention",
-        "joint_cc": "oracle_joint_cc",
-        "joint_rc": "oracle_joint_rc",
-    }
-    for idx, (axis, (key, title)) in enumerate(zip(axes.flat, panels)):
-        obs = [r[f"ns_{key}"] for r in rows]
-        pred = [r[oracle_key[key]] for r in rows]
-        axis.bar(x, obs, color="#126E75", label="ProtoBridge", width=0.58)
-        axis.plot(x, pred, color="#C77800", marker="o", markersize=2.8,
-                  linewidth=1.05, label="Formula")
-        axis.set_xticks(x)
-        axis.set_xticklabels([str(s) for s in SIZES])
-        axis.set_title(f"({chr(ord('a')+idx)}) {title}")
-        err = stats[key]
-        axis.text(0.97, 0.93, f"{err:.1f}% MAPE", transform=axis.transAxes,
-                  ha="right", va="top", fontsize=5.9, color="#4B5053",
-                  bbox={"facecolor": "white", "edgecolor": "none", "alpha": 0.78, "pad": 0.5})
-        axis.grid(axis="y", color="#D8DBDD", linewidth=0.45)
-        axis.tick_params(length=2.2, width=0.55)
-        if idx >= 2:
-            axis.set_xlabel("Transfer size (MiB)")
-        if idx % 2 == 0:
-            axis.set_ylabel("Latency (µs)")
-        if idx == 0:
-            axis.legend(loc="upper left", frameon=False)
-    fig.tight_layout(pad=0.4)
-    fig.savefig(FIG, bbox_inches="tight")
-    print(f"figure -> {FIG}")
-    print(f"csv -> {OUT_CSV}")
 
 if __name__ == "__main__":
     main()

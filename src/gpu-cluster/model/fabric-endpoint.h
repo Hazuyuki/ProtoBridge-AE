@@ -486,6 +486,7 @@ class FabricEndpoint : public Application
                            uint16_t protocol, const Address& source,
                            const Address& destination, NetDevice::PacketType packetType);
 
+    void ReturnDataCredit(const FabricHeader& header);
     void SendCreditPacket(uint16_t destRank, uint8_t vcId, uint16_t count,
                           uint32_t seqNum, uint16_t flowId);
     void SendLlrAckPacket(const FabricHeader& receivedHeader, bool cumulative,
@@ -582,6 +583,17 @@ class FabricEndpoint : public Application
     uint32_t m_llrRetryLimit;                       ///< Maximum retry count for LLR (default 3)
     std::unordered_map<uint64_t, Ptr<Packet>> m_llrPending; ///< Prepared, not yet transmitted
     Ptr<LlrManager> m_llrManager;                   ///< LLR manager for retry buffer
+    bool m_retryBufferOnEnqueue = false;
+    bool m_protectOffloadResults = true;
+    bool m_bufferOffloadInputs = false;
+    bool m_retryAsData = false;
+    bool m_creditOnArrival = false;
+    bool m_creditAcknowledgesRetry = true;
+    bool m_separateRetryAck = false;
+    bool m_coalesceBulkFragments = true;
+    bool m_uniformBulkStripes = false;
+    bool m_filterStaleNacks = true;
+    bool m_deduplicateCredits = true;
     bool m_isRetransmitting;                        ///< True during retransmission, prevents StorePacket reset
     std::unordered_map<uint64_t, uint32_t> m_gbnNextAckSeq;
     std::unordered_map<uint64_t, std::set<uint32_t>> m_gbnPendingAcks;

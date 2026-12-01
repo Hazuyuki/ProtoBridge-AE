@@ -1,1 +1,0 @@
-{"metadata": {"source": "emulator_ldpreload", "model": "glm-5.2_pdsplit", "tp_size": 16, "num_ranks": 0, "batch_size": 1, "seq_len": 1, "phase": "pdsplit"}, "operations": []}

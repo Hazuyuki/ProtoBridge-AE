@@ -238,7 +238,7 @@ def _case1_strategies() -> tuple[dict[str, dict[str, int]], set[str]]:
         try:
             resources = strategy_resources(name, *_strategy_fields(strategy))
         except ValueError:
-            # The legacy grid contains partial TP x EP x PP groups. They
+            # The parallelism grid contains partial TP x EP x PP groups. They
             # cannot form executable replicas and must not enter the search.
             continue
         strategies[name] = strategy
@@ -561,12 +561,12 @@ def end_to_end_tgs_per_gpu(
     Disaggregated execution has independent phase pools. Its request rate is
     bounded by prefill, KV transfer, and decode capacity.
     """
-    legacy_replicas = int(replicas or 0)
-    legacy_batch = int(batch or 0)
-    prefill_replicas = int(prefill_replicas or legacy_replicas)
-    decode_replicas = int(decode_replicas or legacy_replicas)
-    prefill_batch = int(prefill_batch or legacy_batch)
-    decode_batch = int(decode_batch or legacy_batch)
+    shared_replicas = int(replicas or 0)
+    shared_batch = int(batch or 0)
+    prefill_replicas = int(prefill_replicas or shared_replicas)
+    decode_replicas = int(decode_replicas or shared_replicas)
+    prefill_batch = int(prefill_batch or shared_batch)
+    decode_batch = int(decode_batch or shared_batch)
     if (
         input_tokens < 0
         or output_tokens <= 0
@@ -592,11 +592,11 @@ def end_to_end_tgs_per_gpu(
                 prefill_batch / kv_transfer_time_us,
             )
     else:
-        if legacy_replicas <= 0 or legacy_batch <= 0:
+        if shared_replicas <= 0 or shared_batch <= 0:
             return 0.0
         request_rate_per_us = (
-            legacy_replicas
-            * legacy_batch
+            shared_replicas
+            * shared_batch
             / (prefill_time_us + decode_time_us)
         )
     return (

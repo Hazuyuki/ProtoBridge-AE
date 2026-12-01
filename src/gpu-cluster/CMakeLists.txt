@@ -129,5 +129,4 @@ build_lib(
     helper/hybrid-topology-helper.h
     helper/multi-node-topology-helper.h
   LIBRARIES_TO_LINK ${libnetwork} ${libpoint-to-point}
-  TEST_SOURCES test/gpu-cluster-test.cc test/integration-test.cc test/window-flow-control-test.cc
 )

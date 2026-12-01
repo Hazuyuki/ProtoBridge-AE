@@ -2,6 +2,7 @@
 """Search the original Fig. 14 candidate space and select the GLM-5.2 G1 endpoints."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import hashlib
 import json
 from pathlib import Path
 import subprocess
@@ -68,12 +69,12 @@ def select_g1(designs, frontier):
     return selected
 
 
-def count_matches(rows, reference_name):
+def matches_reference(rows, reference_name):
     expected = pd.read_csv(REFERENCE / reference_name).set_index(DESIGN)[METRICS].sort_index()
     actual = rows.set_index(DESIGN)[METRICS].sort_index()
     if not actual.index.equals(expected.index):
         raise ValueError(f"Figure 14 design identities differ from {reference_name}")
-    return int(np.isclose(actual, expected, rtol=1e-9, atol=1e-9).all(axis=1).sum())
+    return bool(np.isclose(actual, expected, rtol=1e-9, atol=1e-9).all())
 
 
 def summarize(case, out, jobs):
@@ -84,21 +85,18 @@ def summarize(case, out, jobs):
     select_g1(designs, frontier).to_csv(out / "g1-selected.csv", index=False)
     feasible = {}
     for job in jobs:
-        counts = json.loads((job / "summary.json").read_text())["one_million_context_feasible"]
-        for model, count in counts.items():
-            feasible[model] = feasible.get(model, 0) + count
-    # Compare only after the complete search and both endpoint selections.
-    measured = count_matches(designs, "plot-points.csv.gz")
-    frontier_matches = count_matches(frontier, "frontier.csv")
+        raw = pd.read_parquet(job / "results.parquet", columns=["model", "context", "status"])
+        for model, count in raw.loc[raw.context.eq("1m") & raw.status.eq("ok")].groupby("model").size().items():
+            feasible[model] = feasible.get(model, 0) + int(count)
+    # Verify search coverage before optimization and every metric after selection.
+    coverage_hash = hashlib.sha256(json.dumps(feasible, sort_keys=True).encode()).hexdigest()
     reference = json.loads((REFERENCE / "summary.json").read_text())
-    summary = dict(feasible_before_optimization=feasible, total_feasible=sum(feasible.values()),
-                   selected_designs=len(designs), feasible_designs=int(designs.status.eq("ok").sum()),
-                   frontier_points=len(frontier), matching_all_four_metrics=measured,
-                   reference_frontier_points=reference["frontier_points"], matching_frontier_points=frontier_matches)
-    (out / "sweep-summary.json").write_text(json.dumps(summary, indent=2) + "\n")
-    print(summary)
-    if (feasible != reference["one_million_context_feasible"]
-            or measured != reference["optimized_points"] or frontier_matches != reference["frontier_points"]):
+    checks = dict(feasible_coverage_matches=coverage_hash == reference["feasible_coverage_sha256"],
+                  design_metrics_match=matches_reference(designs, "plot-points.csv.gz"),
+                  frontier_metrics_match=matches_reference(frontier, "frontier.csv"))
+    (out / "sweep-summary.json").write_text(json.dumps(checks, indent=2) + "\n")
+    print(checks)
+    if not all(checks.values()):
         raise ValueError("Figure 14 search measurements differ from the original sweep")
 
 
