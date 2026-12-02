@@ -70,6 +70,35 @@ scripts/ae/run_full.sh
 \end{lstlisting}
 The script runs the packet simulations and external baselines, evaluates the latency models, and runs the serving experiments. Figures~11 and~12 use the same AllReduce and AllToAll packet measurements.
 
+\clearpage
 \subsection{Evaluation and expected results}
-Compare each CSV in \path{runs/paper/figures/} with the file of the same name in \path{artifacts/paper/figures/}. For example, \path{fig12.csv} contains the model errors, ranking accuracies, and simulation budgets for Figure~12.
+\raggedright\interlinepenalty=10000
+Open the CSV for each figure in \path{runs/paper/figures/}. Each row gives one measurement. The \path{output_file} field names the source table, \path{configuration} identifies the data point, and \path{metric} names the quantity in \path{value}. Match these three fields to compare your run with the same CSV in \path{artifacts/paper/figures/}. Within each figure, select the indicated source tables by filename in \path{output_file}.
+
+\smallskip\noindent\textbf{Figure~6. Fabric mechanisms (\texttt{fig06.csv}).}
+For panels (a)--(d), select \path{formula-validation.csv} and group by mechanism and payload size. The mechanisms are credit pressure, FEC coding, high-BER retry, and output contention, respectively. Divide \path{formula} by \path{observed} to read the surrogate-to-ProtoBridge ratio at each size. For panels (e) and (f), use \path{joint_validation.csv}. Pair \path{oracle_joint_cc} with \path{ns_joint_cc} for credit with contention and \path{oracle_joint_rc} with \path{ns_joint_rc} for credit with retry. Each pair gives predicted and simulated latency in microseconds.
+
+\smallskip\noindent\textbf{Figure~7. AllReduce prediction error (\texttt{fig07.csv}).}
+For panel (a), select \path{algo.csv} and compare \path{latency_bandwidth_mape_pct} with \path{surrogate_mape_pct} for Ring, Tree, and NVLS. For panel (b), select \path{data_size.csv} and compare the same metrics at each transfer size, given in bytes. The two values are the heights of the bars. Lower mean absolute percentage error (MAPE) indicates a closer fit to packet simulation.
+
+\smallskip\noindent\textbf{Figure~9. Platform accuracy (\texttt{fig09.csv}).}
+For panels (a)--(c), select \path{fidelity-summary.json} and the \path{configurationMapePercent} entries for \path{h200}, \path{c500}, and \path{ub}, respectively. Each metric names a collective configuration. Compare its MAPE across ProtoBridge and the three ASTRA-sim backends. H200 and C500 use hardware measurements as the reference, and UB uses ns-3-UB. Panel (d) shows individual GB200 NVL72 AllReduce payloads. For each \path{data_size_bytes}, compare \path{error_pct} in \path{platforms/nvl72/details.csv} with the NVL72 entries in \path{baselines/astra/calibrated.csv}. Each percentage uses the CoreWeave hardware latency at that size as its reference.
+
+\smallskip\noindent\textbf{Figure~11. Latency and rank (\texttt{fig11.csv}).}
+For panel (a), pair \path{actual_us} with \path{surrogate_us} for each configuration in \path{predictions.csv}. Divide both by 1,000 to read the axes in milliseconds. A point on the diagonal has equal predicted and simulated latency. The \path{summary.json} entries give MAPE and the 95th-percentile absolute percentage error. For panel (b), pair \path{actual_us_rank} with \path{surrogate_us_rank} in \path{ranks.csv} for the same GPU count and transfer size. The paper shows the 1\,MiB and 256\,MiB cases for 8 and 16 GPUs. Smaller ranks indicate faster designs.
+
+\smallskip\noindent\textbf{Figure~12. Model comparison and simulation budget (\texttt{fig12.csv}).}
+For panel (a), read \path{mape_pct} and \path{global_rank_pct} by model in \path{accuracy.csv}. Higher ranking accuracy means the model orders more design pairs correctly. For panel (b), read \path{mape_pct} in \path{holdouts.csv} for each model and held-out workload group. For panel (c), pair \path{realized_budget_pct} with \path{guaranteed_zero_regret_pct} in \path{budgets.csv}. The first is the percentage of candidates simulated and the second is the percentage of workloads guaranteed to retain a fastest design. The \path{budget-summary.csv} rows give the smallest tested budget that succeeds for every workload.
+
+\smallskip\noindent\textbf{Figure~13. End-to-end serving (\texttt{fig13.csv}).}
+Select \path{e2e.csv} and hold tensor parallelism (\path{tp}) and batch size fixed. Pair the \path{surrogate_} and \path{simai_} metrics ending in \path{tgs} for panel (a), \path{ttft_s} for (b), and \path{tpot_ms} for (c). These pairs compare throughput in tokens per GPU per second, time to first token in seconds, and time per output token in milliseconds.
+
+\smallskip\noindent\textbf{Figure~14. Memory-pool frontiers (\texttt{fig14.csv}).}
+Select DeepSeek-V3, GLM-5.2, or Qwen3-235B for panels (a), (b), or (c), respectively. Pair \path{interactivity_per_s} on the horizontal axis with \path{tgs_tok_s} on the vertical axis for each design. The \path{designs.csv} rows give the candidate points. Use \path{pool_tier} to distinguish memory tiers and \path{frontier.csv} to locate the frontier. To check the G1 gain in panel (b), use \path{g1-selected.csv} and divide the G1 value by the \texttt{no-pool maximum} value for the same metric.
+
+\smallskip\noindent\textbf{Figure~16. Memory-pool sensitivity (\texttt{fig16.csv}).}
+The G1 experiment varies high-bandwidth flash read bandwidth and access latency separately. Select \path{sweep=bandwidth} for the left plot and \path{sweep=latency} for the right. At each setting, read \path{normalized_tgs} and \path{normalized_interactivity} for the two curves. Both use the design at 3,200\,GB/s per node and 20\,$\mu$s as their reference. A value of 1 means the metric equals its reference value.
+
+\smallskip\noindent\textbf{Figure~17. Optical-link operation latency (\texttt{fig17.csv}).}
+Select \path{model=glm-5.2} in \path{operation_summary.csv}. Each \path{component} identifies an operation on the horizontal axis and each \path{profile} identifies a link configuration. For example, \path{decode_ep_dispatch} corresponds to D-A2A-d. Read \path{latency_normalized_to_oe} for each bar. The O/E baseline is 1. A value below 1 means that co-packaged optics (CPO) reduced latency for that operation.\par
 \endgroup
