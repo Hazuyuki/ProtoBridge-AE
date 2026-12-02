@@ -1,0 +1,358 @@
+figure,output_file,configuration,metric,value
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=1.0",observed,3.6551885530890607
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=1.0",formula,3.7408397967370957
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=1.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=16.0",observed,3.8862546076650375
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=16.0",formula,3.891902855429549
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=16.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=256.0",observed,3.9015448659877277
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=256.0",formula,3.9018991017179188
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=256.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=4.0",observed,3.838025957714046
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=4.0",formula,3.860372618798409
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=4.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=64.0",observed,3.8984783637159492
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=64.0",formula,3.8998943277431684
+6,mechanisms/formula-validation.csv,"mechanism=Credit pressure, size_mib=64.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=1.0",observed,1.0589981079101562
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=1.0",formula,1.0589981079101562
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=1.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=16.0",observed,1.0583901405334473
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=16.0",formula,1.0583901405334473
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=16.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=256.0",observed,1.0583673417568207
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=256.0",formula,1.0583673417568207
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=256.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=4.0",observed,1.058511734008789
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=4.0",formula,1.058511734008789
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=4.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=64.0",observed,1.0583698749542236
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=64.0",formula,1.0583698749542236
+6,mechanisms/formula-validation.csv,"mechanism=FEC coding, size_mib=64.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=1",observed,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=1",formula,1.0003423643158549
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=1",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=16",observed,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=16",formula,1.011787489395609
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=16",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=256",observed,1.4159672253878466
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=256",formula,1.1891877357595622
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=256",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=4",observed,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=4",formula,1.0024623682844258
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=4",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=64",observed,1.1490231489082254
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=64",formula,1.0498300655166817
+6,mechanisms/formula-validation.csv,"mechanism=High-BER retry, size_mib=64",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=1.0",observed,1.0970480959808602
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=1.0",formula,1.1104191669825372
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=1.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=16.0",observed,1.0998144225459279
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=16.0",formula,1.111067610636825
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=16.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=256.0",observed,1.0999883971504656
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=256.0",formula,1.1111083913310627
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=256.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=4.0",observed,1.0994535680094264
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=4.0",formula,1.110937313333824
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=4.0",without_term,1.0
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=64.0",observed,1.0999657978459096
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=64.0",formula,1.1111002327977455
+6,mechanisms/formula-validation.csv,"mechanism=Output contention, size_mib=64.0",without_term,1.0
+6,mechanisms/formula-ablation.csv,mechanism=Credit pressure,full_mape_pct,0.6232522858496325
+6,mechanisms/formula-ablation.csv,mechanism=Credit pressure,without_term_mape_pct,73.91458936692686
+6,mechanisms/formula-ablation.csv,mechanism=FEC coding,full_mape_pct,0.0
+6,mechanisms/formula-ablation.csv,mechanism=FEC coding,without_term_mape_pct,5.529132801759806
+6,mechanisms/formula-ablation.csv,mechanism=High-BER retry,full_mape_pct,5.22158242367036
+6,mechanisms/formula-ablation.csv,mechanism=High-BER retry,without_term_mape_pct,8.469289585080329
+6,mechanisms/formula-ablation.csv,mechanism=Output contention,full_mape_pct,1.0619360327436471
+6,mechanisms/formula-ablation.csv,mechanism=Output contention,without_term_mape_pct,9.029124538185949
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=1, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=1, phase=0.37",simulated_us,93.542
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=1, phase=0.37",formula_us,94.6821111111
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=1, phase=0.37",error_pct,1.21882267977
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=32, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=32, phase=0.37",simulated_us,95.859
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=32, phase=0.37",formula_us,94.6821111111
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=32, phase=0.37",error_pct,1.22772915312
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=8, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=8, phase=0.37",simulated_us,93.211
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=8, phase=0.37",formula_us,94.6821111111
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.1, burst_packets=8, phase=0.37",error_pct,1.57825912297
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=1, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=1, phase=0.37",simulated_us,106.451
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=1, phase=0.37",formula_us,113.512333333
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=1, phase=0.37",error_pct,6.63341192975
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=32, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=32, phase=0.37",simulated_us,106.451
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=32, phase=0.37",formula_us,113.512333333
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=32, phase=0.37",error_pct,6.63341192975
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=8, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=8, phase=0.37",simulated_us,106.451
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=8, phase=0.37",formula_us,113.512333333
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.25, burst_packets=8, phase=0.37",error_pct,6.63341192975
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=1, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=1, phase=0.37",simulated_us,127.39
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=1, phase=0.37",formula_us,170.003
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=1, phase=0.37",error_pct,33.4508203156
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=32, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=32, phase=0.37",simulated_us,127.411
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=32, phase=0.37",formula_us,170.003
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=32, phase=0.37",error_pct,33.4288248267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=8, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=8, phase=0.37",simulated_us,127.331
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=8, phase=0.37",formula_us,170.003
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.5, burst_packets=8, phase=0.37",error_pct,33.5126559911
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=1, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=1, phase=0.37",simulated_us,148.656
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=1, phase=0.37",formula_us,339.475
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=1, phase=0.37",error_pct,128.362797331
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=32, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=32, phase=0.37",simulated_us,148.559
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=32, phase=0.37",formula_us,339.475
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=32, phase=0.37",error_pct,128.511904361
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=8, phase=0.37",baseline_us,85.267
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=8, phase=0.37",simulated_us,148.506
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=8, phase=0.37",formula_us,339.475
+6,mechanisms/contention.csv,"size_mib=1, offered_load=0.75, burst_packets=8, phase=0.37",error_pct,128.593457503
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=1, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=1, phase=0.37",simulated_us,1491.686
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=1, phase=0.37",formula_us,1506.94877778
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=1, phase=0.37",error_pct,1.02318971806
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=32, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=32, phase=0.37",simulated_us,1494.003
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=32, phase=0.37",formula_us,1506.94877778
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=32, phase=0.37",error_pct,0.866516183554
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=8, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=8, phase=0.37",simulated_us,1491.355
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=8, phase=0.37",formula_us,1506.94877778
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.1, burst_packets=8, phase=0.37",error_pct,1.04561139218
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=1, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=1, phase=0.37",simulated_us,1695.251
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=1, phase=0.37",formula_us,1808.23233333
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=1, phase=0.37",error_pct,6.66457848032
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=32, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=32, phase=0.37",simulated_us,1695.251
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=32, phase=0.37",formula_us,1808.23233333
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=32, phase=0.37",error_pct,6.66457848032
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=8, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=8, phase=0.37",simulated_us,1695.251
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=8, phase=0.37",formula_us,1808.23233333
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.25, burst_packets=8, phase=0.37",error_pct,6.66457848032
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=1, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=1, phase=0.37",simulated_us,2033.95
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=1, phase=0.37",formula_us,2712.083
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=1, phase=0.37",error_pct,33.3406917574
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=32, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=32, phase=0.37",simulated_us,2034.302
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=32, phase=0.37",formula_us,2712.083
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=32, phase=0.37",error_pct,33.3176195078
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=8, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=8, phase=0.37",simulated_us,2034.222
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=8, phase=0.37",formula_us,2712.083
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.5, burst_packets=8, phase=0.37",error_pct,33.3228624998
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=1, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=1, phase=0.37",simulated_us,2373.638
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=1, phase=0.37",formula_us,5423.635
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=1, phase=0.37",error_pct,128.494614596
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=32, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=32, phase=0.37",simulated_us,2373.21
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=32, phase=0.37",formula_us,5423.635
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=32, phase=0.37",error_pct,128.535822789
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=8, phase=0.37",baseline_us,1356.307
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=8, phase=0.37",simulated_us,2373.157
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=8, phase=0.37",formula_us,5423.635
+6,mechanisms/contention.csv,"size_mib=16, offered_load=0.75, burst_packets=8, phase=0.37",error_pct,128.540926706
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=1, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=1, phase=0.37",simulated_us,23861.99
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=1, phase=0.37",formula_us,24103.2154444
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=1, phase=0.37",error_pct,1.01091922528
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=32, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=32, phase=0.37",simulated_us,23864.307
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=32, phase=0.37",formula_us,24103.2154444
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=32, phase=0.37",error_pct,1.00111201404
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=8, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=8, phase=0.37",simulated_us,23861.659
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=8, phase=0.37",formula_us,24103.2154444
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.1, burst_packets=8, phase=0.37",error_pct,1.01232041093
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=1, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=1, phase=0.37",simulated_us,27116.051
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=1, phase=0.37",formula_us,28923.7523333
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=1, phase=0.37",error_pct,6.66653611668
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=32, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=32, phase=0.37",simulated_us,27116.051
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=32, phase=0.37",formula_us,28923.7523333
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=32, phase=0.37",error_pct,6.66653611668
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=8, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=8, phase=0.37",simulated_us,27116.051
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=8, phase=0.37",formula_us,28923.7523333
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.25, burst_packets=8, phase=0.37",error_pct,6.66653611668
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=1, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=1, phase=0.37",simulated_us,32538.91
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=1, phase=0.37",formula_us,43385.363
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=1, phase=0.37",error_pct,33.3337932955
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=32, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=32, phase=0.37",simulated_us,32541.91
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=32, phase=0.37",formula_us,43385.363
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=32, phase=0.37",error_pct,33.3215014116
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=8, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=8, phase=0.37",simulated_us,32540.506
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=8, phase=0.37",formula_us,43385.363
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.5, burst_packets=8, phase=0.37",error_pct,33.3272537311
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=1, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=1, phase=0.37",simulated_us,37974.343
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=1, phase=0.37",formula_us,86770.195
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=1, phase=0.37",error_pct,128.496895917
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=32, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=32, phase=0.37",simulated_us,37964.647
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=32, phase=0.37",formula_us,86770.195
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=32, phase=0.37",error_pct,128.555252996
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=8, phase=0.37",baseline_us,21692.947
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=8, phase=0.37",simulated_us,37965.256
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=8, phase=0.37",formula_us,86770.195
+6,mechanisms/contention.csv,"size_mib=256, offered_load=0.75, burst_packets=8, phase=0.37",error_pct,128.551586746
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=1, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=1, phase=0.37",simulated_us,373.237
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=1, phase=0.37",formula_us,377.135444444
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=1, phase=0.37",error_pct,1.04449570767
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=32, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=32, phase=0.37",simulated_us,371.251
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=32, phase=0.37",formula_us,377.135444444
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=32, phase=0.37",error_pct,1.58503127115
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=8, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=8, phase=0.37",simulated_us,373.899
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=8, phase=0.37",formula_us,377.135444444
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.1, burst_packets=8, phase=0.37",error_pct,0.865593233586
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=1, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=1, phase=0.37",simulated_us,424.211
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=1, phase=0.37",formula_us,452.456333333
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=1, phase=0.37",error_pct,6.65832176283
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=32, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=32, phase=0.37",simulated_us,424.211
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=32, phase=0.37",formula_us,452.456333333
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=32, phase=0.37",error_pct,6.65832176283
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=8, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=8, phase=0.37",simulated_us,424.211
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=8, phase=0.37",formula_us,452.456333333
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.25, burst_packets=8, phase=0.37",error_pct,6.65832176283
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=1, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=1, phase=0.37",simulated_us,508.702
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=1, phase=0.37",formula_us,678.419
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=1, phase=0.37",error_pct,33.3627546186
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=32, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=32, phase=0.37",simulated_us,508.723
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=32, phase=0.37",formula_us,678.419
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=32, phase=0.37",error_pct,33.3572494265
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=8, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=8, phase=0.37",simulated_us,508.974
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=8, phase=0.37",formula_us,678.419
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.5, burst_packets=8, phase=0.37",error_pct,33.2914844373
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=1, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=1, phase=0.37",simulated_us,593.851
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=1, phase=0.37",formula_us,1356.307
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=1, phase=0.37",error_pct,128.391801984
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=32, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=32, phase=0.37",simulated_us,593.423
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=32, phase=0.37",formula_us,1356.307
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=32, phase=0.37",error_pct,128.556527132
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=8, phase=0.37",baseline_us,339.475
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=8, phase=0.37",simulated_us,593.701
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=8, phase=0.37",formula_us,1356.307
+6,mechanisms/contention.csv,"size_mib=4, offered_load=0.75, burst_packets=8, phase=0.37",error_pct,128.449505728
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=1, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=1, phase=0.37",simulated_us,5965.813
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=1, phase=0.37",formula_us,6026.20211111
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=1, phase=0.37",error_pct,1.01225283312
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=32, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=32, phase=0.37",simulated_us,5963.827
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=32, phase=0.37",formula_us,6026.20211111
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=32, phase=0.37",error_pct,1.04589068581
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=8, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=8, phase=0.37",simulated_us,5966.475
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=8, phase=0.37",formula_us,6026.20211111
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.1, burst_packets=8, phase=0.37",error_pct,1.00104519186
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=1, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=1, phase=0.37",simulated_us,6779.411
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=1, phase=0.37",formula_us,7231.33633333
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=1, phase=0.37",error_pct,6.66614449741
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=32, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=32, phase=0.37",simulated_us,6779.411
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=32, phase=0.37",formula_us,7231.33633333
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=32, phase=0.37",error_pct,6.66614449741
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=8, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=8, phase=0.37",simulated_us,6779.411
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=8, phase=0.37",formula_us,7231.33633333
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.25, burst_packets=8, phase=0.37",error_pct,6.66614449741
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=1, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=1, phase=0.37",simulated_us,8134.942
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=1, phase=0.37",formula_us,10846.739
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=1, phase=0.37",error_pct,33.3351731334
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=32, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=32, phase=0.37",simulated_us,8135.625
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=32, phase=0.37",formula_us,10846.739
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=32, phase=0.37",error_pct,33.3239794115
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=8, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=8, phase=0.37",simulated_us,8135.876
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=8, phase=0.37",formula_us,10846.739
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.5, burst_packets=8, phase=0.37",error_pct,33.319866232
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=1, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=1, phase=0.37",simulated_us,9493.779
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=1, phase=0.37",formula_us,21692.947
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=1, phase=0.37",error_pct,128.496439616
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=32, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=32, phase=0.37",simulated_us,9491.365
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=32, phase=0.37",formula_us,21692.947
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=32, phase=0.37",error_pct,128.554554587
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=8, phase=0.37",baseline_us,5423.635
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=8, phase=0.37",simulated_us,9491.974
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=8, phase=0.37",formula_us,21692.947
+6,mechanisms/contention.csv,"size_mib=64, offered_load=0.75, burst_packets=8, phase=0.37",error_pct,128.539890649
+6,mechanisms/joint_validation.csv,size_mib=1,packets,256
+6,mechanisms/joint_validation.csv,size_mib=1,ns_single_credit,328.00199999999995
+6,mechanisms/joint_validation.csv,size_mib=1,oracle_single,328.00200000000024
+6,mechanisms/joint_validation.csv,size_mib=1,ns_contention_only,179.80299999999997
+6,mechanisms/joint_validation.csv,size_mib=1,oracle_contention,179.80300000000003
+6,mechanisms/joint_validation.csv,size_mib=1,ns_joint_cc,656.3349999999999
+6,mechanisms/joint_validation.csv,size_mib=1,oracle_joint_cc,656.0040000000005
+6,mechanisms/joint_validation.csv,size_mib=1,ns_joint_rc,457.1039999999999
+6,mechanisms/joint_validation.csv,size_mib=1,oracle_joint_rc,446.39480000000026
+6,mechanisms/joint_validation.csv,size_mib=16,packets,4096
+6,mechanisms/joint_validation.csv,size_mib=16,ns_single_credit,5288.322
+6,mechanisms/joint_validation.csv,size_mib=16,oracle_single,5288.32200000003
+6,mechanisms/joint_validation.csv,size_mib=16,ns_contention_only,2721.883
+6,mechanisms/joint_validation.csv,size_mib=16,oracle_contention,2721.8830000000003
+6,mechanisms/joint_validation.csv,size_mib=16,ns_joint_cc,10576.975
+6,mechanisms/joint_validation.csv,size_mib=16,oracle_joint_cc,10576.64400000006
+6,mechanisms/joint_validation.csv,size_mib=16,ns_joint_rc,6157.495
+6,mechanisms/joint_validation.csv,size_mib=16,oracle_joint_rc,6423.54680000003
+6,mechanisms/joint_validation.csv,size_mib=256,packets,65536
+6,mechanisms/joint_validation.csv,size_mib=256,ns_single_credit,84653.442
+6,mechanisms/joint_validation.csv,size_mib=256,oracle_single,84653.44199999893
+6,mechanisms/joint_validation.csv,size_mib=256,ns_contention_only,43395.163
+6,mechanisms/joint_validation.csv,size_mib=256,oracle_contention,43395.16300000001
+6,mechanisms/joint_validation.csv,size_mib=256,ns_joint_cc,169307.215
+6,mechanisms/joint_validation.csv,size_mib=256,oracle_joint_cc,169306.88399999787
+6,mechanisms/joint_validation.csv,size_mib=256,ns_joint_rc,110183.36
+6,mechanisms/joint_validation.csv,size_mib=256,oracle_joint_rc,102057.97879999892
+6,mechanisms/joint_validation.csv,size_mib=4,packets,1024
+6,mechanisms/joint_validation.csv,size_mib=4,ns_single_credit,1320.066
+6,mechanisms/joint_validation.csv,size_mib=4,oracle_single,1320.066
+6,mechanisms/joint_validation.csv,size_mib=4,ns_contention_only,688.2189999999999
+6,mechanisms/joint_validation.csv,size_mib=4,oracle_contention,688.2190000000002
+6,mechanisms/joint_validation.csv,size_mib=4,ns_joint_cc,2640.463
+6,mechanisms/joint_validation.csv,size_mib=4,oracle_joint_cc,2640.132
+6,mechanisms/joint_validation.csv,size_mib=4,ns_joint_rc,1803.896
+6,mechanisms/joint_validation.csv,size_mib=4,oracle_joint_rc,1641.8252
+6,mechanisms/joint_validation.csv,size_mib=64,packets,16384
+6,mechanisms/joint_validation.csv,size_mib=64,ns_single_credit,21161.346
+6,mechanisms/joint_validation.csv,size_mib=64,oracle_single,21161.345999997775
+6,mechanisms/joint_validation.csv,size_mib=64,ns_contention_only,10856.539
+6,mechanisms/joint_validation.csv,size_mib=64,oracle_contention,10856.539
+6,mechanisms/joint_validation.csv,size_mib=64,ns_joint_cc,42323.023
+6,mechanisms/joint_validation.csv,size_mib=64,oracle_joint_cc,42322.69199999555
+6,mechanisms/joint_validation.csv,size_mib=64,ns_joint_rc,29402.683999999997
+6,mechanisms/joint_validation.csv,size_mib=64,oracle_joint_rc,25550.433199997773
+6,mechanisms/joint-mape.json,,contention_only,1.9625218942431768e-14
+6,mechanisms/joint-mape.json,,joint_cc,0.0134148530950578
+6,mechanisms/joint-mape.json,,joint_rc,7.224843767561164
+6,mechanisms/joint-mape.json,,single_credit,2.486066585432392e-12

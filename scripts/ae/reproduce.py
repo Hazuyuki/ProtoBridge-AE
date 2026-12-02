@@ -27,8 +27,7 @@ import types
 import uuid
 from datetime import datetime, timezone
 
-# Figure scripts import these helpers too. Resolve paper inputs from the checkout
-# so a run can write its measurements to any --output directory.
+# Resolve inputs from the checkout and write generated measurements under --output.
 ROOT = Path(__file__).resolve().parents[2]
 EXP = ROOT / "doc/paper/experiments"
 
@@ -173,7 +172,7 @@ def inventory(args):
 
 
 def build(args):
-    # Independent figure commands may start the same incremental build concurrently.
+    # Serialize concurrent builds that share an output directory.
     args.output.mkdir(parents=True, exist_ok=True)
     with (args.output / ".native-build.lock").open("a+") as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
@@ -893,13 +892,56 @@ def figure14(args):
 
 
 def per_figure_measurements(args):
-    # Figures 11 and 12 share one set of packet simulations from surrogate_packets.py.
-    folder = ROOT / "scripts/ae/figures"
-    for script in ("fig07", "surrogate_packets", "fig11", "fig12", "fig16"):
-        argv = [sys.executable, folder / f"{script}.py", "--output", args.output]
-        if script in {"fig07", "surrogate_packets"}:
-            argv.extend(["--workers", args.workers])
-        command(argv, args.output / f"logs/{script}.log", env=environment(args.output))
+    from packet_parameters import ALLREDUCE_PREDICTION, SURROGATE_FIGURES
+    from serving.pool_sensitivity import evaluate_sensitivity
+
+    os.environ.setdefault("LOKY_MAX_CPU_COUNT", "4")
+    sys.path[:0] = [str(EXP / "exp3_surrogate/scripts"), str(EXP)]
+    from aggregate_rerun import aggregate_a2a, aggregate_ar
+    from paper_plot_inputs import load_configs
+    from surrogate_measurements import allreduce_errors, evaluate_model_baselines, fec_latency_and_ranking
+
+    if args.stage != "all" and args.binaries is None:
+        build(args)
+    exe = binary(args)
+    commands = json.loads((ROOT / "configs/ae/surrogate-commands.json").read_text())
+    command_ids = {row["config_id"] for row in commands}
+    if len(commands) != 2640 or len(command_ids) != len(commands):
+        raise ValueError("Incomplete packet command list or duplicate seed IDs")
+
+    # Figure 7 uses a separate transport configuration and the published AllReduce seed cohort.
+    reference = ROOT / "artifacts/paper"
+    with (reference / "fig07/packet-runs.csv").open(newline="") as stream:
+        cohort = list(csv.DictReader(stream))
+    selected = {row["config_id"] for row in cohort if row["status"] == "complete"}
+    if not selected or not selected <= command_ids or len({row["config_id"] for row in cohort}) != len(cohort):
+        raise ValueError("Invalid Figure 7 seed cohort or missing packet command")
+    jobs = [dict(config_id=row["config_id"], command=[exe, *row["argv"], *ALLREDUCE_PREDICTION])
+            for row in commands if row["config_id"] in selected]
+    fig7 = args.output / "fig07"
+    packet_args = argparse.Namespace(**vars(args))
+    packet_args.timeout = 450
+    rows = run_jobs(packet_args, "fig07/packets", jobs)
+    allreduce_errors(rows, selected, fig7)
+    save_json(fig7 / "measurement-source.json",
+              dict(mode="simulation", path="packets/runs.csv", sha256=sha(fig7 / "packets/runs.csv")))
+
+    # Figures 11 and 12 use the same measured AllReduce and AllToAll latency means.
+    packet_args.timeout = 300
+    batch = "surrogate-figures/packets"
+    jobs = [dict(config_id=row["config_id"], command=[exe, *row["argv"], *SURROGATE_FIGURES])
+            for row in commands]
+    rows = run_jobs(packet_args, batch, jobs)
+    src = args.output / "surrogate-figures"
+    aggregate_ar(src / "packets/runs.csv", src / "allreduce.csv")
+    aggregate_a2a(src / "packets/runs.csv", src / "alltoall.csv")
+    configs = load_configs(src / "allreduce.csv", src / "alltoall.csv")
+    completed = sum(row["status"] == "complete" for row in rows)
+    if not completed or sum(row["repeats"] for row in configs) != completed:
+        raise ValueError("Aggregated measurements do not account for all completed packet simulations")
+    fec_latency_and_ranking(configs, args.output / "fig11")
+    evaluate_model_baselines(configs, args.output / "fig12", reference / "fig12/plotdata_panel_a.csv")
+    evaluate_sensitivity(args.output / "fig16/sensitivity.csv")
 
 
 def paper_report(args):

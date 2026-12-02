@@ -1,4 +1,4 @@
-"""Write a figure-by-figure index from the measurements of a paper AE run."""
+"""Export one CSV per figure and compare selected measurements with the paper."""
 import csv
 import json
 import statistics
@@ -61,7 +61,6 @@ FIGURE_TABLES = {
         ("cpo/operations/summary.json", "", "operations runs complete_runs profiles matching_reference_latency_and_counters"),
     ),
 }
-SUITE_TABLES = (("results.csv", "measurement", "paper measured matches_printed_precision"),)
 
 
 def json_values(mapping, prefix=()):
@@ -86,8 +85,7 @@ def g1_gains(summary):
 
 
 def figure_values(out, figure):
-    tables = SUITE_TABLES if figure == "suite" else FIGURE_TABLES[figure]
-    for filename, keys, metrics in tables:
+    for filename, keys, metrics in FIGURE_TABLES[figure]:
         if filename == "fig07/predictions.csv" and not (out / filename).exists():
             # Earlier Figure 7 outputs contain only the two panel tables.
             continue
@@ -122,18 +120,19 @@ def figure_values(out, figure):
 
 
 def write_figure_results(out, figure=None):
-    figures = (*FIGURE_TABLES, "suite") if figure is None else [figure]
-    dest = out / "figure-results.csv" if figure is None else out / f"fig{figure:02d}/figure-results.csv"
-    dest.parent.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=dest.parent) as temp:
-        staged = Path(temp) / dest.name
-        with staged.open("w", newline="") as stream:
-            writer = csv.writer(stream, lineterminator="\n")
-            writer.writerow(("figure", "output_file", "configuration", "metric", "value"))
-            for number in figures:
+    figures = FIGURE_TABLES if figure is None else [figure]
+    dest = out / "figures"
+    dest.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=dest) as temp:
+        for number in figures:
+            staged = Path(temp) / f"fig{number:02d}.csv"
+            with staged.open("w", newline="") as stream:
+                writer = csv.writer(stream, lineterminator="\n")
+                writer.writerow(("figure", "output_file", "configuration", "metric", "value"))
                 writer.writerows(figure_values(out, number))
-        staged.replace(dest)
-    print(dest)
+        for staged in sorted(Path(temp).iterdir()):
+            staged.replace(dest / staged.name)
+            print(dest / staged.name)
 
 
 def report(out, *, include_figure_results=False):
@@ -216,7 +215,7 @@ def report(out, *, include_figure_results=False):
             _, ranking = three_seed_ranking(csv.DictReader(stream))
     add("Surrogate within-task ranking, three complete seeds (%)", "87.8", ranking["accuracy_pct"],
         "headlines/analysis/predictions.csv")
-    # The original exporter and the stand-alone runner name their numeric outputs differently.
+    # Older measurement directories use the original panel filenames.
     accuracy_path = "fig12/plotdata_panel_a.csv"
     current = out / "fig12/accuracy.csv"
     if current.is_file():
@@ -278,8 +277,8 @@ def report(out, *, include_figure_results=False):
             links.append(f"- [{name}]({path})")
     if links:
         lines.extend(["", "## Further per-figure measurements", "", *links])
-    if (out / "figure-results.csv").is_file():
-        lines.extend(["", "[Per-figure measurements](figure-results.csv)"])
+    if include_figure_results:
+        lines.extend(["", " · ".join(f"[Figure {n}](figures/fig{n:02d}.csv)" for n in FIGURE_TABLES)])
     (out / "REPORT.md").write_text("\n".join(lines) + "\n")
     if not matches:
         raise ValueError("Figure 17 latencies or counters differ from the reference. See REPORT.md.")

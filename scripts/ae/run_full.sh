@@ -7,7 +7,8 @@ if [[ "${1:-}" == "--help" ]]; then
 Usage: scripts/ae/run_full.sh [OUTPUT_DIRECTORY]
 
 The default output directory is runs/paper. Set AE_WORKERS to the number of CPU
-workers (default 16) and AE_RESUME=1 to resume.
+workers (default 16) and AE_RESUME=1 to resume. Each figure has a separate CSV
+in OUTPUT_DIRECTORY/figures (for example, fig12.csv).
 The full evaluation uses the external checkouts described in doc/AE_REPRODUCE.md.
 HELP
     exit 0

@@ -21,16 +21,14 @@ python3.11 -m venv .venv-ae
 python -m pip install -r scripts/ae/requirements.txt
 ```
 
-## 运行
+## 运行与核对
 
-ProtoBridge 的分组仿真共用仓库中的 `gpu-cluster-sim`。默认构建把可执行文件路径和 SHA-256 写入 `runs/paper/binaries.json`。采用多种随机种子的分组实验会在 `commands.json` 中记录实际运行的命令，包括分片、流控和重传参数。图 6 通过这个可执行文件的三个子命令运行微基准。
-
-在仓库根目录运行 `python scripts/ae/figures/fig16.py` 即可计算图 16 的内存池敏感性，结果写入 `runs/paper/fig16/sensitivity.csv`。其他图的命令、输入与输出见[逐图实验索引](doc/AE_REPRODUCE.md#run-an-individual-experiment)。从仓库根目录运行 `python scripts/ae/figures/fig07.py` 可重新测量图 7 的 AllReduce 延迟。图 11、12 共用一次分组仿真，先运行 `python scripts/ae/figures/surrogate_packets.py`。
-
-运行全套实验前，先按[外部依赖说明](doc/AE_REPRODUCE.md#external-baselines)准备比较用的模拟器，然后执行：
+按[外部依赖说明](doc/AE_REPRODUCE.md#external-baselines)构建 ASTRA-sim、ns-3-UB 和 SimAI，然后在仓库根目录运行：
 
 ```bash
 scripts/ae/run_full.sh
 ```
 
-默认使用 16 个 CPU worker，环境准备完成后预计需 4–5 小时。单独跑一张图时，按图号筛选归档参考 CSV，通过 `output_file`、`configuration` 和 `metric` 找到同一项测量。全套实验会生成同格式的 `runs/paper/figure-results.csv`。`runs/paper/results.csv` 对照论文中印出的主要指标。可通过 `AE_WORKERS` 调整并行度，续跑时使用相同输出目录并设置 `AE_RESUME=1`。[逐图参考 CSV](artifacts/paper/figure-results.csv) · [如何核对测量结果](doc/AE_REPRODUCE.md#comparing-the-measurements)
+默认使用 16 个 CPU worker，安装完成后约需 4–5 小时。可用 `AE_WORKERS` 调整并行度。中断后，用相同的输出目录并设置 `AE_RESUME=1` 即可续跑。
+
+每张图的结果单独写入 `runs/paper/figures/`。例如，图 12 的结果是 `fig12.csv`，在 `artifacts/paper/figures/` 下有同名参考文件。按 `output_file`、`configuration` 和 `metric` 对齐两份 CSV，比较 `value` 列。`runs/paper/results.csv` 另列部分论文指标的报告值和实测值。[逐图索引](doc/AE_REPRODUCE.md#figure-outputs) · [参考 CSV](artifacts/paper/figures)

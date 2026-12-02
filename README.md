@@ -4,20 +4,12 @@ ProtoBridge is an ns-3-based simulator for studying how scale-up protocols affec
 
 ## Run the experiments
 
-1. Follow the [installation guide](doc/AE_REPRODUCE.md#environment) to unpack the review archive or initialize a Git checkout and install the Python packages. For the full suite, also build the [external baselines](doc/AE_REPRODUCE.md#external-baselines).
-2. To run one experiment, choose a command from the [figure index](doc/AE_REPRODUCE.md#run-an-individual-experiment). For example, from the repository root, run the Figure 16 memory-pool sensitivity experiment:
+Follow the [installation instructions](doc/AE_REPRODUCE.md#environment) and build the [external baselines](doc/AE_REPRODUCE.md#external-baselines). From the repository root, run:
 
-   ```bash
-   python scripts/ae/figures/fig16.py
-   ```
+```bash
+scripts/ae/run_full.sh
+```
 
-   Read the bandwidth and latency measurements in `runs/paper/fig16/sensitivity.csv`. For Figure 7, run `python scripts/ae/figures/fig07.py` from the repository root. For Figures 11 and 12, first run `python scripts/ae/figures/surrogate_packets.py`.
-3. To run the full suite from the repository root:
-
-   ```bash
-   scripts/ae/run_full.sh
-   ```
-
-   Allow roughly 4–5 hours after setup with the default 16 CPU workers. The full suite writes `runs/paper/figure-results.csv`. For a single experiment, filter the archived CSV by figure number. [Reference CSV](artifacts/paper/figure-results.csv) · [Comparison with the paper](artifacts/paper/REPORT.md)
+Allow about 4–5 hours with the default 16 CPU workers. The script writes one CSV per figure in `runs/paper/figures/`. Compare each file with its counterpart in `artifacts/paper/figures/`. For example, `fig12.csv` contains the model errors, ranking accuracies and simulation budgets for Figure 12. [Figure index](doc/AE_REPRODUCE.md#figure-outputs) · [Reference CSVs](artifacts/paper/figures) · [Comparison with the paper](artifacts/paper/REPORT.md)
 
 [Artifact appendix](doc/ae.tex) · [中文指南](AE.md) · [Source licenses](LICENSE)

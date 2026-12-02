@@ -60,4 +60,4 @@ The overall surrogate error uses completed seeds. [Seed coverage](headlines/anal
 - [Fig. 12 candidate budgets](fig12/budget-summary.csv)
 - [Fig. 14 recomputed frontier](fig14/frontier.csv)
 
-[Per-figure measurements](figure-results.csv)
+[Figure 6](figures/fig06.csv) · [Figure 7](figures/fig07.csv) · [Figure 9](figures/fig09.csv) · [Figure 11](figures/fig11.csv) · [Figure 12](figures/fig12.csv) · [Figure 13](figures/fig13.csv) · [Figure 14](figures/fig14.csv) · [Figure 16](figures/fig16.csv) · [Figure 17](figures/fig17.csv)

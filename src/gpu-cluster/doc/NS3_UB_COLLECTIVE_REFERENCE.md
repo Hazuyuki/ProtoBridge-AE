@@ -4,10 +4,10 @@ Figure 9 compares ProtoBridge with an independent ns-3-UB simulation on an 8-by-
 
 ## Run the paper comparison
 
-Build ns-3-UB and the other Figure 9 dependencies at the revisions in the [AE guide](../../../doc/AE_REPRODUCE.md#external-baselines). From the ProtoBridge repository root, run:
+Build the external simulators at the revisions in the [AE guide](../../../doc/AE_REPRODUCE.md#external-baselines). From the ProtoBridge repository root, run:
 
 ```bash
-python scripts/ae/figures/fig09.py
+scripts/ae/run_full.sh
 ```
 
 The UB reference measurements are in `runs/paper/ub/reference/details.csv`. The paired comparison is in `runs/paper/ub/paired-latencies.csv`.

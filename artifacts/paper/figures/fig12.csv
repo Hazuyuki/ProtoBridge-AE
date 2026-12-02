@@ -1,0 +1,1674 @@
+figure,output_file,configuration,metric,value
+12,fig12/accuracy.csv,model=Latency-bandwidth,mape_pct,60.592100958553516
+12,fig12/accuracy.csv,model=Latency-bandwidth,global_rank_pct,92.60781880235805
+12,fig12/accuracy.csv,model=Latency-bandwidth,comparable_pairs,12892
+12,fig12/accuracy.csv,model=Latency-bandwidth,correct_pairs,11939
+12,fig12/accuracy.csv,model=Latency-bandwidth,within_group_rank_pct,
+12,fig12/accuracy.csv,model=Latency-bandwidth,within_group_pairs,0
+12,fig12/accuracy.csv,model=Latency-bandwidth,within_group_correct,0
+12,fig12/accuracy.csv,model=Latency-bandwidth,within_group_prediction_ties,111
+12,fig12/accuracy.csv,model=Latency-bandwidth,original_mape_pct,60.59
+12,fig12/accuracy.csv,model=Latency-bandwidth,matches_original_2dp,True
+12,fig12/accuracy.csv,model=MLP,mape_pct,18.292033943024578
+12,fig12/accuracy.csv,model=MLP,global_rank_pct,93.27878433664523
+12,fig12/accuracy.csv,model=MLP,comparable_pairs,13688
+12,fig12/accuracy.csv,model=MLP,correct_pairs,12768
+12,fig12/accuracy.csv,model=MLP,within_group_rank_pct,78.37837837837837
+12,fig12/accuracy.csv,model=MLP,within_group_pairs,111
+12,fig12/accuracy.csv,model=MLP,within_group_correct,87
+12,fig12/accuracy.csv,model=MLP,within_group_prediction_ties,0
+12,fig12/accuracy.csv,model=MLP,original_mape_pct,18.29
+12,fig12/accuracy.csv,model=MLP,matches_original_2dp,True
+12,fig12/accuracy.csv,model=Random forest,mape_pct,30.729418054711253
+12,fig12/accuracy.csv,model=Random forest,global_rank_pct,91.16744593804793
+12,fig12/accuracy.csv,model=Random forest,comparable_pairs,13688
+12,fig12/accuracy.csv,model=Random forest,correct_pairs,12479
+12,fig12/accuracy.csv,model=Random forest,within_group_rank_pct,80.18018018018019
+12,fig12/accuracy.csv,model=Random forest,within_group_pairs,111
+12,fig12/accuracy.csv,model=Random forest,within_group_correct,89
+12,fig12/accuracy.csv,model=Random forest,within_group_prediction_ties,0
+12,fig12/accuracy.csv,model=Random forest,original_mape_pct,30.73
+12,fig12/accuracy.csv,model=Random forest,matches_original_2dp,True
+12,fig12/accuracy.csv,model=Surrogate,mape_pct,13.434623447808933
+12,fig12/accuracy.csv,model=Surrogate,global_rank_pct,96.703216374269
+12,fig12/accuracy.csv,model=Surrogate,comparable_pairs,13680
+12,fig12/accuracy.csv,model=Surrogate,correct_pairs,13229
+12,fig12/accuracy.csv,model=Surrogate,within_group_rank_pct,94.23076923076923
+12,fig12/accuracy.csv,model=Surrogate,within_group_pairs,104
+12,fig12/accuracy.csv,model=Surrogate,within_group_correct,98
+12,fig12/accuracy.csv,model=Surrogate,within_group_prediction_ties,7
+12,fig12/accuracy.csv,model=Surrogate,original_mape_pct,13.43
+12,fig12/accuracy.csv,model=Surrogate,matches_original_2dp,True
+12,fig12/accuracy.csv,model=XGBoost,mape_pct,38.436676962936254
+12,fig12/accuracy.csv,model=XGBoost,global_rank_pct,92.31443600233781
+12,fig12/accuracy.csv,model=XGBoost,comparable_pairs,13688
+12,fig12/accuracy.csv,model=XGBoost,correct_pairs,12636
+12,fig12/accuracy.csv,model=XGBoost,within_group_rank_pct,83.78378378378379
+12,fig12/accuracy.csv,model=XGBoost,within_group_pairs,111
+12,fig12/accuracy.csv,model=XGBoost,within_group_correct,93
+12,fig12/accuracy.csv,model=XGBoost,within_group_prediction_ties,0
+12,fig12/accuracy.csv,model=XGBoost,original_mape_pct,38.44
+12,fig12/accuracy.csv,model=XGBoost,matches_original_2dp,True
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,actual_us,38.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,Surrogate_us,29.850474900321853
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,Random forest_us,44.11671471608349
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,XGBoost_us,50.47356033325195
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr128,MLP_us,44.83147722959736
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,actual_us,38.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,Surrogate_us,29.850474900321853
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,Random forest_us,47.93642100865184
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,XGBoost_us,54.04070281982422
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s1048576_ber1e-06_fec1_llr0_cr32,MLP_us,48.57270769476242
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,Random forest_us,229.39090221360698
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,XGBoost_us,194.85791015625
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr128,MLP_us,191.60198714531526
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,Random forest_us,217.52413113903694
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,XGBoost_us,199.0319061279297
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-06_fec1_llr1_cr32,MLP_us,165.5790887850711
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,Random forest_us,194.02839382784225
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,XGBoost_us,226.41055297851562
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr128,MLP_us,224.01858375628208
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,Random forest_us,209.38757315539235
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,XGBoost_us,231.87744140625
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-08_fec1_llr0_cr32,MLP_us,197.664470221163
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,Random forest_us,171.08536379944965
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,XGBoost_us,199.54476928710938
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr128,MLP_us,167.1684681341012
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,actual_us,168.2
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,Surrogate_us,132.60759840514964
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,Random forest_us,186.30463431866184
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,XGBoost_us,199.78164672851562
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s16777216_ber1e-10_fec1_llr1_cr32,MLP_us,236.15716556552627
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,Surrogate_us,1776.721574482693
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,Random forest_us,1737.943659932849
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,XGBoost_us,2836.20458984375
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr128,MLP_us,2563.798245102615
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,Surrogate_us,1776.721574482693
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,Random forest_us,1845.1199735944306
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,XGBoost_us,2836.921630859375
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber0.0001_fec1_llr1_cr32,MLP_us,2757.5236959907425
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Random forest_us,1655.901694194724
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,XGBoost_us,2463.966796875
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr128,MLP_us,2187.880174556264
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Random forest_us,1810.6891752866686
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,XGBoost_us,2485.29736328125
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s268435456_ber1e-06_fec1_llr0_cr32,MLP_us,3072.787740959334
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,actual_us,24.4
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,Surrogate_us,23.025283950617283
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,Random forest_us,36.685126993650684
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,XGBoost_us,33.09867858886719
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber0_fec0_llr0_cr32,MLP_us,30.351905222558944
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,actual_us,24.5
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,Surrogate_us,23.026759667579384
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,Random forest_us,30.768884140702088
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,XGBoost_us,31.28616714477539
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr128,MLP_us,29.615211398781263
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,actual_us,24.5
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,Surrogate_us,23.026759667579384
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,Random forest_us,36.59483969952636
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,XGBoost_us,36.02770233154297
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-08_fec1_llr1_cr32,MLP_us,32.81957795912142
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,actual_us,24.4
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,Surrogate_us,23.0252839713299
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,Random forest_us,30.412697718427186
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,XGBoost_us,27.17488670349121
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr128,MLP_us,27.367325552257917
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,actual_us,24.4
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,Surrogate_us,23.0252839713299
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,Random forest_us,33.504142032926005
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,XGBoost_us,31.934431076049805
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec0_llr1_cr32,MLP_us,29.716281977181694
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,actual_us,24.5
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,Surrogate_us,23.026759667579384
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,Random forest_us,32.21557093627588
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,XGBoost_us,32.21397018432617
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr128,MLP_us,29.574820477336946
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,actual_us,24.5
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,Surrogate_us,23.026759667579384
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,Random forest_us,36.393230149951265
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,XGBoost_us,37.55596923828125
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s4096_ber1e-10_fec1_llr0_cr32,MLP_us,37.5754895629238
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,Random forest_us,36.39984064501821
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,XGBoost_us,40.923465728759766
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr128,MLP_us,34.067164556415264
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,Random forest_us,41.0923266359945
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,XGBoost_us,46.43098449707031
+12,fig12/test-predictions.csv,config_id=e3_n16_nvl_s65536_ber1e-06_fec1_llr1_cr32,MLP_us,36.917689217063256
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,actual_us,52.8
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,Surrogate_us,47.804075874332526
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,Random forest_us,46.06316367896723
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,XGBoost_us,54.0805778503418
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr128,MLP_us,47.642857701065296
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,actual_us,58.6
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,Surrogate_us,55.63157103447834
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,Random forest_us,48.231841186620635
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,XGBoost_us,51.88771057128906
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec0_llr1_cr32,MLP_us,48.33600415618627
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,actual_us,52.5
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,Surrogate_us,47.935529411764705
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,Random forest_us,40.68154438272812
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,XGBoost_us,39.823001861572266
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr128,MLP_us,43.4473889446755
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,actual_us,60.5
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,Surrogate_us,55.602196078431376
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,Random forest_us,45.27142498026804
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,XGBoost_us,41.80461502075195
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-08_fec1_llr0_cr32,MLP_us,42.72324571174484
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,actual_us,47.4
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,Surrogate_us,47.34021352542588
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,Random forest_us,44.67480220276039
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,XGBoost_us,38.822364807128906
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr128,MLP_us,43.169307503342196
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,actual_us,53.6
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,Surrogate_us,55.008488013309005
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,Random forest_us,43.57835212347358
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,XGBoost_us,38.16629409790039
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec0_llr1_cr32,MLP_us,45.39885129390163
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,actual_us,52.5
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,Surrogate_us,47.935529411764705
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,Random forest_us,39.766824521693536
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,XGBoost_us,37.8038444519043
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr128,MLP_us,43.531574929242154
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,actual_us,60.5
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,Surrogate_us,55.602196078431376
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,Random forest_us,43.25743743338884
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,XGBoost_us,38.526268005371094
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr0_cr32,MLP_us,40.74740526948651
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,actual_us,52.6
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,Surrogate_us,47.935529411764705
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,Random forest_us,42.10343420327232
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,XGBoost_us,38.73660659790039
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr128,MLP_us,41.17575522376853
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,actual_us,60.7
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,Surrogate_us,55.602196078431376
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,61.260705882352944
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,Random forest_us,45.951187405647644
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,XGBoost_us,39.40456771850586
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s1048576_ber1e-10_fec1_llr1_cr32,MLP_us,44.07182890267519
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,actual_us,36701.2
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,Surrogate_us,10008.266536602065
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,755.1712941176471
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,Random forest_us,540.9848298445639
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,XGBoost_us,13836.2529296875
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec0_llr1_cr128,MLP_us,6120.810191132274
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,actual_us,236.8
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,Surrogate_us,232.13835294117646
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,755.1712941176471
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,Random forest_us,229.39090221360698
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,XGBoost_us,194.85791015625
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr128,MLP_us,191.60198714531526
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,actual_us,244.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,Surrogate_us,239.80501960784315
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,755.1712941176471
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,Random forest_us,217.52413113903694
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,XGBoost_us,199.0319061279297
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-06_fec1_llr1_cr32,MLP_us,165.5790887850711
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,actual_us,236.8
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,Surrogate_us,232.13835294117646
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,755.1712941176471
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,Random forest_us,171.08536379944965
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,XGBoost_us,199.54476928710938
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr128,MLP_us,167.1684681341012
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,actual_us,244.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,Surrogate_us,239.80501960784315
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,755.1712941176471
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,Random forest_us,186.30463431866184
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,XGBoost_us,199.78164672851562
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s16777216_ber1e-10_fec1_llr1_cr32,MLP_us,236.15716556552627
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,actual_us,2847.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,Surrogate_us,3071.638444106794
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,Random forest_us,1655.901694194724
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,XGBoost_us,2463.966796875
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr128,MLP_us,2187.880174556264
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,actual_us,2855.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,Surrogate_us,3083.859846320816
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,Random forest_us,1810.6891752866686
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,XGBoost_us,2485.29736328125
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-06_fec1_llr0_cr32,MLP_us,3072.787740959334
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,actual_us,76227.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,Surrogate_us,18214.748976268278
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,Random forest_us,2402.136655222871
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,XGBoost_us,10684.3984375
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr128,MLP_us,39633.10887320077
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,actual_us,75906.3
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,Surrogate_us,18297.509584928386
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,Random forest_us,2564.5670541110553
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,XGBoost_us,11623.115234375
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-08_fec0_llr1_cr32,MLP_us,32677.570713424462
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,actual_us,2847.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,Surrogate_us,3071.638444106794
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,Random forest_us,1729.2049119974579
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,XGBoost_us,2117.42822265625
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr128,MLP_us,2345.1337920571705
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,actual_us,2855.9
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,Surrogate_us,3083.859846320816
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,11857.740705882354
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,Random forest_us,1738.709650153119
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,XGBoost_us,2160.64013671875
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s268435456_ber1e-10_fec1_llr0_cr32,MLP_us,2234.1206106443833
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,actual_us,28.0
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,Surrogate_us,27.195101707144378
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,15.18070588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,Random forest_us,37.2511454488853
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,XGBoost_us,25.956424713134766
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-06_fec0_llr1_cr128,MLP_us,25.739340357257216
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,actual_us,27.2
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,Surrogate_us,27.09699090544744
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,15.18070588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,Random forest_us,31.20945630938285
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,XGBoost_us,24.052465438842773
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr128,MLP_us,25.598958860846153
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,actual_us,33.3
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,Surrogate_us,34.764285626162035
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,15.18070588235294
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,Random forest_us,35.996300871275324
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,XGBoost_us,25.957748413085938
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s4096_ber1e-08_fec0_llr1_cr32,MLP_us,27.861064870971607
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,actual_us,43.8
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,Surrogate_us,45.365490196078426
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,Latency-bandwidth_us,17.89129411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,Random forest_us,37.14042537532044
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,XGBoost_us,25.150014877319336
+12,fig12/test-predictions.csv,config_id=e3_n16_rin_s65536_ber0_fec0_llr0_cr32,MLP_us,26.6170162427903
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,actual_us,37.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,Surrogate_us,33.7936
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,Random forest_us,44.053823900022785
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,XGBoost_us,37.197105407714844
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr128,MLP_us,38.42616361970775
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,actual_us,46.4
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,Surrogate_us,35.83804444444444
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,Random forest_us,52.883167889310926
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,XGBoost_us,45.862510681152344
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber0.0001_fec1_llr1_cr32,MLP_us,39.69430093805738
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,actual_us,37.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,Surrogate_us,33.7936
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,Random forest_us,37.81015184313619
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,XGBoost_us,35.88983154296875
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr128,MLP_us,34.09873180412693
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,actual_us,46.4
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,Surrogate_us,35.83804444444444
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,Random forest_us,47.333383927875616
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,XGBoost_us,44.25185012817383
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-06_fec1_llr1_cr32,MLP_us,37.793242453113464
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,actual_us,35.1
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,Surrogate_us,33.30359019561851
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,Random forest_us,42.13891731287188
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,XGBoost_us,34.56128692626953
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr128,MLP_us,44.134456696296255
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,actual_us,43.0
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,Surrogate_us,35.369478439193514
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,Random forest_us,47.02401788629989
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,XGBoost_us,41.3590202331543
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec0_llr1_cr32,MLP_us,44.99454640785947
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,actual_us,37.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,Surrogate_us,33.7936
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,Random forest_us,40.11321720300228
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,XGBoost_us,33.471195220947266
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr128,MLP_us,40.10519216337718
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,actual_us,46.4
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,Surrogate_us,35.83804444444444
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,Random forest_us,48.27415691496893
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,XGBoost_us,40.728233337402344
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-08_fec1_llr0_cr32,MLP_us,55.6238270580349
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,actual_us,37.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,Surrogate_us,33.7936
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,Random forest_us,38.09294059405442
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,XGBoost_us,34.854244232177734
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr128,MLP_us,36.17251105870618
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,actual_us,46.4
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,Surrogate_us,35.83804444444444
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,Random forest_us,45.60275500484235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,XGBoost_us,42.53814697265625
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s1048576_ber1e-10_fec1_llr0_cr32,MLP_us,61.67079199960045
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,actual_us,245.3
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,Surrogate_us,218.7568
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,Random forest_us,236.43151961306597
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,XGBoost_us,256.52984619140625
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr128,MLP_us,208.37525478679413
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,actual_us,289.2
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,Surrogate_us,220.80124444444445
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,Random forest_us,260.95028900828106
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,XGBoost_us,297.8715515136719
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s16777216_ber1e-10_fec1_llr1_cr32,MLP_us,302.9948806722217
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,actual_us,3574.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,Surrogate_us,3391.1794125461256
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,Random forest_us,1962.7212833034653
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,XGBoost_us,3507.00146484375
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr128,MLP_us,2860.6580345044104
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,actual_us,4173.3
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,Surrogate_us,3394.4384531365313
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,Random forest_us,1995.1211398569299
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,XGBoost_us,4105.53076171875
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0.0001_fec1_llr0_cr32,MLP_us,3534.93744799507
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,actual_us,3942.4
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,Surrogate_us,3185.3140000000003
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,Random forest_us,954.3191704133774
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,XGBoost_us,2899.6708984375
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber0_fec0_llr0_cr32,MLP_us,5330.813668850575
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,actual_us,3574.5
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,Surrogate_us,3391.1794125461256
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,Random forest_us,1887.6415517252176
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,XGBoost_us,3260.926025390625
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr128,MLP_us,3419.188398031221
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,actual_us,4173.3
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,Surrogate_us,3394.4384531365313
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,Random forest_us,1866.2207603859786
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,XGBoost_us,3890.19775390625
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s268435456_ber1e-10_fec1_llr0_cr32,MLP_us,3460.473858025556
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,actual_us,24.8
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,Surrogate_us,22.2336
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,Random forest_us,33.03945001693279
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,XGBoost_us,23.455780029296875
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr128,MLP_us,23.276298959831845
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,actual_us,30.8
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,Surrogate_us,24.278044444444443
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,Random forest_us,40.532108598609476
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,XGBoost_us,29.197729110717773
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber0.0001_fec1_llr1_cr32,MLP_us,24.92539125008226
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,actual_us,23.6
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,Surrogate_us,22.192047133499784
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,Random forest_us,34.00707673816151
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,XGBoost_us,23.167720794677734
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr128,MLP_us,25.00124816162311
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,actual_us,28.8
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,Surrogate_us,24.236504976417784
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,Random forest_us,38.02239673317384
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,XGBoost_us,27.54769515991211
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec0_llr1_cr32,MLP_us,29.70389920967276
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,actual_us,24.8
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,Surrogate_us,22.2336
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,Random forest_us,31.42909417938268
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,XGBoost_us,25.284582138061523
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr128,MLP_us,25.412428619125
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,actual_us,30.8
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,Surrogate_us,24.278044444444443
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,Random forest_us,37.52401907062624
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,XGBoost_us,31.73952865600586
+12,fig12/test-predictions.csv,config_id=e3_n16_tre_s65536_ber1e-10_fec1_llr1_cr32,MLP_us,33.21677799095227
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,actual_us,164.2
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,Surrogate_us,126.91057789481845
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,Random forest_us,454.86324825954165
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,XGBoost_us,255.66880798339844
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr128,MLP_us,248.1098794415691
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,actual_us,164.2
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,Surrogate_us,126.91057789481845
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,Random forest_us,285.15034250722897
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,XGBoost_us,249.65289306640625
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s16777216_ber1e-10_fec0_llr1_cr32,MLP_us,220.1953892756964
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,Random forest_us,1106.717234875435
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,XGBoost_us,2232.021484375
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr128,MLP_us,2203.406265212677
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,Random forest_us,1532.8986704049032
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,XGBoost_us,2211.56591796875
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0.0001_fec1_llr0_cr32,MLP_us,2344.518660407604
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,actual_us,2052.3
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,Surrogate_us,1680.008987654321
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,Random forest_us,946.9554684232145
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,XGBoost_us,30789.8671875
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber0_fec0_llr0_cr32,MLP_us,3969.3006428986505
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,Random forest_us,1521.1293145014533
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,XGBoost_us,2661.402587890625
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr128,MLP_us,2669.0099985286997
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,Random forest_us,1971.536409092582
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,XGBoost_us,2666.3466796875
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr0_cr32,MLP_us,2737.2540252688896
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,Random forest_us,2031.379912192059
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,XGBoost_us,2616.846435546875
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr128,MLP_us,2220.6306077810627
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,actual_us,2133.7
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,Surrogate_us,1776.721574482394
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,Random forest_us,2135.453228015463
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,XGBoost_us,2615.791015625
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s268435456_ber1e-06_fec1_llr1_cr32,MLP_us,2680.4855934541933
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,actual_us,24.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,Surrogate_us,23.0252839713299
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,Random forest_us,25.9013447117456
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,XGBoost_us,21.0802059173584
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr128,MLP_us,22.110511404247166
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,actual_us,24.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,Surrogate_us,23.0252839713299
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,15.038550588235294
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,Random forest_us,29.07854857844069
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,XGBoost_us,23.817251205444336
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s4096_ber1e-10_fec0_llr1_cr32,MLP_us,26.3990089650272
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,Random forest_us,30.770062478940325
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,XGBoost_us,33.560401916503906
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr128,MLP_us,27.98803920905485
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,Random forest_us,33.062402035874975
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,XGBoost_us,35.61893844604492
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber0.0001_fec1_llr0_cr32,MLP_us,29.1433027214218
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,Random forest_us,29.901302800427896
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,XGBoost_us,32.92279052734375
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr128,MLP_us,27.12530749970919
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,actual_us,25.4
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,Surrogate_us,23.428154681270115
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,Random forest_us,33.00966582121688
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,XGBoost_us,35.465023040771484
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-06_fec1_llr1_cr32,MLP_us,29.751471178269103
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,actual_us,25.2
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,Surrogate_us,23.40454851230627
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,Random forest_us,30.760399135181178
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,XGBoost_us,30.918102264404297
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr128,MLP_us,24.95010433132636
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,actual_us,25.2
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,Surrogate_us,23.40454851230627
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,Random forest_us,33.23872628374869
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,XGBoost_us,33.34562301635742
+12,fig12/test-predictions.csv,config_id=e3_n8_nvl_s65536_ber1e-10_fec0_llr1_cr32,MLP_us,28.26461694187018
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,actual_us,275.2
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,Surrogate_us,107.92918845246585
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,58.176658823529415
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,Random forest_us,49.9424162412414
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,XGBoost_us,128.54100036621094
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-06_fec0_llr1_cr128,MLP_us,947.4163125179912
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,actual_us,42.8
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,Surrogate_us,40.7808
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,58.176658823529415
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,Random forest_us,37.223856091519664
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,XGBoost_us,38.89716339111328
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr128,MLP_us,40.430284701682766
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,actual_us,46.6
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,Surrogate_us,43.114133333333335
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,58.176658823529415
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,Random forest_us,40.46698059364085
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,XGBoost_us,39.54399871826172
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s1048576_ber1e-10_fec1_llr1_cr32,MLP_us,39.64448675932408
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,actual_us,216.1
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,Surrogate_us,223.68602352941176
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,705.8265411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,Random forest_us,156.08308929352572
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,XGBoost_us,170.02108764648438
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr128,MLP_us,176.70630865873628
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,actual_us,219.8
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,Surrogate_us,234.8036705882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,705.8265411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,Random forest_us,169.11557346884453
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,XGBoost_us,170.03347778320312
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s16777216_ber0.0001_fec1_llr0_cr32,MLP_us,154.9123552912256
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,actual_us,2653.2
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,Surrogate_us,2747.297801085305
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,11068.22465882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,Random forest_us,1106.717234875435
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,XGBoost_us,2232.021484375
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr128,MLP_us,2203.406265212677
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,actual_us,2657.0
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,Surrogate_us,2749.157579683091
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,11068.22465882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,Random forest_us,1532.8986704049032
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,XGBoost_us,2211.56591796875
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr0_cr32,MLP_us,2344.518660407604
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,actual_us,2653.3
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,Surrogate_us,2747.2978010862043
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,11068.22465882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,Random forest_us,1458.433591742468
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,XGBoost_us,2151.899169921875
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr128,MLP_us,2831.2363237398745
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,actual_us,2657.0
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,Surrogate_us,2749.1575796839916
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,11068.22465882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,Random forest_us,1750.6960362601917
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,XGBoost_us,2157.171875
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0.0001_fec1_llr1_cr32,MLP_us,2530.9120553502894
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,actual_us,2510.7
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,Surrogate_us,2576.9350911764705
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,Latency-bandwidth_us,11068.22465882353
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,Random forest_us,946.9554684232145
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,XGBoost_us,30789.8671875
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s268435456_ber0_fec0_llr0_cr32,MLP_us,3969.3006428986505
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,actual_us,22.9
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,Surrogate_us,20.665882352941175
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,15.168658823529412
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,Random forest_us,27.513529609254856
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,XGBoost_us,24.35898208618164
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr128,MLP_us,23.596492503287397
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,actual_us,26.7
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,Surrogate_us,22.99921568627451
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,15.168658823529412
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,Random forest_us,29.042056428396947
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,XGBoost_us,25.22579002380371
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr0_cr32,MLP_us,27.537277900400305
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,actual_us,23.0
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,Surrogate_us,20.665882352941175
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,15.168658823529412
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,Random forest_us,27.01876751213324
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,XGBoost_us,23.596755981445312
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr128,MLP_us,23.318256080104938
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,actual_us,26.7
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,Surrogate_us,22.99921568627451
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,15.168658823529412
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,Random forest_us,28.44016842412984
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,XGBoost_us,24.54965591430664
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s4096_ber1e-10_fec1_llr1_cr32,MLP_us,25.95478278966457
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,actual_us,33.4
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,Surrogate_us,31.2608
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,Latency-bandwidth_us,17.698541176470588
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,Random forest_us,27.902699187169585
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,XGBoost_us,26.50495719909668
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr128,MLP_us,27.947812691816047
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,actual_us,37.2
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,Surrogate_us,33.59413333333333
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,Latency-bandwidth_us,17.698541176470588
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,Random forest_us,30.314808206079203
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,XGBoost_us,27.640789031982422
+12,fig12/test-predictions.csv,config_id=e3_n8_rin_s65536_ber1e-08_fec1_llr1_cr32,MLP_us,28.35911461019425
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,actual_us,66.2
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,Surrogate_us,86.97588438904218
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,Random forest_us,39.13644392300807
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,XGBoost_us,53.49087142944336
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-06_fec0_llr1_cr128,MLP_us,121.99591701696328
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,actual_us,39.9
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,Surrogate_us,38.3436
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,Random forest_us,39.24210100114868
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,XGBoost_us,41.4571647644043
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr128,MLP_us,44.670618721935796
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,actual_us,46.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,Surrogate_us,39.3436
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,Latency-bandwidth_us,24.868950588235293
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,Random forest_us,42.29008918915833
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,XGBoost_us,48.42338943481445
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s1048576_ber1e-08_fec1_llr1_cr32,MLP_us,44.680435768688845
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,actual_us,349.7
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,Surrogate_us,338.9664
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,Random forest_us,147.64205669815303
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,XGBoost_us,248.37928771972656
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber0_fec0_llr0_cr32,MLP_us,302.7292349042321
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,actual_us,38307.8
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,Surrogate_us,19283.523591073605
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,Random forest_us,548.802874231766
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,XGBoost_us,40471.62890625
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-06_fec0_llr1_cr128,MLP_us,4731.552335927531
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,actual_us,317.3
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,Surrogate_us,333.2424
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,Random forest_us,276.9711547924997
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,XGBoost_us,318.50616455078125
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr128,MLP_us,373.00360062868464
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,actual_us,370.1
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,Surrogate_us,338.00710588235296
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,Random forest_us,313.0185093705899
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,XGBoost_us,373.5415954589844
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-08_fec1_llr1_cr32,MLP_us,339.0402763327577
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,actual_us,317.3
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,Surrogate_us,333.2424
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,Random forest_us,247.47999345221896
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,XGBoost_us,316.0008544921875
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr128,MLP_us,245.6111816445441
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,actual_us,370.1
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,Surrogate_us,338.00710588235296
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,172.9032094117647
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,Random forest_us,237.9361067717399
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,XGBoost_us,369.4445495605469
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s16777216_ber1e-10_fec1_llr0_cr32,MLP_us,311.1910450227749
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,actual_us,5243.1
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,Surrogate_us,4591.181549999999
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,Random forest_us,750.4728580606479
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,XGBoost_us,33026.71875
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber0_fec0_llr0_cr32,MLP_us,7139.336257401692
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,actual_us,4756.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,Surrogate_us,4904.0248693726935
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,Random forest_us,2049.853001225772
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,XGBoost_us,4839.2880859375
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr128,MLP_us,5399.73417440315
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,actual_us,5549.0
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,Surrogate_us,4904.8219173431735
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,Random forest_us,2785.0235271997244
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,XGBoost_us,5667.9990234375
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-06_fec1_llr0_cr32,MLP_us,5900.064231135879
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,actual_us,22023.6
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,Surrogate_us,29283.231200277198
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,Random forest_us,2866.520506656337
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,XGBoost_us,92277.8125
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr128,MLP_us,24627.232072783016
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,actual_us,21526.1
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,Surrogate_us,29288.62863127677
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,Random forest_us,2878.4451472194705
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,XGBoost_us,96000.515625
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-08_fec0_llr1_cr32,MLP_us,25176.05078816083
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,actual_us,5241.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,Surrogate_us,4835.9872566205395
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,Random forest_us,1733.2036586999984
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,XGBoost_us,4138.95849609375
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr128,MLP_us,3849.2675031700796
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,actual_us,5741.5
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,Surrogate_us,4836.876307478768
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,2541.451350588235
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,Random forest_us,2081.9333668072927
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,XGBoost_us,4404.9697265625
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s268435456_ber1e-10_fec0_llr1_cr32,MLP_us,5171.16144457777
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,actual_us,22.7
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,Surrogate_us,21.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,Random forest_us,36.89483690262786
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,XGBoost_us,24.914770126342773
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr128,MLP_us,24.667407794343234
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,actual_us,26.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,Surrogate_us,22.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,Random forest_us,36.31524727551561
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,XGBoost_us,29.030200958251953
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber0.0001_fec1_llr0_cr32,MLP_us,27.824594443847552
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,actual_us,22.7
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,Surrogate_us,21.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,Random forest_us,29.494719646862674
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,XGBoost_us,22.26552963256836
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr128,MLP_us,23.31285686832513
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,actual_us,26.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,Surrogate_us,22.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,Random forest_us,32.74328196779323
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,XGBoost_us,25.757610321044922
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-06_fec1_llr0_cr32,MLP_us,26.9825051113429
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,actual_us,22.7
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,Surrogate_us,21.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,Random forest_us,30.650476349801416
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,XGBoost_us,22.3697566986084
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr128,MLP_us,22.71625684371112
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,actual_us,26.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,Surrogate_us,22.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,Random forest_us,33.58015332025826
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,XGBoost_us,26.405344009399414
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr0_cr32,MLP_us,28.91017879711185
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,actual_us,22.8
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,Surrogate_us,21.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,Random forest_us,31.847698997714783
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,XGBoost_us,23.069164276123047
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr128,MLP_us,23.824676854331056
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,actual_us,26.4
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,Surrogate_us,22.0036
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,15.616809411764706
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,Random forest_us,32.96546327783987
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,XGBoost_us,26.98118019104004
+12,fig12/test-predictions.csv,config_id=e3_n8_tre_s65536_ber1e-10_fec1_llr1_cr32,MLP_us,29.905543555683035
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,actual_us,30.100000000000005
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,Surrogate_us,25.0520745
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,24.252141176470587
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,Random forest_us,35.29932824241923
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,XGBoost_us,30.093402862548828
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr128,MLP_us,28.694241302708235
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,actual_us,43.6
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,Surrogate_us,39.606762
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,24.252141176470587
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,Random forest_us,47.32405909626682
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,XGBoost_us,44.63623809814453
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s1048576_ber0.0001_fec1_llr0_cr32,MLP_us,46.61871190380201
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,actual_us,5043.8
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,Surrogate_us,3521.771564219921
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,Latency-bandwidth_us,163.0342588235294
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,Random forest_us,251.78154187046314
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,XGBoost_us,3552.20068359375
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-06_fec0_llr1_cr128,MLP_us,753.2862875722582
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,actual_us,94.90000000000002
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,Surrogate_us,84.0400425
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,Latency-bandwidth_us,163.0342588235294
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,Random forest_us,95.70976471520379
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,XGBoost_us,103.61229705810547
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr128,MLP_us,103.6217040297758
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,actual_us,131.8
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,Surrogate_us,98.59473
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,Latency-bandwidth_us,163.0342588235294
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,Random forest_us,134.48056055883282
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,XGBoost_us,141.34259033203125
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-08_fec1_llr0_cr32,MLP_us,142.7825162157694
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,actual_us,94.66666666666667
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,Surrogate_us,80.29763729711473
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,Latency-bandwidth_us,163.0342588235294
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,Random forest_us,130.4396115388043
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,XGBoost_us,89.84526062011719
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr128,MLP_us,64.03369354558085
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,actual_us,131.0
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,Surrogate_us,94.90116450037453
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,Latency-bandwidth_us,163.0342588235294
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,Random forest_us,137.42007266653405
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,XGBoost_us,108.38590240478516
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s16777216_ber1e-10_fec0_llr1_cr32,MLP_us,90.91865835839165
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,actual_us,1130.8
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,Surrogate_us,1033.492256000173
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,Random forest_us,780.8697770028931
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,XGBoost_us,1265.195556640625
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr128,MLP_us,1185.461908811442
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,actual_us,1620.5999999999997
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,Surrogate_us,1240.4922560002083
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,Random forest_us,992.3508054305785
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,XGBoost_us,1775.703857421875
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0001_fec1_llr1_cr32,MLP_us,1769.9658998771706
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,actual_us,1465.3
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,Surrogate_us,1190.3481279999999
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,Random forest_us,712.4646853285373
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,XGBoost_us,1315.36376953125
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber0.0_fec0_llr0_cr32,MLP_us,1533.9369090525322
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,actual_us,1067.1
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,Surrogate_us,1033.492256
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,Random forest_us,864.5536745177684
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,XGBoost_us,1071.8406982421875
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr128,MLP_us,1054.245088706813
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,actual_us,1548.2
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,Surrogate_us,1240.492256
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,Random forest_us,1110.904461603739
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,XGBoost_us,1559.658203125
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-06_fec1_llr0_cr32,MLP_us,1572.8358454883912
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,actual_us,1130.8
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,Surrogate_us,1033.492256
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,Random forest_us,852.2891312758659
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,XGBoost_us,1129.8994140625
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr128,MLP_us,1112.0855013638275
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,actual_us,1620.5999999999997
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,Surrogate_us,1240.492256
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,2383.5481411764704
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,Random forest_us,1138.1299492118226
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,XGBoost_us,1603.6090087890625
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s268435456_ber1e-10_fec1_llr1_cr32,MLP_us,1547.6872378410021
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,actual_us,26.399999999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,Surrogate_us,21.5840425
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,Random forest_us,29.51672511136197
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,XGBoost_us,23.9687557220459
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr128,MLP_us,24.569997328092988
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,actual_us,38.5
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,Surrogate_us,36.138729999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,Random forest_us,42.243080408859974
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,XGBoost_us,35.509307861328125
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr0_cr32,MLP_us,36.65252302589033
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,actual_us,28.899999999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,Surrogate_us,21.5840425
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,Random forest_us,31.81245936630069
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,XGBoost_us,31.20743751525879
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr128,MLP_us,27.41948067915688
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,actual_us,39.9
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,Surrogate_us,36.138729999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,Random forest_us,43.054490599062596
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,XGBoost_us,44.23080062866211
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-06_fec1_llr1_cr32,MLP_us,41.86639850411498
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,actual_us,28.899999999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,Surrogate_us,21.5840425
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,Random forest_us,31.976822791396064
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,XGBoost_us,29.6541748046875
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr128,MLP_us,26.574983054485177
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,actual_us,39.9
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,Surrogate_us,36.138729999999995
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,15.578258823529412
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,Random forest_us,41.97805186407668
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,XGBoost_us,40.350181579589844
+12,fig12/test-predictions.csv,config_id=e3a_n16_cnd_s65536_ber1e-10_fec1_llr1_cr32,MLP_us,35.93864111170213
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,actual_us,28.899999999999995
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,Surrogate_us,24.869737999999998
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,Latency-bandwidth_us,23.63533176470588
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,Random forest_us,37.96272020992341
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,XGBoost_us,29.08263397216797
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber0.0_fec0_llr0_cr32,MLP_us,30.005455345551496
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,actual_us,20.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,Surrogate_us,20.653888
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,23.63533176470588
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,Random forest_us,29.61377023682722
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,XGBoost_us,21.599712371826172
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr128,MLP_us,17.808828805873336
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,actual_us,30.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,Surrogate_us,25.060138
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,23.63533176470588
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,Random forest_us,35.163766628052436
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,XGBoost_us,29.44807243347168
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-06_fec1_llr1_cr32,MLP_us,27.880978619976222
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,actual_us,20.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,Surrogate_us,20.653888
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,Latency-bandwidth_us,23.63533176470588
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,Random forest_us,26.59353900501213
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,XGBoost_us,20.187646865844727
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr128,MLP_us,22.000557443101886
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,actual_us,30.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,Surrogate_us,25.060138
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,Latency-bandwidth_us,23.63533176470588
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,Random forest_us,32.85571844901273
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,XGBoost_us,29.735321044921875
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s1048576_ber1e-10_fec1_llr1_cr32,MLP_us,33.106523299468336
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,actual_us,72.6
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,Surrogate_us,76.834248
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,Latency-bandwidth_us,153.1653082352941
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,Random forest_us,90.36179385915972
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,XGBoost_us,66.92369842529297
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr128,MLP_us,71.69880781410227
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,actual_us,104.90000000000002
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,Surrogate_us,84.709248
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,Latency-bandwidth_us,153.1653082352941
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,Random forest_us,107.17473789865993
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,XGBoost_us,100.49939727783203
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s16777216_ber0.0001_fec1_llr0_cr32,MLP_us,97.67728294298617
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,actual_us,1335.0
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,Surrogate_us,1022.8104
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,Latency-bandwidth_us,2225.6449317647057
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,Random forest_us,653.4930575716045
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,XGBoost_us,3064.589599609375
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s268435456_ber0.0_fec0_llr0_cr32,MLP_us,1917.7088064726775
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,actual_us,17.5
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,Surrogate_us,17.214752
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,Random forest_us,23.65683604142416
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,XGBoost_us,17.787708282470703
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr128,MLP_us,17.314324858437725
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,actual_us,25.2
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,Surrogate_us,21.621001999999997
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,Random forest_us,30.38456156183395
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,XGBoost_us,25.251665115356445
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0001_fec1_llr1_cr32,MLP_us,22.54732434097016
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,actual_us,23.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,Surrogate_us,21.620266
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,Random forest_us,31.820830724533533
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,XGBoost_us,22.945255279541016
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber0.0_fec0_llr0_cr32,MLP_us,22.458319287942178
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,actual_us,17.5
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,Surrogate_us,17.214752
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,Random forest_us,24.92981359655302
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,XGBoost_us,17.308244705200195
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr128,MLP_us,18.409195542067895
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,actual_us,25.2
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,Surrogate_us,21.621001999999997
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,Random forest_us,31.29365120573485
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,XGBoost_us,24.28554916381836
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-06_fec1_llr1_cr32,MLP_us,25.56013794645526
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,actual_us,17.2
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,Surrogate_us,17.214149368684925
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,Random forest_us,27.000070942195283
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,XGBoost_us,18.089797973632812
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr128,MLP_us,17.415991341748356
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,actual_us,24.399999999999995
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,Surrogate_us,21.621121290327693
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,Random forest_us,31.055285588871378
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,XGBoost_us,24.465457916259766
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec0_llr1_cr32,MLP_us,23.051130002185655
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,actual_us,17.5
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,Surrogate_us,17.214752
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,Random forest_us,22.163432177276515
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,XGBoost_us,18.008041381835938
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr128,MLP_us,17.140589209428352
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,actual_us,24.8
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,Surrogate_us,21.621001999999997
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,Random forest_us,29.504051426406573
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,XGBoost_us,25.043012619018555
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr0_cr32,MLP_us,22.68430508155261
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,actual_us,17.5
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,Surrogate_us,17.214752
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,Random forest_us,23.006738630345055
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,XGBoost_us,18.23514175415039
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr128,MLP_us,16.725582594347866
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,actual_us,25.2
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,Surrogate_us,21.621001999999997
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,Latency-bandwidth_us,15.033731764705882
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,Random forest_us,29.93800956410514
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,XGBoost_us,25.37476348876953
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s4096_ber1e-08_fec1_llr1_cr32,MLP_us,25.201369183591442
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,actual_us,17.6
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,Surrogate_us,17.417056
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,Latency-bandwidth_us,15.539708235294118
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,Random forest_us,23.500807249045806
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,XGBoost_us,15.885180473327637
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr128,MLP_us,17.076425787586743
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,actual_us,25.0
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,Surrogate_us,21.823306
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,Latency-bandwidth_us,15.539708235294118
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,Random forest_us,29.369557322583855
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,XGBoost_us,22.775793075561523
+12,fig12/test-predictions.csv,config_id=e3a_n8_cnd_s65536_ber1e-06_fec1_llr0_cr32,MLP_us,23.75737563193266
+12,fig12/holdouts.csv,"held_out=8 GPUs, model=Latency-bandwidth",mape_pct,60.03274645143206
+12,fig12/holdouts.csv,"held_out=8 GPUs, model=MLP",mape_pct,24.729810575312232
+12,fig12/holdouts.csv,"held_out=8 GPUs, model=Random forest",mape_pct,34.26410000315852
+12,fig12/holdouts.csv,"held_out=8 GPUs, model=Surrogate",mape_pct,11.7900673257808
+12,fig12/holdouts.csv,"held_out=8 GPUs, model=XGBoost",mape_pct,22.981120009480637
+12,fig12/holdouts.csv,"held_out=AllToAll, model=Latency-bandwidth",mape_pct,50.520721670797585
+12,fig12/holdouts.csv,"held_out=AllToAll, model=MLP",mape_pct,119.84051221008517
+12,fig12/holdouts.csv,"held_out=AllToAll, model=Random forest",mape_pct,79.49690462190628
+12,fig12/holdouts.csv,"held_out=AllToAll, model=Surrogate",mape_pct,14.0557400158157
+12,fig12/holdouts.csv,"held_out=AllToAll, model=XGBoost",mape_pct,113.33773153834059
+12,fig12/holdouts.csv,"held_out=high BER, model=Latency-bandwidth",mape_pct,62.852254302435796
+12,fig12/holdouts.csv,"held_out=high BER, model=MLP",mape_pct,27.32565428384035
+12,fig12/holdouts.csv,"held_out=high BER, model=Random forest",mape_pct,17.28438828732829
+12,fig12/holdouts.csv,"held_out=high BER, model=Surrogate",mape_pct,12.154655614323666
+12,fig12/holdouts.csv,"held_out=high BER, model=XGBoost",mape_pct,7.853752837347636
+12,fig12/holdouts.csv,"held_out=ring, model=Latency-bandwidth",mape_pct,116.86713340425725
+12,fig12/holdouts.csv,"held_out=ring, model=MLP",mape_pct,28.701072463971954
+12,fig12/holdouts.csv,"held_out=ring, model=Random forest",mape_pct,31.41592500920384
+12,fig12/holdouts.csv,"held_out=ring, model=Surrogate",mape_pct,11.198256336114314
+12,fig12/holdouts.csv,"held_out=ring, model=XGBoost",mape_pct,29.087110066408624
+12,fig12/holdouts.csv,"held_out=tree, model=Latency-bandwidth",mape_pct,42.12898325865094
+12,fig12/holdouts.csv,"held_out=tree, model=MLP",mape_pct,45.45006045874953
+12,fig12/holdouts.csv,"held_out=tree, model=Random forest",mape_pct,29.816352131550538
+12,fig12/holdouts.csv,"held_out=tree, model=Surrogate",mape_pct,12.99979342925191
+12,fig12/holdouts.csv,"held_out=tree, model=XGBoost",mape_pct,42.52954986778627
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=10",realized_budget_pct,9.42537406096728
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=10",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=10",expected_zero_regret_pct,26.708092566199266
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=100",realized_budget_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=100",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=100",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=11",realized_budget_pct,9.973603609196829
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=11",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=11",expected_zero_regret_pct,28.246999773569314
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=12",realized_budget_pct,13.061454552979972
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=12",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=12",expected_zero_regret_pct,35.13457759066321
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=13",realized_budget_pct,13.30670365416128
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=13",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=13",expected_zero_regret_pct,35.58272491457553
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=14",realized_budget_pct,13.854933202390827
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=14",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=14",expected_zero_regret_pct,37.00304367692492
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=15",realized_budget_pct,14.330951534341363
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=15",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=15",expected_zero_regret_pct,37.994078346050166
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=16",realized_budget_pct,16.542351245741074
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=16",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=16",expected_zero_regret_pct,42.117068917886904
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=17",realized_budget_pct,17.736262795584828
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=17",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=17",expected_zero_regret_pct,44.731657679011164
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=18",realized_budget_pct,18.212281127535363
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=18",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=18",expected_zero_regret_pct,45.67889893224997
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=19",realized_budget_pct,18.605499020753257
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=19",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=19",expected_zero_regret_pct,46.577268288361815
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=2",realized_budget_pct,3.087850943783147
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=2",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=2",expected_zero_regret_pct,9.582941911060844
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=20",realized_budget_pct,19.323220094406533
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=20",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=20",expected_zero_regret_pct,48.034825091053996
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=21",realized_budget_pct,21.447928719115154
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=21",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=21",expected_zero_regret_pct,51.48725903002405
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=22",realized_budget_pct,22.486828613947257
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=22",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=22",expected_zero_regret_pct,53.311161617137216
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=23",realized_budget_pct,22.887089370140217
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=23",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=23",expected_zero_regret_pct,54.03943579094383
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=24",realized_budget_pct,23.511076494127344
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=24",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=24",expected_zero_regret_pct,55.2578835371851
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=25",realized_budget_pct,25.816210155193204
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=25",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=25",expected_zero_regret_pct,58.63012960519498
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=26",realized_budget_pct,26.122736961720012
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=26",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=26",expected_zero_regret_pct,59.20472942398084
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=27",realized_budget_pct,27.392406087321337
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=27",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=27",expected_zero_regret_pct,61.110418013271484
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=28",realized_budget_pct,27.879357930205384
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=28",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=28",expected_zero_regret_pct,61.89139954778318
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=29",realized_budget_pct,28.18588473673219
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=29",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=29",expected_zero_regret_pct,62.42220595068261
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=3",realized_budget_pct,3.8813295931939997
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=3",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=3",expected_zero_regret_pct,11.91988195104892
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=30",realized_budget_pct,30.797545204324866
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=30",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=30",expected_zero_regret_pct,65.94344734474844
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=31",realized_budget_pct,31.591195997975657
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=31",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=31",expected_zero_regret_pct,66.78496506503228
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=32",realized_budget_pct,32.067214329926195
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=32",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=32",expected_zero_regret_pct,67.5351359467821
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=33",realized_budget_pct,32.46043222314409
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=33",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=33",expected_zero_regret_pct,68.07355385332255
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=34",realized_budget_pct,32.860692979337045
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=34",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=34",expected_zero_regret_pct,68.6855489573617
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=35",realized_budget_pct,35.47235344692971
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=35",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=35",expected_zero_regret_pct,71.81833676940438
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=36",realized_budget_pct,36.341761816338085
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=36",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=36",expected_zero_regret_pct,72.56817930837026
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=37",realized_budget_pct,36.74202257253104
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=37",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=37",expected_zero_regret_pct,73.14695182104731
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=38",realized_budget_pct,37.36600969651816
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=38",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=38",expected_zero_regret_pct,73.88127478679398
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=39",realized_budget_pct,39.746900933341614
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=39",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=39",expected_zero_regret_pct,76.37831731994422
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=4",realized_budget_pct,4.505316717181124
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=4",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=4",expected_zero_regret_pct,13.923924986855996
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=40",realized_budget_pct,40.14716168953457
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=40",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=40",expected_zero_regret_pct,76.92386724125913
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=41",realized_budget_pct,41.24733928971217
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=41",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=41",expected_zero_regret_pct,77.7641791029118
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=42",realized_budget_pct,41.49258839089348
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=42",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=42",expected_zero_regret_pct,78.11190359384315
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=43",realized_budget_pct,42.04081793912302
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=43",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=43",expected_zero_regret_pct,78.61717059003472
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=44",realized_budget_pct,44.652478406715694
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=44",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=44",expected_zero_regret_pct,81.07630164615954
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=45",realized_budget_pct,44.897727507897
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=45",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=45",expected_zero_regret_pct,81.41345531256657
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=46",realized_budget_pct,45.92214753231702
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=46",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=46",expected_zero_regret_pct,81.98361043398441
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=47",realized_budget_pct,46.71562618172788
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=47",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=47",expected_zero_regret_pct,82.70055532448215
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=48",realized_budget_pct,48.60956557566727
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=48",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=48",expected_zero_regret_pct,84.2603347942983
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=49",realized_budget_pct,49.32728664932055
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=49",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=49",expected_zero_regret_pct,84.87038204471634
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=5",realized_budget_pct,4.674808242604852
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=5",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=5",expected_zero_regret_pct,14.187082881592836
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=50",realized_budget_pct,49.88999606796217
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=50",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=50",expected_zero_regret_pct,85.33520667883974
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=51",realized_budget_pct,50.67271335067945
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=51",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=51",expected_zero_regret_pct,85.65737293267853
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=52",realized_budget_pct,51.39043442433272
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=52",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=52",expected_zero_regret_pct,86.19385988066502
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=53",realized_budget_pct,53.284373818272115
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=53",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=53",expected_zero_regret_pct,87.60221692549696
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=54",realized_budget_pct,54.07785246768297
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=54",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=54",expected_zero_regret_pct,88.14561414982084
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=55",realized_budget_pct,55.10227249210299
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=55",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=55",expected_zero_regret_pct,88.42019524880325
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=56",realized_budget_pct,55.347521593284284
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=56",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=56",expected_zero_regret_pct,88.7203510293752
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=57",realized_budget_pct,57.95918206087698
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=57",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=57",expected_zero_regret_pct,90.42892301982317
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=58",realized_budget_pct,58.507411609106526
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=58",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=58",expected_zero_regret_pct,90.56638850385701
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=59",realized_budget_pct,58.75266071028784
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=59",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=59",expected_zero_regret_pct,90.85597345990463
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=6",realized_budget_pct,5.468286892015706
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=6",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=6",expected_zero_regret_pct,16.385482788996534
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=60",realized_budget_pct,59.85283831046544
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=60",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=60",expected_zero_regret_pct,91.02994011202998
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=61",realized_budget_pct,60.253099066658386
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=61",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=61",expected_zero_regret_pct,91.34293189381
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=62",realized_budget_pct,62.63399030348184
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=62",guaranteed_zero_regret_pct,10.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=62",expected_zero_regret_pct,92.7902454195634
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=63",realized_budget_pct,63.25797742746896
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=63",guaranteed_zero_regret_pct,20.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=63",expected_zero_regret_pct,92.84623395740107
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=64",realized_budget_pct,63.65823818366191
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=64",guaranteed_zero_regret_pct,45.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=64",expected_zero_regret_pct,93.12600314781896
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=65",realized_budget_pct,64.52764655307028
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=65",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=65",expected_zero_regret_pct,93.160552897395
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=66",realized_budget_pct,67.13930702066294
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=66",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=66",expected_zero_regret_pct,94.21717171717174
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=67",realized_budget_pct,67.53956777685592
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=67",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=67",expected_zero_regret_pct,94.21717171717174
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=68",realized_budget_pct,67.9327856700738
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=68",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=68",expected_zero_regret_pct,94.21717171717174
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=69",realized_budget_pct,68.40880400202434
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=69",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=69",expected_zero_regret_pct,94.21717171717174
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=7",realized_budget_pct,7.592995516724329
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=7",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=7",expected_zero_regret_pct,21.108124488382423
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=70",realized_budget_pct,69.43322402644435
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=70",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=70",expected_zero_regret_pct,94.2338801549328
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=71",realized_budget_pct,71.8141152632678
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=71",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=71",expected_zero_regret_pct,95.21645021645021
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=72",realized_budget_pct,72.1206420697946
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=72",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=72",expected_zero_regret_pct,95.21645021645021
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=73",realized_budget_pct,72.60759391267864
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=73",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=73",expected_zero_regret_pct,95.21645021645021
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=74",realized_budget_pct,73.87726303827998
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=74",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=74",expected_zero_regret_pct,95.22480443533074
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=75",realized_budget_pct,74.1837898448068
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=75",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=75",expected_zero_regret_pct,95.22480443533074
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=76",realized_budget_pct,76.48892350587268
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=76",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=76",expected_zero_regret_pct,96.14357864357865
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=77",realized_budget_pct,77.1129106298598
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=77",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=77",expected_zero_regret_pct,96.14357864357865
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=78",realized_budget_pct,77.51317138605275
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=78",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=78",expected_zero_regret_pct,96.14357864357865
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=79",realized_budget_pct,78.55207128088486
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=79",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=79",expected_zero_regret_pct,96.14692033113086
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=8",realized_budget_pct,8.556137835798852
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=8",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=8",expected_zero_regret_pct,24.448920192464392
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=80",realized_budget_pct,80.67677990559346
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=80",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=80",expected_zero_regret_pct,97.01010101010098
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=81",realized_budget_pct,81.39450097924674
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=81",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=81",expected_zero_regret_pct,97.01010101010098
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=82",realized_budget_pct,81.78771887246464
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=82",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=82",expected_zero_regret_pct,97.01010101010098
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=83",realized_budget_pct,82.26373720441516
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=83",guaranteed_zero_regret_pct,55.00000000000001
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=83",expected_zero_regret_pct,97.01010101010098
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=84",realized_budget_pct,83.45764875425893
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=84",guaranteed_zero_regret_pct,60.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=84",expected_zero_regret_pct,97.01093643198904
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=85",realized_budget_pct,85.66904846565863
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=85",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=85",expected_zero_regret_pct,97.82467532467531
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=86",realized_budget_pct,86.14506679760916
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=86",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=86",expected_zero_regret_pct,97.82467532467531
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=87",realized_budget_pct,86.69329634583873
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=87",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=87",expected_zero_regret_pct,97.82467532467531
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=88",realized_budget_pct,86.93854544702002
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=88",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=88",expected_zero_regret_pct,97.82467532467531
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=89",realized_budget_pct,90.02639639080317
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=89",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=89",expected_zero_regret_pct,98.5930735930736
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=9",realized_budget_pct,9.180124959785976
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=9",guaranteed_zero_regret_pct,0.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=9",expected_zero_regret_pct,26.24937441776264
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=90",realized_budget_pct,90.34385670826349
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=90",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=90",expected_zero_regret_pct,98.5930735930736
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=91",realized_budget_pct,90.81987504021403
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=91",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=91",expected_zero_regret_pct,98.5930735930736
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=92",realized_budget_pct,91.44386216420115
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=92",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=92",expected_zero_regret_pct,98.5930735930736
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=93",realized_budget_pct,92.40700448327566
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=93",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=93",expected_zero_regret_pct,98.5930735930736
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=94",realized_budget_pct,94.53171310798429
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=94",guaranteed_zero_regret_pct,85.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=94",expected_zero_regret_pct,99.31818181818181
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=95",realized_budget_pct,95.32519175739512
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=95",guaranteed_zero_regret_pct,85.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=95",expected_zero_regret_pct,99.31818181818181
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=96",realized_budget_pct,95.49468328281885
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=96",guaranteed_zero_regret_pct,85.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=96",expected_zero_regret_pct,99.31818181818181
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=97",realized_budget_pct,96.11867040680599
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=97",guaranteed_zero_regret_pct,85.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=97",expected_zero_regret_pct,99.31818181818181
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=98",realized_budget_pct,99.20652135058916
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=98",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=98",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=99",realized_budget_pct,99.20652135058916
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=99",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Latency-bandwidth, target_budget_pct=99",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=10",realized_budget_pct,9.42537406096728
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=10",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=10",expected_zero_regret_pct,73.92857142857143
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=100",realized_budget_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=100",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=100",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=11",realized_budget_pct,9.973603609196829
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=11",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=11",expected_zero_regret_pct,73.92857142857143
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=12",realized_budget_pct,13.061454552979972
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=12",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=12",expected_zero_regret_pct,82.14285714285714
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=13",realized_budget_pct,13.30670365416128
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=13",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=13",expected_zero_regret_pct,82.14285714285714
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=14",realized_budget_pct,13.854933202390827
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=14",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=14",expected_zero_regret_pct,82.14285714285714
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=15",realized_budget_pct,14.330951534341363
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=15",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=15",expected_zero_regret_pct,82.14285714285714
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=16",realized_budget_pct,16.542351245741074
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=16",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=16",expected_zero_regret_pct,86.42857142857142
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=17",realized_budget_pct,17.736262795584828
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=17",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=17",expected_zero_regret_pct,86.71428571428571
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=18",realized_budget_pct,18.212281127535363
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=18",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=18",expected_zero_regret_pct,86.71428571428571
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=19",realized_budget_pct,18.605499020753257
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=19",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=19",expected_zero_regret_pct,86.71428571428571
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=2",realized_budget_pct,3.087850943783147
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=2",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=2",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=20",realized_budget_pct,19.323220094406533
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=20",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=20",expected_zero_regret_pct,86.71428571428571
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=21",realized_budget_pct,21.447928719115154
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=21",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=21",expected_zero_regret_pct,88.85714285714286
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=22",realized_budget_pct,22.486828613947257
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=22",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=22",expected_zero_regret_pct,88.92857142857142
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=23",realized_budget_pct,22.887089370140217
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=23",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=23",expected_zero_regret_pct,88.92857142857142
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=24",realized_budget_pct,23.511076494127344
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=24",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=24",expected_zero_regret_pct,88.92857142857142
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=25",realized_budget_pct,25.816210155193204
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=25",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=25",expected_zero_regret_pct,89.78571428571428
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=26",realized_budget_pct,26.122736961720012
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=26",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=26",expected_zero_regret_pct,89.78571428571428
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=27",realized_budget_pct,27.392406087321337
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=27",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=27",expected_zero_regret_pct,89.78571428571428
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=28",realized_budget_pct,27.879357930205384
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=28",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=28",expected_zero_regret_pct,89.78571428571428
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=29",realized_budget_pct,28.18588473673219
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=29",guaranteed_zero_regret_pct,75.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=29",expected_zero_regret_pct,89.78571428571428
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=3",realized_budget_pct,3.8813295931939997
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=3",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=3",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=30",realized_budget_pct,30.797545204324866
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=30",guaranteed_zero_regret_pct,90.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=30",expected_zero_regret_pct,90.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=31",realized_budget_pct,31.591195997975657
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=31",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=31",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=32",realized_budget_pct,32.067214329926195
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=32",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=32",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=33",realized_budget_pct,32.46043222314409
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=33",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=33",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=34",realized_budget_pct,32.860692979337045
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=34",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=34",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=35",realized_budget_pct,35.47235344692971
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=35",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=35",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=36",realized_budget_pct,36.341761816338085
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=36",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=36",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=37",realized_budget_pct,36.74202257253104
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=37",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=37",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=38",realized_budget_pct,37.36600969651816
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=38",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=38",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=39",realized_budget_pct,39.746900933341614
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=39",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=39",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=4",realized_budget_pct,4.505316717181124
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=4",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=4",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=40",realized_budget_pct,40.14716168953457
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=40",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=40",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=41",realized_budget_pct,41.24733928971217
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=41",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=41",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=42",realized_budget_pct,41.49258839089348
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=42",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=42",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=43",realized_budget_pct,42.04081793912302
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=43",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=43",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=44",realized_budget_pct,44.652478406715694
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=44",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=44",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=45",realized_budget_pct,44.897727507897
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=45",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=45",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=46",realized_budget_pct,45.92214753231702
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=46",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=46",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=47",realized_budget_pct,46.71562618172788
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=47",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=47",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=48",realized_budget_pct,48.60956557566727
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=48",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=48",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=49",realized_budget_pct,49.32728664932055
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=49",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=49",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=5",realized_budget_pct,4.674808242604852
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=5",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=5",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=50",realized_budget_pct,49.88999606796217
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=50",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=50",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=51",realized_budget_pct,50.67271335067945
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=51",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=51",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=52",realized_budget_pct,51.39043442433272
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=52",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=52",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=53",realized_budget_pct,53.284373818272115
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=53",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=53",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=54",realized_budget_pct,54.07785246768297
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=54",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=54",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=55",realized_budget_pct,55.10227249210299
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=55",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=55",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=56",realized_budget_pct,55.347521593284284
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=56",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=56",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=57",realized_budget_pct,57.95918206087698
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=57",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=57",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=58",realized_budget_pct,58.507411609106526
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=58",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=58",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=59",realized_budget_pct,58.75266071028784
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=59",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=59",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=6",realized_budget_pct,5.468286892015706
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=6",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=6",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=60",realized_budget_pct,59.85283831046544
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=60",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=60",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=61",realized_budget_pct,60.253099066658386
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=61",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=61",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=62",realized_budget_pct,62.63399030348184
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=62",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=62",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=63",realized_budget_pct,63.25797742746896
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=63",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=63",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=64",realized_budget_pct,63.65823818366191
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=64",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=64",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=65",realized_budget_pct,64.52764655307028
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=65",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=65",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=66",realized_budget_pct,67.13930702066294
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=66",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=66",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=67",realized_budget_pct,67.53956777685592
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=67",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=67",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=68",realized_budget_pct,67.9327856700738
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=68",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=68",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=69",realized_budget_pct,68.40880400202434
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=69",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=69",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=7",realized_budget_pct,7.592995516724329
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=7",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=7",expected_zero_regret_pct,72.5
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=70",realized_budget_pct,69.43322402644435
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=70",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=70",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=71",realized_budget_pct,71.8141152632678
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=71",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=71",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=72",realized_budget_pct,72.1206420697946
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=72",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=72",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=73",realized_budget_pct,72.60759391267864
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=73",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=73",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=74",realized_budget_pct,73.87726303827998
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=74",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=74",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=75",realized_budget_pct,74.1837898448068
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=75",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=75",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=76",realized_budget_pct,76.48892350587268
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=76",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=76",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=77",realized_budget_pct,77.1129106298598
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=77",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=77",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=78",realized_budget_pct,77.51317138605275
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=78",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=78",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=79",realized_budget_pct,78.55207128088486
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=79",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=79",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=8",realized_budget_pct,8.556137835798852
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=8",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=8",expected_zero_regret_pct,73.92857142857143
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=80",realized_budget_pct,80.67677990559346
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=80",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=80",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=81",realized_budget_pct,81.39450097924674
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=81",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=81",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=82",realized_budget_pct,81.78771887246464
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=82",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=82",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=83",realized_budget_pct,82.26373720441516
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=83",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=83",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=84",realized_budget_pct,83.45764875425893
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=84",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=84",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=85",realized_budget_pct,85.66904846565863
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=85",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=85",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=86",realized_budget_pct,86.14506679760916
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=86",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=86",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=87",realized_budget_pct,86.69329634583873
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=87",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=87",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=88",realized_budget_pct,86.93854544702002
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=88",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=88",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=89",realized_budget_pct,90.02639639080317
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=89",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=89",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=9",realized_budget_pct,9.180124959785976
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=9",guaranteed_zero_regret_pct,70.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=9",expected_zero_regret_pct,73.92857142857143
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=90",realized_budget_pct,90.34385670826349
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=90",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=90",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=91",realized_budget_pct,90.81987504021403
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=91",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=91",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=92",realized_budget_pct,91.44386216420115
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=92",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=92",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=93",realized_budget_pct,92.40700448327566
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=93",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=93",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=94",realized_budget_pct,94.53171310798429
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=94",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=94",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=95",realized_budget_pct,95.32519175739512
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=95",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=95",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=96",realized_budget_pct,95.49468328281885
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=96",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=96",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=97",realized_budget_pct,96.11867040680599
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=97",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=97",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=98",realized_budget_pct,99.20652135058916
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=98",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=98",expected_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=99",realized_budget_pct,99.20652135058916
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=99",guaranteed_zero_regret_pct,100.0
+12,fig12/budgets.csv,"model=Surrogate, target_budget_pct=99",expected_zero_regret_pct,100.0
+12,fig12/budget-summary.csv,model=Latency-bandwidth,zero_regret_budget_pct,99.20652135058916
+12,fig12/budget-summary.csv,model=Surrogate,zero_regret_budget_pct,31.591195997975657
