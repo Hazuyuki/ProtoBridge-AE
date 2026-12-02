@@ -15,7 +15,7 @@
 % Source: https://github.com/ctuning/artifact-evaluation/blob/master/docs/template/ae.tex
 % Template license: https://creativecommons.org/licenses/by/4.0/
 % Adapted for the ProtoBridge HPCA artifact and the IEEEtran single-appendix heading.
-% Insert after the references with \clearpage\input{ae}; load hyperref and listings.
+% Insert after the references with \input{ae}; load hyperref and listings.
 
 \providecommand*{\ProtoBridgeArtifactDOI}{10.5281/zenodo.24710379}
 \begingroup
@@ -70,9 +70,8 @@ scripts/ae/run_full.sh
 \end{lstlisting}
 The script runs the packet simulations and external baselines, evaluates the latency models, and runs the serving experiments. Figures~11 and~12 use the same AllReduce and AllToAll packet measurements.
 
-\clearpage
 \subsection{Evaluation and expected results}
-\raggedright\interlinepenalty=10000
+\raggedright
 Open the CSV for each figure in \path{runs/paper/figures/}. Each row gives one measurement. The \path{output_file} field names the source table, \path{configuration} identifies the data point, and \path{metric} names the quantity in \path{value}. Match these three fields to compare your run with the same CSV in \path{artifacts/paper/figures/}. Within each figure, select the indicated source tables by filename in \path{output_file}.
 
 \smallskip\noindent\textbf{Figure~6. Fabric mechanisms (\texttt{fig06.csv}).}
