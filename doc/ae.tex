@@ -24,52 +24,31 @@
 \label{sec:ae}
 
 \subsection{Abstract}
-ProtoBridge is an ns-3-based LLM-to-packet simulator for superpod interconnect exploration. This artifact reproduces the fabric and collective latency experiments (Figures~6, 7, and~9), evaluates the latency surrogate (Figures~11 and~12), and measures the effects of interconnect and memory-pool designs on LLM serving (Figures~13, 14, 16, and~17).
+ProtoBridge simulates how scale-up protocols affect collective latency and LLM serving performance. This artifact reproduces Figures~6, 7, 9, 11--14, 16, and~17.
 
 \subsection{Artifact check-list (meta-information)}
 {\small
 \begin{itemize}
   \setlength{\itemsep}{0pt}
   \item \textbf{Algorithm:} Surrogate-to-simulator evaluation workflow.
-  \item \textbf{Program:} ProtoBridge, collective benchmarks, and LLM prefill and decode workloads.
-  \item \textbf{Compilation:} GCC~11.4 in C++23 mode and CMake~3.22.1.
-  \item \textbf{Binary:} The run script builds \texttt{gpu-cluster-sim}.
-  \item \textbf{Models:} DeepSeek-V3, GLM-5.2, and Qwen3-235B.
-  \item \textbf{Data set:} H200 and C500 hardware measurements, CoreWeave's GB200 NVL72 AllReduce measurements, and ns-3-UB reference latencies.
-  \item \textbf{Environment:} Ubuntu~22.04, Python~3.11, Bash, Git, and Git LFS.
-  \item \textbf{Hardware:} Multicore x86-64 CPU.
-  \item \textbf{Execution time:} About one hour for setup and 4--5 hours for the experiments with 16 CPU workers.
-  \item \textbf{Disk space:} About 110\,MB to download and 30\,GB for the full run, including dependencies and logs.
-  \item \textbf{Metrics:} Collective latency, prediction error, ranking accuracy, simulation budget, time to first token (TTFT), time per output token (TPOT), throughput, and interactivity.
-  \item \textbf{Output:} One CSV file per figure.
-  \item \textbf{Publicly available:} Yes. \textbf{Code license:} GPL-2.0-only for the simulator. Component licenses are listed in \path{LICENSES/}.
-  \item \textbf{Data license:} No separate data license is specified.
-  \item \textbf{Archived (DOI):} \href{https://doi.org/\ProtoBridgeArtifactDOI}{\texttt{\ProtoBridgeArtifactDOI}}.
+  \item \textbf{Platform:} Multicore x86-64 CPU, Ubuntu~22.04, Python~3.11, GCC~11.4, CMake~3.22.1, and Git LFS.
+  \item \textbf{Resources:} 30\,GB of disk space. Allow one hour for setup and 4--5 hours to run with 16 CPU workers.
+  \item \textbf{Code license:} GPL-2.0-only for the simulator.
 \end{itemize}
 }
 
 \subsection{Description}
-Download \path{protobridge-ae.tar.gz} and \path{SHA256SUMS} from \href{https://doi.org/\ProtoBridgeArtifactDOI}{Zenodo}. The archive includes the source, workloads, hardware measurements, and reference CSVs. The source is also on \href{https://github.com/Hazuyuki/ProtoBridge-AE}{GitHub}. We request the IEEE Open Research Objects (ORO) badge.
+The code, workloads, and reference results are archived on \href{https://doi.org/\ProtoBridgeArtifactDOI}{Zenodo (\texttt{\ProtoBridgeArtifactDOI})}. We request the IEEE Open Research Objects badge.
 
 \subsection{Installation}
-Verify and unpack the archive, then install the Python dependencies.
-\begin{lstlisting}
-sha256sum -c SHA256SUMS
-tar -xzf protobridge-ae.tar.gz
-cd protobridge-ae
-python3.11 -m venv .venv-ae
-. .venv-ae/bin/activate
-python -m pip install -r scripts/ae/requirements.txt
-\end{lstlisting}
-Build ASTRA-sim, ns-3-UB, and SimAI using the commands in the \emph{External baselines} section of \path{doc/AE_REPRODUCE.md}.
+Unpack the archive and follow \path{doc/AE_REPRODUCE.md} to install the Python dependencies and build ASTRA-sim, ns-3-UB, and SimAI.
 
 \subsection{Experiment workflow}
-From the repository root, run the full suite with one command.
+From the repository root, run
 \begin{lstlisting}
 scripts/ae/run_full.sh
 \end{lstlisting}
-The script runs the packet simulations and external baselines, evaluates the latency models, and runs the serving experiments. Figures~11 and~12 use the same AllReduce and AllToAll packet measurements.
 
 \subsection{Evaluation and expected results}
-Compare each CSV in \path{runs/paper/figures/} with the file of the same name in \path{artifacts/paper/figures/}. For example, \path{fig12.csv} contains the model errors, ranking accuracies, and simulation budgets for Figure~12.
+For each figure, compare the CSV in \path{runs/paper/figures/} with the same file in \path{artifacts/paper/figures/}.
 \endgroup
