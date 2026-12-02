@@ -81,19 +81,21 @@ The default output directory is `runs/paper/`. Pass a directory as the first arg
 
 ## Figure outputs
 
-The following files are under `runs/paper/figures/`. The links lead to the corresponding reference CSVs in the archive.
+Open the figure CSV under `runs/paper/figures/`. The links below open the matching reference CSVs. To select a source within a figure CSV, filter the `output_file` column by one of the exact paths in the last column. Each path is relative to the output directory passed to `run_full.sh` (default `runs/paper/`).
 
-| Figure | Experiment | Reference CSV |
-|---|---|---|
-| 6 | Fabric mechanisms, contention and retry | [fig06.csv](../artifacts/paper/figures/fig06.csv) |
-| 7 | AllReduce latency prediction error by algorithm and payload size | [fig07.csv](../artifacts/paper/figures/fig07.csv) |
-| 9 | Collective latency on H200, C500, NVL72 and UB, including ASTRA-sim comparisons | [fig09.csv](../artifacts/paper/figures/fig09.csv) |
-| 11 | Surrogate latency error and ranking for FEC-enabled designs | [fig11.csv](../artifacts/paper/figures/fig11.csv) |
-| 12 | Model comparisons, held-out workloads and packet simulation budgets | [fig12.csv](../artifacts/paper/figures/fig12.csv) |
-| 13 | End-to-end serving estimates using SimAI and ProtoBridge | [fig13.csv](../artifacts/paper/figures/fig13.csv) |
-| 14 | Memory-pool design search, frontier and G1 throughput gain | [fig14.csv](../artifacts/paper/figures/fig14.csv) |
-| 16 | Sensitivity to high-bandwidth flash read bandwidth and access latency | [fig16.csv](../artifacts/paper/figures/fig16.csv) |
-| 17 | Serving operation latency and retransmissions under optical-link profiles | [fig17.csv](../artifacts/paper/figures/fig17.csv) |
+| Figure | Experiment | Figure CSV (reference link) | `output_file` values |
+|---|---|---|---|
+| 6 | Fabric mechanisms, contention and retry | [fig06.csv](../artifacts/paper/figures/fig06.csv) | `mechanisms/formula-validation.csv`<br>`mechanisms/formula-ablation.csv`<br>`mechanisms/contention.csv`<br>`mechanisms/joint_validation.csv`<br>`mechanisms/joint-mape.json` |
+| 7 | AllReduce latency prediction error by algorithm and payload size | [fig07.csv](../artifacts/paper/figures/fig07.csv) | `fig07/algo.csv`<br>`fig07/data_size.csv`<br>`fig07/predictions.csv` |
+| 9 | Collective latency on H200, C500, NVL72 and UB, including ASTRA-sim comparisons | [fig09.csv](../artifacts/paper/figures/fig09.csv) | `figures/fidelity-summary.json`<br>`h200/details.csv`<br>`platforms/c500/details.csv`<br>`platforms/nvl72/details.csv`<br>`ub/paired-latencies.csv`<br>`baselines/astra/calibrated.csv` |
+| 11 | Surrogate latency error and ranking for FEC-enabled designs | [fig11.csv](../artifacts/paper/figures/fig11.csv) | `fig11/predictions.csv`<br>`fig11/ranks.csv`<br>`fig11/summary.json` |
+| 12 | Model comparisons, held-out workloads and packet simulation budgets | [fig12.csv](../artifacts/paper/figures/fig12.csv) | `fig12/accuracy.csv`<br>`fig12/test-predictions.csv`<br>`fig12/holdouts.csv`<br>`fig12/budgets.csv`<br>`fig12/budget-summary.csv` |
+| 13 | End-to-end serving estimates using SimAI and ProtoBridge | [fig13.csv](../artifacts/paper/figures/fig13.csv) | `simai/e2e.csv`<br>`simai/summary.json` |
+| 14 | Memory-pool design search, frontier and G1 throughput gain | [fig14.csv](../artifacts/paper/figures/fig14.csv) | `fig14/designs.csv`<br>`fig14/frontier.csv`<br>`fig14/g1-selected.csv`<br>`headlines/g1/g1-summary.json` |
+| 16 | Sensitivity to high-bandwidth flash read bandwidth and access latency | [fig16.csv](../artifacts/paper/figures/fig16.csv) | `fig16/sensitivity.csv` |
+| 17 | Serving operation latency and retransmissions under optical-link profiles | [fig17.csv](../artifacts/paper/figures/fig17.csv) | `cpo/operations/operation_summary.csv`<br>`cpo/operations/summary.json` |
+
+For example, open `runs/paper/figures/fig13.csv` and select rows where `output_file` equals `simai/e2e.csv` to read the per-configuration serving measurements. To open the source table directly, use `runs/paper/simai/e2e.csv`.
 
 Figure 7 runs its AllReduce packet simulations. Figures 11 and 12 share a separate batch of AllReduce and AllToAll simulations. Figure 9 reruns ProtoBridge, ns-3-UB and the ASTRA-sim backends and reads the hardware measurements from the archive.
 
